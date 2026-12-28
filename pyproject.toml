@@ -1,7 +1,7 @@
 [project]
-name = "open-neuroscience-conjectures"
+name = "connectome-gazing"
 version = "0.1.0"
-description = "Verification scripts, public-data builders, adversarial audits, and figure generators for Open Neuroscience Conjectures."
+description = "Verification scripts, public-data builders, adversarial audits, and figure generators for Connectome Gazing."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.12"

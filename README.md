@@ -1,6 +1,6 @@
-# Open Neuroscience Conjectures
+# Connectome Gazing
 
-Standalone verification scripts, public-archive dataset builders, adversarial control and literature-review dossiers, and publication figure generators accompanying [**Open Neuroscience Conjectures**](https://offpolicyinc.com/work/open-neuroscience-conjectures/) by Peter Wang and Nico Christie.
+Standalone verification scripts, public-archive dataset builders, adversarial control and literature-review dossiers, and publication figure generators accompanying [**Connectome Gazing**](https://offpolicyinc.com/work/connectome-gazing/) by Peter Wang and Nico Christie.
 
 Every finding in this repository is computed directly from public 3D electron-microscopy connectomes and single-cell Patch-seq recordings across adult human cortex, mouse visual cortex, and whole adult *Drosophila* brains and ventral nerve cords. Raw multi-gigabyte connectome and electrophysiology archives are never committed to Git; instead, the scripts under [`datasets/`](datasets/) stream or download pinned public releases on demand with checksum verification, while frozen verification reports and precomputed summary tables let anyone inspect the statistical outputs and regenerate all 33 publication SVG figures immediately after cloning.
 
@@ -99,11 +99,11 @@ Source datasets retain their original `CC-BY-4.0` / `CC0` open licenses and cons
 ## Citation
 
 ```bibtex
-@misc{wang2026conjectures,
+@misc{wang2026connectomegazing,
   author = {Wang, Peter and Christie, Nico},
-  title = {Open Neuroscience Conjectures},
+  title = {Connectome Gazing},
   year = {2026},
   howpublished = {off policy},
-  url = {https://offpolicyinc.com/work/open-neuroscience-conjectures/}
+  url = {https://offpolicyinc.com/work/connectome-gazing/}
 }
 ```

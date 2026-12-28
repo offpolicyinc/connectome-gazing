@@ -1,4 +1,4 @@
-"""Run offline report checks or live verification across all nine Open Neuroscience Conjectures findings.
+"""Run offline report checks or live verification across all nine Connectome Gazing findings.
 
 Run from the repository root:
     python3 run_all_verifiers.py --check-reports
@@ -177,7 +177,7 @@ def run_live_verifiers(args: argparse.Namespace, selected_ids: set[str]) -> int:
 
 def main() -> None:
     """Parse CLI options and run offline report checks or live verification scripts."""
-    parser = argparse.ArgumentParser(description="Verify Open Neuroscience Conjectures findings.")
+    parser = argparse.ArgumentParser(description="Verify Connectome Gazing findings.")
     parser.add_argument("--check-reports", action="store_true", help="Validate frozen JSON reports without requiring raw data caches.")
     parser.add_argument("--only", nargs="+", default=[f["id"] for f in FINDINGS], help="Subset of finding IDs to run (01..09).")
     parser.add_argument("--patchseq-dir", type=Path, default=REPO_ROOT / "datasets/patchseq/cache/discovery")

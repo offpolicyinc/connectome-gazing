@@ -1,6 +1,6 @@
 # Publication Figure Generators (`figures/`)
 
-Pure-Python SVG figure generators and verified summary JSON tables (`figures/data/*.json`) for all 33 figures across Findings `01`–`09` in [**Open Neuroscience Conjectures**](https://offpolicyinc.com/work/open-neuroscience-conjectures/).
+Pure-Python SVG figure generators and verified summary JSON tables (`figures/data/*.json`) for all 33 figures across Findings `01`–`09` in [**Connectome Gazing**](https://offpolicyinc.com/work/connectome-gazing/).
 
 Running [`build_figures.py`](build_figures.py) uses only the Python standard library and writes standalone `.svg` files into `figures/svg/` (gitignored) in under one second:
 

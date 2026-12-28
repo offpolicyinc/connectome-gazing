@@ -1,6 +1,6 @@
 # Do layer 5 output axons follow a distinct rule for synapse growth?
 
-**Adversarial review of [Off Policy, Open Neuroscience Conjectures, conjecture 1](https://offpolicyinc.com/work/open-neuroscience-conjectures/#conjecture-1), 26 December 2026.** The reviewed heading begins “Cortex-projecting pyramidal axons may keep multi-contact synapses onto interneurons fixed in size”. The corresponding internal verification package is [Track 03, number 02](../README.md).
+**Adversarial review of [Off Policy, Connectome Gazing, conjecture 1](https://offpolicyinc.com/work/connectome-gazing/#conjecture-1), 26 December 2026.** The reviewed heading begins “Cortex-projecting pyramidal axons may keep multi-contact synapses onto interneurons fixed in size”. The corresponding internal verification package is [Track 03, number 02](../README.md).
 
 **Grade C as written.** The anatomical observation merits a paper. The claim of fixed size conflicts with the measurements. The proposed learning rule remains untested. I would publish the anatomical contrast as a result and present the learning mechanism as one of several explanations.
 

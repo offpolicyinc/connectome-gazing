@@ -1,0 +1,12 @@
+check_name,n_cells,n_donors_or_animals,stat_metric,p_value,notes
+primary_human_strict_pvalb_scn3b_ap_halfwidth,164,48,r=+0.3490,3.63e-05,"Raw zero-cov rho=+0.3828 (p=4.22e-7); expressed-only n=105 rho=+0.3581 (p=1.77e-4); tertiles 0.460->0.540 ms"
+primary_human_strict_pvalb_scn3b_minus_scn1b_ap_halfwidth,164,48,r=+0.3400,1.36e-04,"Raw zero-cov rho=+0.4227 (p=1.74e-8); all PVALB n=230 raw rho=+0.4331 (p=6.36e-12); tertiles 0.420->0.560 ms (1.333x)"
+human_strict_pvalb_plus_15_canonical_channels,164,48,r=+0.2498,1.39e-03,"Conditioned simultaneously on fine t-type, 6-panel Tripathy contam, and 15 canonical Kv3/Kv1/Kv4/BK/Nav1.1/1.6/Nav-beta1-2/HCN/PVALB genes (df=134); downstroke r=-0.2542 (p=2.65e-4)"
+human_strict_pvalb_within_patient_fixed_effects,164,48,r=+0.3659,3.41e-04,"Within-patient fixed effects; downstroke r=-0.3650 (p=3.32e-5); max_firing_rate_hz r=+0.001 (p=0.992)"
+human_fresh_acute_vs_culture_slices,69,31,r=+0.4281,8.14e-04,"Fresh acute surgical slices (downstroke r=-0.4590, p=2.92e-4; SCN3B>0 n=45 rho=+0.575); culture-only n=95 r=+0.301 (p=0.00276)"
+pyramidal_neuropil_contamination_kill_test,164,48,r=+0.3383,7.37e-05,"SCN3B vs contam_exc_neuropil rho=-0.007 (p=0.924); controlling 8 pyramidal markers (SLC17A7..ENC1) r=+0.3383; strict SLC17A7==0 & SST==0 (n=126) r=+0.3051 (p=3.97e-4)"
+expanded_125_ion_channel_svd_20pc_control,164,48,r=+0.2458,1.68e-02,"Conditioned on top 20 SVD PCs of all 125 expressed Na/K/Ca/HCN/DPP/FGF/KCNIP genes (10 PCs: r=+0.2671, p=0.00218; downstroke 20 PCs: r=-0.2492, p=0.00166)"
+ephys_qc_upstroke_vrest_threshold_peak_rin_control,164,48,r=+0.2224,2.44e-02,"Conditioned simultaneously on upstroke_v_per_s, v_rest_mv, ap_threshold_mv, ap_peak_mv, and r_in_mohm; downstroke r=-0.2209 (p=0.0241)"
+human_cortical_lobe_replication_teml_vs_frol,107,32,r=+0.3630,1.27e-03,"Temporal lobe (TemL n=107, 32 patients: SCN3B-SCN1B r=+0.380, p=4.74e-4); Frontal lobe (FroL n=54, 14 patients: SCN3B r=+0.271, p=0.0187; SCN3B-SCN1B r=+0.357, p=0.0299)"
+mouse_visp_34c_pvalb_exon_and_nuclear_intron,401,170,r=+0.1860,2.25e-04,"Parsimonious r=+0.234 (p=1.22e-5); raw rho=+0.252 (p=3.21e-7); nuclear unspliced intron Scn3b-Scn1b r=+0.130 (p=0.0148; expressed n=42 rho=+0.414)"
+exact_holdout_size_67pct_donor_split_survival_100draws,110,39,85pct_all_4_gates,NA,"Simulating exact 40%/60% holdout-to-discovery donor count (615 donors): Gate2=90%, Gate3=94%, Gate4=98%, All4=85%; shuffle-seed 101 overall_passed=False"

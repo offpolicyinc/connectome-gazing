@@ -1,0 +1,13 @@
+google-crc32c>=1.5
+h5py>=3.11
+numpy>=2.0
+pandas>=2.2
+polars>=1.0
+pyarrow>=16.0
+rdata>=1.0
+remfile>=0.1.12
+requests>=2.31
+scikit-learn>=1.5
+scipy>=1.13
+statsmodels>=0.14
+urllib3>=2.2

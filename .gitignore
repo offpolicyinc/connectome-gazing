@@ -1,0 +1,17 @@
+# Virtual environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+
+# Streamed and downloaded raw dataset caches
+datasets/*/cache/
+datasets/*/bridge/cache/
+datasets/fly_connectomes/raw/
+
+# Generated standalone SVG outputs and temporary verification scratch files
+figures/svg/
+*_check.json
+/tmp_*

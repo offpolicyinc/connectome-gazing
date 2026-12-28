@@ -1,0 +1,215 @@
+{
+  "conjecture_id": "conjecture_02_divergent_compound_credit_scaling",
+  "title": "Target-Class Bifurcation of Compound Synaptic Credit Scaling Along Divergent Intratelencephalic Pyramidal Axons",
+  "v1dd_independent_mouse_em": {
+    "axon_trajectory_likelihood_controlled_2x2_interaction": {
+      "n_pairs": 41032,
+      "n_presynaptic_axon_clusters": 415,
+      "beta_interaction_log10": 0.105565,
+      "clustered_se": 0.009236,
+      "t_stat": 11.4299,
+      "p_two_sided": 1.7529867461450932e-26,
+      "axon_log_likelihood_beta": 0.003195
+    },
+    "by_presynaptic_it_subclass": {
+      "L2/3 IT": {
+        "n_pairs": 24009,
+        "ee_geometric_fold_multi_over_single": 1.387,
+        "ei_geometric_fold_multi_over_single": 1.0334,
+        "diff_in_diff_log10": 0.12782
+      },
+      "L4 IT": {
+        "n_pairs": 5412,
+        "ee_geometric_fold_multi_over_single": 1.2501,
+        "ei_geometric_fold_multi_over_single": 1.0556,
+        "diff_in_diff_log10": 0.07345
+      },
+      "L5 IT": {
+        "n_pairs": 4535,
+        "ee_geometric_fold_multi_over_single": 1.2642,
+        "ei_geometric_fold_multi_over_single": 1.0887,
+        "diff_in_diff_log10": 0.06489
+      },
+      "L6 CT/IT": {
+        "n_pairs": 7076,
+        "ee_geometric_fold_multi_over_single": 1.2396,
+        "ei_geometric_fold_multi_over_single": 1.0773,
+        "diff_in_diff_log10": 0.06095
+      }
+    },
+    "v1dd_m409828_2p_coregistered_ee_cotuning_vs_cleft": {
+      "n": 221,
+      "r": 0.08012,
+      "t_stat": 1.1895,
+      "p_two_sided": 0.23551577235701543,
+      "df": 219
+    }
+  },
+  "h01_human_temporal_cortex_em": {
+    "modality_boundary_note": "Human H01 CREST tables do not segment 3D PSD cleft voxel volumes (cleft_size), so unitary active-zone volume enlargement cannot be directly tested in H01. Instead, H01 directly tests Conjecture 02's compensatory single-axon integer multiplicity prediction (divergent human pyramidal axons allocate higher synapse multiplicity N onto inhibitory interneuron dendrites than excitatory pyramidal dendrites) and 3D inter-contact spacing across cortical layers L2-L6.",
+    "within_single_human_axon_compensatory_EI_over_EE_multiplicity_log10": {
+      "n": 2216,
+      "mean": 0.073298,
+      "sem": 0.003531,
+      "median": 0.0,
+      "geometric_fold_10pow": 1.1839,
+      "t_stat": 20.7604,
+      "p_two_sided": 1.2771965707054749e-87,
+      "wilcoxon_p_two_sided": 3.743427613095422e-76,
+      "sign_consistent_count": 988,
+      "sign_consistent_fraction": 0.4458
+    },
+    "by_human_presynaptic_cortical_layer": {
+      "L2": {
+        "n": 934,
+        "mean": 0.092407,
+        "sem": 0.005438,
+        "median": 0.033965,
+        "geometric_fold_10pow": 1.2371,
+        "t_stat": 16.9919,
+        "p_two_sided": 1.2749618906302474e-56,
+        "wilcoxon_p_two_sided": 5.948856825765297e-52,
+        "sign_consistent_count": 488,
+        "sign_consistent_fraction": 0.5225
+      },
+      "L3": {
+        "n": 559,
+        "mean": 0.032785,
+        "sem": 0.005946,
+        "median": 0.0,
+        "geometric_fold_10pow": 1.0784,
+        "t_stat": 5.5141,
+        "p_two_sided": 5.36694461141729e-08,
+        "wilcoxon_p_two_sided": 1.399049430979696e-05,
+        "sign_consistent_count": 180,
+        "sign_consistent_fraction": 0.322
+      },
+      "L4": {
+        "n": 512,
+        "mean": 0.08413,
+        "sem": 0.007583,
+        "median": 0.0,
+        "geometric_fold_10pow": 1.2138,
+        "t_stat": 11.0947,
+        "p_two_sided": 8.945768855726762e-26,
+        "wilcoxon_p_two_sided": 3.3072652125530256e-23,
+        "sign_consistent_count": 248,
+        "sign_consistent_fraction": 0.4844
+      },
+      "L5": {
+        "n": 169,
+        "mean": 0.081467,
+        "sem": 0.015353,
+        "median": 0.0,
+        "geometric_fold_10pow": 1.2063,
+        "t_stat": 5.3062,
+        "p_two_sided": 3.495255403760876e-07,
+        "wilcoxon_p_two_sided": 3.3142637918028655e-06,
+        "sign_consistent_count": 64,
+        "sign_consistent_fraction": 0.3787
+      },
+      "L6": {
+        "n": 32,
+        "mean": 0.014205,
+        "sem": 0.02918,
+        "median": 0.0,
+        "geometric_fold_10pow": 1.0332,
+        "t_stat": 0.4868,
+        "p_two_sided": 0.62981193037467,
+        "wilcoxon_p_two_sided": 0.5943697647293431,
+        "sign_consistent_count": 4,
+        "sign_consistent_fraction": 0.125
+      }
+    },
+    "multisynaptic_3d_intercontact_spacing_um_EE_vs_EI": {
+      "n_EE_multi": 1263,
+      "n_EI_multi": 2583,
+      "mean_EE_multi": 38.546083,
+      "sem_EE_multi": 1.650015,
+      "median_EE_multi": 11.586073,
+      "mean_EI_multi": 35.074865,
+      "sem_EI_multi": 0.870798,
+      "median_EI_multi": 18.051149,
+      "ratio_mean_a_over_b": 1.099,
+      "welch_t": 1.8605,
+      "welch_p_two_sided": 0.06295616518104483,
+      "mannwhitney_p_two_sided": 0.0007778543682400693
+    }
+  },
+  "neuropixels_30khz_monosynaptic_ccg": {
+    "available": true,
+    "n_sessions": 9,
+    "all_monosynaptic_EE_vs_EI_spike_transmission_efficacy": {
+      "n_EE": 732,
+      "n_EI": 1350,
+      "mean_EE": 0.014134,
+      "sem_EE": 0.00065,
+      "median_EE": 0.00843,
+      "mean_EI": 0.027678,
+      "sem_EI": 0.000812,
+      "median_EI": 0.017948,
+      "ratio_mean_a_over_b": 0.5107,
+      "welch_t": -13.0152,
+      "welch_p_two_sided": 2.8089001588943903e-37,
+      "mannwhitney_p_two_sided": 8.58619954211221e-63
+    },
+    "all_monosynaptic_EE_vs_EI_short_ISI_burst_facilitation_log10": {
+      "n_EE": 599,
+      "n_EI": 1208,
+      "mean_EE": 0.047965,
+      "sem_EE": 0.018382,
+      "median_EE": 0.05898,
+      "mean_EI": -0.04444,
+      "sem_EI": 0.009824,
+      "median_EI": -0.024292,
+      "ratio_mean_a_over_b": 1.0793,
+      "welch_t": 4.4335,
+      "welch_p_two_sided": 1.0354750933191053e-05,
+      "mannwhitney_p_two_sided": 2.274991462478999e-06
+    },
+    "all_monosynaptic_EE_vs_EI_natural_movie_cotuning_r": {
+      "n_EE": 732,
+      "n_EI": 1350,
+      "mean_EE": 0.136314,
+      "sem_EE": 0.008496,
+      "median_EE": 0.127101,
+      "mean_EI": 0.13697,
+      "sem_EI": 0.006646,
+      "median_EI": 0.140136,
+      "ratio_mean_a_over_b": 0.9952,
+      "welch_t": -0.0609,
+      "welch_p_two_sided": 0.9514658688789495,
+      "mannwhitney_p_two_sided": 0.5394243980112242
+    },
+    "within_single_divergent_30khz_RS_unit_log10_EI_over_EE_efficacy": {
+      "n": 289,
+      "mean": 0.376502,
+      "sem": 0.033177,
+      "median": 0.310302,
+      "geometric_fold_10pow": 2.3796,
+      "t_stat": 11.3482,
+      "p_two_sided": 6.44713679146537e-25,
+      "wilcoxon_p_two_sided": 5.860087849118312e-23
+    },
+    "within_single_divergent_30khz_RS_unit_EE_minus_EI_burst_facilitation_log10": {
+      "n": 235,
+      "mean": 0.140875,
+      "sem": 0.033286,
+      "median": 0.102524,
+      "geometric_fold_10pow": 1.3832,
+      "t_stat": 4.2322,
+      "p_two_sided": 3.32473730339853e-05,
+      "wilcoxon_p_two_sided": 3.77696839639474e-05
+    },
+    "within_single_divergent_30khz_RS_unit_EE_minus_EI_movie_cotuning": {
+      "n": 289,
+      "mean": -0.02179,
+      "sem": 0.014663,
+      "median": -0.022169,
+      "geometric_fold_10pow": 0.9511,
+      "t_stat": -1.486,
+      "p_two_sided": 0.1383701941661309,
+      "wilcoxon_p_two_sided": 0.07456579428149292
+    }
+  }
+}

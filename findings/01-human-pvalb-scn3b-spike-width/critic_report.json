@@ -1,0 +1,90 @@
+{
+  "finding_id": "01-scn3b-scn1b-human-pvalb-spike-divergence",
+  "track": "06-patchseq-biophysics",
+  "passed_critic": true,
+  "overall_verdict": "CERTIFIED_FOR_BLIND_HOLDOUT",
+  "verify_py_sha256": "0759dfc7a7cdac67f4a8b3a2510a6894838457e9479ec6d8e34b863281e07777",
+  "interestingness_score_out_of_10": 9.2,
+  "grade_as_written": "B+",
+  "gates_passed": {
+    "gate_a_interestingness_and_effect_size": true,
+    "gate_b_fulltext_literature_novelty": true,
+    "gate_c_statistical_and_physical_confounders": true,
+    "gate_d_verify_py_zero_leakage_and_shuffle_collapse": true
+  },
+  "discovery_reproduction_check": {
+    "exact_byte_reproduction": true,
+    "discovery_overall_passed": true,
+    "shuffle_seed_101_overall_passed": false,
+    "human_vs_mouse_visp_scn3b_delta_log2": 2.266,
+    "human_vs_mouse_visp_scn3b_minus_scn1b_delta_log2": 4.7295,
+    "genome_wide_human_gained_ortholog_rank": "1 / 3257",
+    "human_strict_pvalb_n": 164,
+    "human_strict_pvalb_donors": 48,
+    "human_scn3b_ap_halfwidth_raw_rho": 0.38281,
+    "human_scn3b_ap_halfwidth_ttype_r": 0.34901,
+    "human_scn3b_ap_halfwidth_ttype_p_donor_cluster": 3.63e-05,
+    "human_scn3b_ap_halfwidth_plus_15ch_r": 0.24982,
+    "human_scn3b_ap_halfwidth_plus_15ch_p_donor_cluster": 0.00139,
+    "human_scn3b_ap_halfwidth_donor_fe_r": 0.36593,
+    "human_scn3b_downstroke_ttype_r": -0.31703,
+    "human_fresh_acute_ap_halfwidth_r": 0.42811,
+    "mouse_visp_34c_pvalb_n": 401,
+    "mouse_visp_scn3b_minus_scn1b_ap_halfwidth_parsim_r": 0.23384,
+    "mouse_visp_scn3b_minus_scn1b_ap_halfwidth_ttype_r": 0.18597,
+    "mouse_visp_nuclear_intron_ap_halfwidth_r": 0.12994
+  },
+  "adversarial_torture_tests": {
+    "pyramidal_neuropil_aspiration_kill_test": {
+      "scn3b_vs_contam_exc_neuropil_spearman_rho": -0.007,
+      "scn3b_vs_contam_exc_neuropil_p": 0.924,
+      "controlling_8_pyramidal_markers_r": 0.33828,
+      "controlling_8_pyramidal_markers_p_donor_cluster": 7.368e-05,
+      "strict_SLC17A7_zero_and_SST_zero_n": 126,
+      "strict_SLC17A7_zero_and_SST_zero_r": 0.30513,
+      "strict_SLC17A7_zero_and_SST_zero_p_donor_cluster": 0.0003969
+    },
+    "expanded_125_ion_channel_interactome_svd_control": {
+      "n_expressed_ion_channel_genes_controlled": 125,
+      "top10_svd_pcs_ap_halfwidth_r_and_p": [0.2671, 0.002175],
+      "top15_svd_pcs_ap_halfwidth_r_and_p": [0.251, 0.006824],
+      "top20_svd_pcs_ap_halfwidth_r_and_p": [0.2458, 0.01675],
+      "top20_svd_pcs_downstroke_r_and_p": [-0.2492, 0.001662]
+    },
+    "electrode_filtering_and_subthreshold_qc_control": {
+      "simultaneous_upstroke_vrest_threshold_peak_rin_ap_halfwidth_r": 0.2224,
+      "simultaneous_upstroke_vrest_threshold_peak_rin_ap_halfwidth_p": 0.02443,
+      "simultaneous_upstroke_vrest_threshold_peak_rin_downstroke_r": -0.2209,
+      "simultaneous_upstroke_vrest_threshold_peak_rin_downstroke_p": 0.0241
+    },
+    "cortical_lobe_replication": {
+      "temporal_lobe_TemL_n107_donors32_scn3b_r_and_p": [0.363, 0.001265],
+      "temporal_lobe_TemL_scn3b_minus_scn1b_r_and_p": [0.38, 0.0004744],
+      "frontal_lobe_FroL_n54_donors14_scn3b_r_and_p": [0.271, 0.01869],
+      "frontal_lobe_FroL_scn3b_minus_scn1b_r_and_p": [0.357, 0.02993]
+    },
+    "exact_holdout_size_67pct_donor_split_power_100draws": {
+      "gate_2_survival_pct": 90,
+      "gate_3_survival_pct": 94,
+      "gate_4_survival_pct": 98,
+      "all_4_gates_joint_survival_pct": 85
+    }
+  },
+  "literature_audit_summary": {
+    "core_human_pvalb_scn1b_to_scn3b_spike_broadening_unreported": true,
+    "closest_precedents_checked_fulltext": [
+      "Lee, Dalley et al., Science 2023 (PMC10906540: 0 full-text mentions of SCN3B or SCN1B)",
+      "Bakos et al., 2025 (PMC12798858: human vs mouse fast-spiking PV interneuron physiology; 0 full-text mentions of SCN3B or SCN1B)",
+      "Wilbers et al., Sci. Adv. 2023a (PMC10569701) & Sci. Adv. 2023b (PMC10569700: human fast-spiking specializations and human Na+/K+ channel gating properties; 0 full-text mentions of SCN3B or SCN1B)",
+      "Hodge et al., Nature 2019 (PMC6919571) & Bakken et al., Nature 2021 (PMC8494648) & Jorstad et al., Science 2023 (PMC10575664): 0 full-text mentions of SCN3B/SCN1B PVALB divergence",
+      "Tripathy et al., Nat. Commun. 2017 (PMC5658656) & Bomkamp et al., eNeuro 2019 (PMC6767919): 0 full-text mentions of SCN3B or SCN1B",
+      "Zemel et al., eLife 2023 (PMC10241522: uses SCN3B ISH solely as an anatomical boundary marker for zebra finch arcopallium)",
+      "Cusdin et al., J. Biol. Chem. 2010 (285:33405-33412, PMID:20675377: heterologous Nav beta-3 multiphasic gating & fast inactivation; NB: README mis-cites journal as Traffic 2010, conflating with Cusdin et al., Traffic 2008)"
+    ],
+    "required_post_holdout_readme_edits": [
+      "Fix citation venue error: replace 'Cusdin et al., Traffic 2010' with 'Cusdin et al., J. Biol. Chem. 2010 (285:33405-33412, PMID: 20675377)' (and Cusdin et al., Traffic 2008 if referencing trafficking).",
+      "Cite Wilbers et al., Sci. Adv. 2023 (9:eadf0708, PMC10569701 & 9:eade3300, PMC10569700) under [PARTIALLY KNOWN] for human fast-spiking and Na+/K+ channel gating biophysics.",
+      "Report zero pyramidal neuropil aspiration correlation (rho = -0.007; strict SLC17A7 == 0 & SST == 0 r = +0.305, p = 3.97e-4), 125-ion-channel 20-PC SVD survival (r = +0.246, p = 0.0168; downstroke r = -0.249, p = 0.00166), simultaneous upstroke/V_rest/threshold/peak/R_in control (r = +0.222, p = 0.0244), and TemL (r = +0.363) + FroL (r = +0.271) lobe replication."
+    ]
+  }
+}

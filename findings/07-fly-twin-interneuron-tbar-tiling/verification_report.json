@@ -1,0 +1,186 @@
+{
+  "twin_pairs": [
+    {
+      "side": "L",
+      "cell_a": 10096,
+      "type_a": "lLN2F_a",
+      "cell_b": 10459,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 265,
+      "axon_expected_shared_tbars": 518.8,
+      "obs_over_exp": 0.5108
+    },
+    {
+      "side": "L",
+      "cell_a": 10133,
+      "type_a": "lLN2F_b",
+      "cell_b": 10376,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 570,
+      "axon_expected_shared_tbars": 1528.5,
+      "obs_over_exp": 0.3729
+    },
+    {
+      "side": "R",
+      "cell_a": 10169,
+      "type_a": "lLN2F_b",
+      "cell_b": 10515,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 619,
+      "axon_expected_shared_tbars": 1843.8,
+      "obs_over_exp": 0.3357
+    },
+    {
+      "side": "R",
+      "cell_a": 10201,
+      "type_a": "lLN2T_c",
+      "cell_b": 10650,
+      "type_b": "lLN2T_c",
+      "observed_shared_tbars": 36,
+      "axon_expected_shared_tbars": 115.1,
+      "obs_over_exp": 0.3129
+    },
+    {
+      "side": "R",
+      "cell_a": 10254,
+      "type_a": "lLN2F_a",
+      "cell_b": 10456,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 227,
+      "axon_expected_shared_tbars": 677.3,
+      "obs_over_exp": 0.3351
+    },
+    {
+      "side": "L",
+      "cell_a": 11399,
+      "type_a": "lLN2T_d",
+      "cell_b": 11556,
+      "type_b": "lLN2T_d",
+      "observed_shared_tbars": 64,
+      "axon_expected_shared_tbars": 170.4,
+      "obs_over_exp": 0.3756
+    },
+    {
+      "side": "L",
+      "cell_a": 11517,
+      "type_a": "lLN2T_c",
+      "cell_b": 527470,
+      "type_b": "lLN2T_c",
+      "observed_shared_tbars": 43,
+      "axon_expected_shared_tbars": 120.2,
+      "obs_over_exp": 0.3578
+    },
+    {
+      "side": "R",
+      "cell_a": 11788,
+      "type_a": "lLN2T_d",
+      "cell_b": 519242,
+      "type_b": "lLN2T_d",
+      "observed_shared_tbars": 85,
+      "axon_expected_shared_tbars": 194.8,
+      "obs_over_exp": 0.4365
+    },
+    {
+      "side": "L",
+      "cell_a": 13431,
+      "type_a": "lLN2T_b",
+      "cell_b": 14243,
+      "type_b": "lLN2T_b",
+      "observed_shared_tbars": 171,
+      "axon_expected_shared_tbars": 712.1,
+      "obs_over_exp": 0.2401
+    },
+    {
+      "side": "R",
+      "cell_a": 16460,
+      "type_a": "lLN2T_b",
+      "cell_b": 67052,
+      "type_b": "lLN2T_b",
+      "observed_shared_tbars": 199,
+      "axon_expected_shared_tbars": 980.4,
+      "obs_over_exp": 0.203
+    }
+  ],
+  "nontwin_lLN2F_ab_controls": [
+    {
+      "side": "L",
+      "cell_a": 10096,
+      "type_a": "lLN2F_a",
+      "cell_b": 10133,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 1821,
+      "axon_expected_shared_tbars": 810.0,
+      "obs_over_exp": 2.2482
+    },
+    {
+      "side": "L",
+      "cell_a": 10096,
+      "type_a": "lLN2F_a",
+      "cell_b": 10376,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 1919,
+      "axon_expected_shared_tbars": 916.9,
+      "obs_over_exp": 2.0928
+    },
+    {
+      "side": "L",
+      "cell_a": 10133,
+      "type_a": "lLN2F_b",
+      "cell_b": 10459,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 1912,
+      "axon_expected_shared_tbars": 884.1,
+      "obs_over_exp": 2.1627
+    },
+    {
+      "side": "R",
+      "cell_a": 10169,
+      "type_a": "lLN2F_b",
+      "cell_b": 10254,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 1854,
+      "axon_expected_shared_tbars": 1123.2,
+      "obs_over_exp": 1.6507
+    },
+    {
+      "side": "R",
+      "cell_a": 10169,
+      "type_a": "lLN2F_b",
+      "cell_b": 10456,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 1874,
+      "axon_expected_shared_tbars": 1096.0,
+      "obs_over_exp": 1.7099
+    },
+    {
+      "side": "R",
+      "cell_a": 10254,
+      "type_a": "lLN2F_a",
+      "cell_b": 10515,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 1830,
+      "axon_expected_shared_tbars": 1096.4,
+      "obs_over_exp": 1.6691
+    },
+    {
+      "side": "L",
+      "cell_a": 10376,
+      "type_a": "lLN2F_b",
+      "cell_b": 10459,
+      "type_b": "lLN2F_a",
+      "observed_shared_tbars": 1980,
+      "axon_expected_shared_tbars": 975.4,
+      "obs_over_exp": 2.03
+    },
+    {
+      "side": "R",
+      "cell_a": 10456,
+      "type_a": "lLN2F_a",
+      "cell_b": 10515,
+      "type_b": "lLN2F_b",
+      "observed_shared_tbars": 1840,
+      "axon_expected_shared_tbars": 1114.7,
+      "obs_over_exp": 1.6506
+    }
+  ]
+}

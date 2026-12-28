@@ -1,0 +1,869 @@
+{
+  "flywire_ground_truth_known_nt": {
+    "dataset": "FlyWire v783 (STRICT Ground-Truth known_nt ONLY)",
+    "by_nt": {
+      "gaba": {
+        "n_neurons": 141,
+        "n_unique_types": 47,
+        "pooled_return_frac": 0.18400746641582644,
+        "per_neuron_mean": 0.1442488324233482,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.425531914893617,
+        "per_type_mean_ci95": [
+          0.10139627784954093,
+          0.045965904504812534,
+          0.16440239011690072
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.2553191489361702
+      },
+      "glutamate": {
+        "n_neurons": 5,
+        "n_unique_types": 3,
+        "pooled_return_frac": 0.0029468289557975655,
+        "per_neuron_mean": 0.007733131871483607,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.4,
+        "per_type_mean_ci95": [
+          0.011598915734827403,
+          0.0,
+          0.030927835051546393
+        ],
+        "per_type_median": 0.0038689121529358215,
+        "frac_types_return_ge5pct": 0.0
+      },
+      "acetylcholine": {
+        "n_neurons": 363,
+        "n_unique_types": 95,
+        "pooled_return_frac": 0.008972782860465631,
+        "per_neuron_mean": 0.00538504394687481,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.21212121212121213,
+        "per_type_mean_ci95": [
+          0.004722804233307904,
+          0.0012531004339990791,
+          0.010908391697154877
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.010526315789473684
+      }
+    },
+    "p_type_gaba_gt_glu": 0.6801164104162702
+  },
+  "flywire_gt_onto_sensory": [
+    {
+      "nt": "glutamate",
+      "syn": 26,
+      "n_pre": 3
+    },
+    {
+      "nt": "gaba",
+      "syn": 27246,
+      "n_pre": 119
+    }
+  ],
+  "banc_ground_truth_verified_nt": {
+    "dataset": "BANC v888 (STRICT neurotransmitter_verified ONLY)",
+    "by_nt": {
+      "gaba": {
+        "n_neurons": 1927,
+        "n_unique_types": 543,
+        "pooled_return_frac": 0.06801367978301034,
+        "per_neuron_mean": 0.11714895141462808,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.28801245459263103,
+        "per_type_mean_ci95": [
+          0.11324758087952684,
+          0.09253100581265385,
+          0.13557444630990237
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.21915285451197053
+      },
+      "glutamate": {
+        "n_neurons": 249,
+        "n_unique_types": 100,
+        "pooled_return_frac": 0.0026383710926297676,
+        "per_neuron_mean": 0.0054666274454694495,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.028112449799196786,
+        "per_type_mean_ci95": [
+          0.007255530577884854,
+          6.20270889008847e-05,
+          0.019792000601602404
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.03
+      },
+      "acetylcholine": {
+        "n_neurons": 1894,
+        "n_unique_types": 595,
+        "pooled_return_frac": 0.0011981349659870555,
+        "per_neuron_mean": 0.0010221260543538534,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.0395987328405491,
+        "per_type_mean_ci95": [
+          0.0007901562457208752,
+          0.00026506940640945296,
+          0.0014790141032283012
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.0033613445378151263
+      }
+    },
+    "p_type_gaba_gt_glu": 3.790127588815703e-09
+  },
+  "manc_lacin_hemilineage_gt": {
+    "dataset": "MANC v1.0 (STRICT Lacin 2019 FISH-Verified Hemilineages ONLY)",
+    "by_nt": {
+      "gaba": {
+        "n_neurons": 2689,
+        "n_unique_types": 413,
+        "pooled_return_frac": 0.0437248122159971,
+        "per_neuron_mean": 0.07547342082432246,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.29490516920788395,
+        "per_type_mean_ci95": [
+          0.0602589209706059,
+          0.04472513658769386,
+          0.07738846857529123
+        ],
+        "per_type_median": 0.0004588815236044281,
+        "frac_types_return_ge5pct": 0.14769975786924938
+      },
+      "glutamate": {
+        "n_neurons": 1037,
+        "n_unique_types": 133,
+        "pooled_return_frac": 0.0009920015356630798,
+        "per_neuron_mean": 0.000989635905704121,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.05785920925747348,
+        "per_type_mean_ci95": [
+          0.0011232992075080152,
+          0.000494238222293834,
+          0.002090218907149071
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.007518796992481203
+      },
+      "acetylcholine": {
+        "n_neurons": 3296,
+        "n_unique_types": 531,
+        "pooled_return_frac": 0.0007715168518169094,
+        "per_neuron_mean": 0.0008121281209845798,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.045813106796116505,
+        "per_type_mean_ci95": [
+          0.0010913722509193304,
+          0.0006011041961944024,
+          0.0018679972893184702
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.0018832391713747645
+      }
+    },
+    "p_type_gaba_gt_glu": 6.294409014228858e-09
+  },
+  "fanc_5th_connectome_lacin_gt": {
+    "dataset": "FANC (5th Connectome, Female VNC, Pure Lacin Hemilineage GT)",
+    "by_nt": {
+      "gaba": {
+        "n_neurons": 1109,
+        "n_unique_types": 1109,
+        "pooled_return_frac": 0.05602876353570843,
+        "per_neuron_mean": 0.052457562746979707,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.26149684400360684,
+        "per_type_mean_ci95": [
+          0.052457562746979707,
+          0.04420508863353283,
+          0.06117809366294465
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.17132551848512173
+      },
+      "glutamate": {
+        "n_neurons": 331,
+        "n_unique_types": 331,
+        "pooled_return_frac": 0.004455204108981147,
+        "per_neuron_mean": 0.004587167699124436,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.09667673716012085,
+        "per_type_mean_ci95": [
+          0.004587167699124436,
+          0.0024143272768233953,
+          0.0074747878537010475
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.01812688821752266
+      },
+      "acetylcholine": {
+        "n_neurons": 1067,
+        "n_unique_types": 1067,
+        "pooled_return_frac": 0.0018218972351478444,
+        "per_neuron_mean": 0.0024943793962534672,
+        "per_neuron_median": 0.0,
+        "frac_neurons_returning_ge5_syn": 0.07310215557638237,
+        "per_type_mean_ci95": [
+          0.002494379396253467,
+          0.0015702152232002207,
+          0.0036222158276704953
+        ],
+        "per_type_median": 0.0,
+        "frac_types_return_ge5pct": 0.008434864104967198
+      }
+    },
+    "p_type_gaba_gt_glu": 2.1960751689803663e-11
+  },
+  "fanc_lacin_onto_sensory_w5": [
+    {
+      "nt": "gaba",
+      "syn": 42464,
+      "n_pre": 396
+    },
+    {
+      "nt": "glutamate",
+      "syn": 634,
+      "n_pre": 26
+    }
+  ],
+  "full_per_type": {
+    "FlyWire_v783": {
+      "dataset": "FlyWire v783 (All Central/Asc/Desc)",
+      "by_nt": {
+        "gaba": {
+          "n_neurons": 1094,
+          "n_unique_types": 441,
+          "pooled_return_frac": 0.16520528275571889,
+          "per_neuron_mean": 0.12894868147767655,
+          "per_neuron_median": 0.009402102523940347,
+          "frac_neurons_returning_ge5_syn": 0.5457038391224863,
+          "per_type_mean_ci95": [
+            0.0983888125446559,
+            0.08089230537123998,
+            0.11688942977955682
+          ],
+          "per_type_median": 0.00662102460507272,
+          "frac_types_return_ge5pct": 0.2766439909297052
+        },
+        "glutamate": {
+          "n_neurons": 480,
+          "n_unique_types": 196,
+          "pooled_return_frac": 0.012384936846883526,
+          "per_neuron_mean": 0.02302510755379675,
+          "per_neuron_median": 0.0021147664700785418,
+          "frac_neurons_returning_ge5_syn": 0.3104166666666667,
+          "per_type_mean_ci95": [
+            0.02164171151933421,
+            0.012003874888245532,
+            0.03303025830231195
+          ],
+          "per_type_median": 0.002371985356814186,
+          "frac_types_return_ge5pct": 0.0663265306122449
+        },
+        "acetylcholine": {
+          "n_neurons": 1602,
+          "n_unique_types": 610,
+          "pooled_return_frac": 0.010681931718161706,
+          "per_neuron_mean": 0.009533563320063098,
+          "per_neuron_median": 0.0011344478334169852,
+          "frac_neurons_returning_ge5_syn": 0.23845193508114856,
+          "per_type_mean_ci95": [
+            0.009592125137236625,
+            0.006676766346100207,
+            0.013047546862852467
+          ],
+          "per_type_median": 0.001271575715894444,
+          "frac_types_return_ge5pct": 0.03278688524590164
+        }
+      },
+      "p_type_gaba_gt_glu": 2.8845509552268196e-08
+    },
+    "BANC_v888": {
+      "dataset": "BANC v888 (All Central/VNC/Asc/Desc)",
+      "by_nt": {
+        "gaba": {
+          "n_neurons": 3451,
+          "n_unique_types": 1134,
+          "pooled_return_frac": 0.07719531881058957,
+          "per_neuron_mean": 0.0930015462098987,
+          "per_neuron_median": 0.0,
+          "frac_neurons_returning_ge5_syn": 0.3239640683859751,
+          "per_type_mean_ci95": [
+            0.08333246852358106,
+            0.07251768896401928,
+            0.09463016075745784
+          ],
+          "per_type_median": 0.0,
+          "frac_types_return_ge5pct": 0.2239858906525573
+        },
+        "glutamate": {
+          "n_neurons": 1215,
+          "n_unique_types": 414,
+          "pooled_return_frac": 0.002142681774557142,
+          "per_neuron_mean": 0.0018145624670821148,
+          "per_neuron_median": 0.0,
+          "frac_neurons_returning_ge5_syn": 0.056790123456790124,
+          "per_type_mean_ci95": [
+            0.0015931397699668279,
+            0.0009280541659666483,
+            0.0024795929629980416
+          ],
+          "per_type_median": 0.0,
+          "frac_types_return_ge5pct": 0.004830917874396135
+        },
+        "acetylcholine": {
+          "n_neurons": 3882,
+          "n_unique_types": 1320,
+          "pooled_return_frac": 0.006017644175638456,
+          "per_neuron_mean": 0.0024867557150962385,
+          "per_neuron_median": 0.0,
+          "frac_neurons_returning_ge5_syn": 0.05692941782586296,
+          "per_type_mean_ci95": [
+            0.0026731163746711185,
+            0.0016605039881949495,
+            0.0039699477725154905
+          ],
+          "per_type_median": 0.0,
+          "frac_types_return_ge5pct": 0.010606060606060607
+        }
+      },
+      "p_type_gaba_gt_glu": 3.7956801291090963e-26
+    },
+    "MANC_v1.0": {
+      "dataset": "MANC v1.0 (All VNC/Asc/Desc)",
+      "by_nt": {
+        "gaba": {
+          "n_neurons": 3798,
+          "n_unique_types": 1024,
+          "pooled_return_frac": 0.06009360871927946,
+          "per_neuron_mean": 0.07237098045902467,
+          "per_neuron_median": 0.00306999603526914,
+          "frac_neurons_returning_ge5_syn": 0.47367035281727227,
+          "per_type_mean_ci95": [
+            0.0743693577291928,
+            0.06517156798487414,
+            0.08418107298809913
+          ],
+          "per_type_median": 0.006594062692861785,
+          "frac_types_return_ge5pct": 0.2353515625
+        },
+        "glutamate": {
+          "n_neurons": 1852,
+          "n_unique_types": 503,
+          "pooled_return_frac": 0.005502582838177828,
+          "per_neuron_mean": 0.005397559845994306,
+          "per_neuron_median": 0.0012262457182897818,
+          "frac_neurons_returning_ge5_syn": 0.27213822894168466,
+          "per_type_mean_ci95": [
+            0.009539072635054493,
+            0.00789442100012905,
+            0.011364367083120903
+          ],
+          "per_type_median": 0.0026515151515151517,
+          "frac_types_return_ge5pct": 0.03578528827037773
+        },
+        "acetylcholine": {
+          "n_neurons": 4415,
+          "n_unique_types": 1238,
+          "pooled_return_frac": 0.002994634389160916,
+          "per_neuron_mean": 0.003354928910507182,
+          "per_neuron_median": 0.000998003992015968,
+          "frac_neurons_returning_ge5_syn": 0.25911664779161947,
+          "per_type_mean_ci95": [
+            0.004400047683096402,
+            0.003909421099688768,
+            0.004924223365824979
+          ],
+          "per_type_median": 0.001429350331289033,
+          "frac_types_return_ge5pct": 0.007269789983844911
+        }
+      },
+      "p_type_gaba_gt_glu": 1.085394460903563e-14
+    },
+    "MaleCNS_v1.0": {
+      "dataset": "MaleCNS v1.0 (All Central/VNC/Asc/Desc)",
+      "by_nt": {
+        "gaba": {
+          "n_neurons": 4179,
+          "n_unique_types": 1195,
+          "pooled_return_frac": 0.08804401046562195,
+          "per_neuron_mean": 0.0817426309736708,
+          "per_neuron_median": 0.002466091245376079,
+          "frac_neurons_returning_ge5_syn": 0.43240009571667865,
+          "per_type_mean_ci95": [
+            0.06849897154668728,
+            0.059179039186309935,
+            0.07811731593082992
+          ],
+          "per_type_median": 0.0027074316333540655,
+          "frac_types_return_ge5pct": 0.18828451882845187
+        },
+        "glutamate": {
+          "n_neurons": 1696,
+          "n_unique_types": 487,
+          "pooled_return_frac": 0.006325780370879312,
+          "per_neuron_mean": 0.008592514873823759,
+          "per_neuron_median": 0.0007473841554559044,
+          "frac_neurons_returning_ge5_syn": 0.22464622641509435,
+          "per_type_mean_ci95": [
+            0.00713793214634544,
+            0.004308111809658797,
+            0.010624884443490553
+          ],
+          "per_type_median": 0.000847457627118644,
+          "frac_types_return_ge5pct": 0.01642710472279261
+        },
+        "acetylcholine": {
+          "n_neurons": 5205,
+          "n_unique_types": 1508,
+          "pooled_return_frac": 0.004191112742708107,
+          "per_neuron_mean": 0.0032217785655272438,
+          "per_neuron_median": 0.0005688282138794084,
+          "frac_neurons_returning_ge5_syn": 0.2282420749279539,
+          "per_type_mean_ci95": [
+            0.002966528407082699,
+            0.0025115809064857296,
+            0.003495074491030082
+          ],
+          "per_type_median": 0.0007203175149187323,
+          "frac_types_return_ge5pct": 0.006631299734748011
+        }
+      },
+      "p_type_gaba_gt_glu": 1.616580508932406e-19
+    }
+  },
+  "banc_unfiltered_all_sensory_classes": [
+    {
+      "cell_class": "bristle_neuron",
+      "gaba": 82304,
+      "glutamate": 99,
+      "gaba_share": 0.9987985874300693
+    },
+    {
+      "cell_class": "chordotonal_organ_neuron",
+      "gaba": 30254,
+      "glutamate": 104,
+      "gaba_share": 0.9965742143751235
+    },
+    {
+      "cell_class": "olfactory_receptor_neuron",
+      "gaba": 26109,
+      "glutamate": 28,
+      "gaba_share": 0.9989287217354708
+    },
+    {
+      "cell_class": "taste_bristle_gustatory_neuron",
+      "gaba": 20655,
+      "glutamate": 7,
+      "gaba_share": 0.9996612138224761
+    },
+    {
+      "cell_class": "hair_plate_neuron",
+      "gaba": 15378,
+      "glutamate": 323,
+      "gaba_share": 0.9794280619068849
+    },
+    {
+      "cell_class": "campaniform_sensillum_neuron",
+      "gaba": 12341,
+      "glutamate": 18,
+      "gaba_share": 0.9985435714863662
+    },
+    {
+      "cell_class": "multidendritic_neuron",
+      "gaba": 6166,
+      "glutamate": 18,
+      "gaba_share": 0.9970892626131953
+    },
+    {
+      "cell_class": "orphan_neuron",
+      "gaba": 5639,
+      "glutamate": 13,
+      "gaba_share": 0.9976999292285916
+    },
+    {
+      "cell_class": "internal_taste_sensillum_gustatory_neuron",
+      "gaba": 4888,
+      "glutamate": 11,
+      "gaba_share": 0.9977546438048581
+    },
+    {
+      "cell_class": "thermosensory_receptor_neuron",
+      "gaba": 2916,
+      "glutamate": 692,
+      "gaba_share": 0.8082039911308204
+    },
+    {
+      "cell_class": "hygrosensory_receptor_neuron",
+      "gaba": 1709,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": null,
+      "gaba": 1516,
+      "glutamate": 13,
+      "gaba_share": 0.9914977109221713
+    },
+    {
+      "cell_class": "taste_peg_gustatory_neuron",
+      "gaba": 1207,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_bristle_tactile_neuron",
+      "gaba": 888,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_peg_tactile_neuron",
+      "gaba": 730,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "internal_sensillum_tactile_neuron",
+      "gaba": 724,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "reproductive_tract_sensory_neuron",
+      "gaba": 157,
+      "glutamate": 36,
+      "gaba_share": 0.8134715025906736
+    },
+    {
+      "cell_class": "photoreceptor_neuron",
+      "gaba": 117,
+      "glutamate": 405,
+      "gaba_share": 0.22413793103448276
+    },
+    {
+      "cell_class": "thoracic_abdominal_segmental_sensory_neuron",
+      "gaba": 112,
+      "glutamate": 7,
+      "gaba_share": 0.9411764705882353
+    },
+    {
+      "cell_class": "nutrient_sensory_neuron",
+      "gaba": 72,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_bristle_neuron",
+      "gaba": 51,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "ascending_neuron",
+      "gaba": 32,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "aorta_neuron",
+      "gaba": 8,
+      "glutamate": 26,
+      "gaba_share": 0.23529411764705882
+    },
+    {
+      "cell_class": "aorta_sensory_neuron",
+      "gaba": 5,
+      "glutamate": 23,
+      "gaba_share": 0.17857142857142858
+    },
+    {
+      "cell_class": "oxygenation_neuron",
+      "gaba": 0,
+      "glutamate": 16,
+      "gaba_share": 0.0
+    }
+  ],
+  "banc_thermosensory_glu_inspect": [
+    {
+      "pre_id": 720575941508931794,
+      "pre_type": "v2LN4",
+      "nt_score": 0.4991,
+      "post_type": "TRN_VP3",
+      "syn": 139
+    },
+    {
+      "pre_id": 720575941551679898,
+      "pre_type": "v2LN4",
+      "nt_score": 0.4454,
+      "post_type": "TRN_VP3",
+      "syn": 129
+    },
+    {
+      "pre_id": 720575941468853259,
+      "pre_type": "v2LN4",
+      "nt_score": 0.5243,
+      "post_type": "TRN_VP3",
+      "syn": 127
+    },
+    {
+      "pre_id": 720575941556335588,
+      "pre_type": "v2LN4",
+      "nt_score": 0.5285,
+      "post_type": "TRN_VP3",
+      "syn": 107
+    },
+    {
+      "pre_id": 720575941480020866,
+      "pre_type": "v2LN4",
+      "nt_score": 0.516,
+      "post_type": "TRN_VP3",
+      "syn": 90
+    },
+    {
+      "pre_id": 720575941529314507,
+      "pre_type": "v2LN4",
+      "nt_score": 0.448,
+      "post_type": "TRN_VP3",
+      "syn": 90
+    },
+    {
+      "pre_id": 720575941732783659,
+      "pre_type": "v2LN39a",
+      "nt_score": 0.498,
+      "post_type": "TRN_VP3",
+      "syn": 10
+    }
+  ],
+  "flywire_unfiltered_all_sensory_groups": [
+    {
+      "sens_group": "olfactory",
+      "gaba": 55951,
+      "glutamate": 181,
+      "gaba_share": 0.9967754578493551
+    },
+    {
+      "sens_group": "head bristle",
+      "gaba": 20936,
+      "glutamate": 34,
+      "gaba_share": 0.9983786361468765
+    },
+    {
+      "sens_group": "wind_gravity",
+      "gaba": 16727,
+      "glutamate": 319,
+      "gaba_share": 0.9812859321835035
+    },
+    {
+      "sens_group": "accessory_pharyngeal_nerve_sensory_group1",
+      "gaba": 9580,
+      "glutamate": 119,
+      "gaba_share": 0.9877306938859677
+    },
+    {
+      "sens_group": "mechanosensory",
+      "gaba": 5786,
+      "glutamate": 8,
+      "gaba_share": 0.9986192613047981
+    },
+    {
+      "sens_group": "taste peg",
+      "gaba": 5552,
+      "glutamate": 18,
+      "gaba_share": 0.9967684021543985
+    },
+    {
+      "sens_group": "auditory",
+      "gaba": 5401,
+      "glutamate": 243,
+      "gaba_share": 0.9569454287739192
+    },
+    {
+      "sens_group": "eye bristle",
+      "gaba": 3906,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "humid",
+      "gaba": 2518,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "sugar",
+      "gaba": 2187,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "glutamate",
+      "gaba": 1980,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "sugar/low_salt",
+      "gaba": 1947,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "unknown_sensory",
+      "gaba": 1814,
+      "glutamate": 2306,
+      "gaba_share": 0.44029126213592235
+    },
+    {
+      "sens_group": "evaporative_cooling",
+      "gaba": 1777,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "bitter",
+      "gaba": 1664,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "unknown",
+      "gaba": 1609,
+      "glutamate": 48,
+      "gaba_share": 0.9710319855159928
+    },
+    {
+      "sens_group": "cold",
+      "gaba": 1567,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "putative_attractive",
+      "gaba": 1412,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "pharyngeal_nerve_sensory_group3",
+      "gaba": 1393,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "pharyngeal_nerve_sensory_group2",
+      "gaba": 1318,
+      "glutamate": 5,
+      "gaba_share": 0.9962207105064248
+    },
+    {
+      "sens_group": "high_salt/heavy_metal",
+      "gaba": 1298,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "dry",
+      "gaba": 1283,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "heating",
+      "gaba": 1218,
+      "glutamate": 12,
+      "gaba_share": 0.9902439024390244
+    },
+    {
+      "sens_group": "cooling",
+      "gaba": 1197,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "pheromone",
+      "gaba": 1115,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "water",
+      "gaba": 1000,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "putative_aversive",
+      "gaba": 960,
+      "glutamate": 14,
+      "gaba_share": 0.9856262833675564
+    },
+    {
+      "sens_group": "visual",
+      "gaba": 811,
+      "glutamate": 320,
+      "gaba_share": 0.7170645446507515
+    },
+    {
+      "sens_group": "ocellar",
+      "gaba": 788,
+      "glutamate": 1534,
+      "gaba_share": 0.33936261843238585
+    },
+    {
+      "sens_group": "grooming",
+      "gaba": 531,
+      "glutamate": 5,
+      "gaba_share": 0.9906716417910447
+    },
+    {
+      "sens_group": "moist",
+      "gaba": 447,
+      "glutamate": 5,
+      "gaba_share": 0.9889380530973452
+    },
+    {
+      "sens_group": "descending",
+      "gaba": 200,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "gustatory",
+      "gaba": 96,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "labial_nerve_sensory_descending",
+      "gaba": 56,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "accessory_pharyngeal_nerve_sensory_group2",
+      "gaba": 41,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": "DRA",
+      "gaba": 39,
+      "glutamate": 5,
+      "gaba_share": 0.8863636363636364
+    },
+    {
+      "sens_group": "pharyngeal_nerve_sensory_group1",
+      "gaba": 39,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "sens_group": null,
+      "gaba": 10,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "finding_id": "01-bouton-mitochondria-target-bifurcation",
+  "track": "07-subcellular-ultrastructure",
+  "passed_critic": true,
+  "overall_verdict": "CERTIFIED_FOR_BLIND_HOLDOUT",
+  "verify_py_sha256": "9b9acefb6137e99988bbfdada3d5a1f2d78e14d5ad8455d701df9b0afe5a2409",
+  "interestingness_score_out_of_10": 8.8,
+  "grade_as_written": "B+",
+  "gates_passed": {
+    "gate_a_interestingness_and_effect_size": true,
+    "gate_b_fulltext_literature_novelty": true,
+    "gate_c_statistical_and_physical_confounders": true,
+    "gate_d_verify_py_zero_leakage_and_shuffle_collapse": true
+  },
+  "discovery_reproduction_check": {
+    "exact_byte_reproduction": true,
+    "discovery_overall_passed": true,
+    "shuffle_seed_101_overall_passed": false,
+    "within_axon_fe_geom_fold_on_excitatory": 1.6126,
+    "within_axon_fe_geom_fold_on_inhibitory": 1.2014,
+    "within_axon_fe_relative_ratio_e_over_i": 1.3423,
+    "beta_within_axon_fe_interaction_log10": 0.128525,
+    "se_two_way_clustered": 0.014602,
+    "t_two_way_clustered": 8.8017,
+    "p_nominal_df123": 1.022e-14,
+    "p_conservative_inhibitory_arm_df10": 5.06e-06,
+    "shuffle_seed_101_beta_fe_log10": -0.027324,
+    "shuffle_seed_101_p_two_way": 0.06331
+  },
+  "adversarial_torture_tests": {
+    "orphan_inhibitory_axon_purification": {
+      "nucleated_inhibitory_axons_passing_lt3pct_pyc_perisomatic_filter": "13/18 (72.2%: bipolar, martinotti, chandelier, unknown_type pass; 4/4 basket fail)",
+      "strictly_divergent_ne1_ni1_fe": {
+        "n_synapses": 33066,
+        "fe_fold_e": 1.6064,
+        "fe_fold_i": 1.2195,
+        "beta_fe_log10": 0.11945,
+        "p_two_way": 4.226e-11
+      },
+      "ne3_and_mito_occupancy_le_80pct_fe": {
+        "n_synapses": 91248,
+        "fe_fold_e": 1.6149,
+        "fe_fold_i": 1.2165,
+        "beta_fe_log10": 0.12427,
+        "p_two_way": 1.201e-05
+      },
+      "strict_nucleated_pyc_somata_only_fe": {
+        "n_synapses": 772,
+        "n_pyc_axons": 86,
+        "fe_fold_e": 1.6362,
+        "fe_fold_i": 1.1531,
+        "beta_fe_log10": 0.152421,
+        "p_two_way": 0.02254
+      },
+      "strict_3d_spine_confirmed_axons_only_fe": {
+        "n_synapses": 742,
+        "n_spine_axons": 83,
+        "fe_fold_e": 1.6346,
+        "fe_fold_i": 1.1166,
+        "beta_fe_log10": 0.16528,
+        "p_two_way": 0.01602
+      }
+    },
+    "distance_threshold_sensitivity": {
+      "bbox_le_0p5_vs_gt_1p5_um_e_vs_i": [1.6881, 1.2221],
+      "bbox_le_1p0_vs_gt_2p0_um_e_vs_i": [1.6368, 1.2034],
+      "bbox_le_1p5_vs_gt_2p5_um_e_vs_i": [1.5604, 1.1806],
+      "bbox_le_2p0_vs_gt_4p0_um_e_vs_i": [1.517, 1.1768],
+      "centroid_le_1p5_vs_gt_3p0_um_e_vs_i": [1.6272, 1.2026]
+    },
+    "singleton_dispersion_variance_decomposition": {
+      "pinky_e_sd_all_mito0_mito1": [0.4028, 0.3433, 0.4211],
+      "pinky_i_sd_all_mito0_mito1": [0.3046, 0.2882, 0.3108],
+      "binary_mito_share_of_e_singleton_variance": 0.057,
+      "binary_mito_share_of_i_singleton_variance": 0.0141,
+      "verdict": "Indirect consistency check only: 3D mitochondria are measured in 1 mouse (Pinky v185); >85% of the E-vs-I singleton dispersion gap reflects baseline spine-vs-shaft heterogeneity, though mito+ additionally expands within-group E cleft SD from 0.343 to 0.421."
+    }
+  },
+  "literature_audit_summary": {
+    "core_target_class_bifurcation_unreported": true,
+    "closest_precedents_checked_fulltext": [
+      "Turner et al., Cell 2022 (PMC9337909, Figs. 4, 5, S2: PyC compartment mito volumes and dendritic mito vs linear synapse density only)",
+      "Smith et al., eLife 2016 (PMC5235352, Figs. 3-4: CA1 E->E spine PSD area larger within <=3 um of axonal mitochondrion; NB: README mis-cites journal as Hippocampus 2016)",
+      "Kwon et al., PLoS Biology 2016 (PMC4948842, Discussion: explicitly posed target-cell-specific presynaptic mitochondrial capture onto interneurons as an untested future hypothesis)",
+      "Kasthuri et al., Cell 2015 (PMID:26232230: E->E vesicle/PSD correlation with bouton mitochondria)",
+      "Cserep et al., eNeuro 2018 (PMC5788698: presynaptic mito volume/cristae vs active-zone area within GABAergic and dentate glutamatergic terminals)",
+      "Thomas et al., eLife 2023 (PMC10703439: postsynaptic dendritic mitochondria support spine functional diversity rather than spine size)",
+      "Eltes et al., J. Neurosci. 2017 (PMID:28115484: target-specific CaV2 function on PV+ vs mGluR1alpha+ interneurons)"
+    ],
+    "required_post_holdout_readme_edits": [
+      "Fix citation venue error: replace 'Smith et al., Hippocampus 2016' with 'Smith et al., eLife 2016 (5:e15275)'.",
+      "Clarify both percentage cleft gain ratio (+61.3% vs +20.1% = 3.04x) and direct geometric fold ratio (1.6126 / 1.2014 = 1.342x).",
+      "Report confirmed nucleated PyC (1.636x vs 1.153x, p = 0.0225), 3D-spine-confirmed axon (1.635x vs 1.117x, p = 0.0160), and conservative df = 10 (p = 5.06e-6) sensitivity checks.",
+      "Reframe v1412 and V1DD N=1 singleton dispersion as an indirect structural consistency check rather than direct 3-mouse mitochondrial replication (noting 3D mitochondria are measured in n = 1 mouse)."
+    ]
+  }
+}

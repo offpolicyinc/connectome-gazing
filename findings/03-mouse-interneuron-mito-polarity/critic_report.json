@@ -1,0 +1,99 @@
+{
+  "finding_id": "02-interneuron-mitochondrial-polarity-collapse",
+  "track": "07-subcellular-ultrastructure",
+  "passed_critic": true,
+  "overall_verdict": "CERTIFIED_FOR_BLIND_HOLDOUT",
+  "verify_py_sha256": "5744cb57a50e9c3aa79f06992a28057b5b0ee8d953cabc5e28a37f2bae24c513",
+  "interestingness_score_out_of_10": 9.1,
+  "grade_as_written": "B+",
+  "gates_passed": {
+    "gate_a_interestingness_and_effect_size": true,
+    "gate_b_fulltext_literature_novelty": true,
+    "gate_c_statistical_and_physical_confounders": true,
+    "gate_d_verify_py_zero_leakage_and_shuffle_collapse": true
+  },
+  "discovery_reproduction_check": {
+    "exact_byte_reproduction": true,
+    "discovery_overall_passed": true,
+    "shuffle_seed_101_overall_passed": false,
+    "n_exc_cells_dendritic": 113,
+    "n_inh_cells_dendritic": 9,
+    "cell_p90_mci_exc_vs_inh": [40.659, 10.666],
+    "cell_p90_mci_fold_exc_over_inh": 3.812,
+    "cell_p90_mci_mwu_p": 6.84e-07,
+    "cell_p90_mci_welch_satterthwaite_df": 9.05,
+    "cell_p90_mci_welch_p": 2.33e-07,
+    "cell_frac_tubular_gt5um_exc_vs_inh": [0.403, 0.1198],
+    "within_neuron_paired_n_exc_vs_inh": [32, 6],
+    "within_neuron_p90_dend_over_med_axon_vol_exc_vs_inh": [34.275, 5.09],
+    "within_neuron_p90_dend_over_med_axon_vol_fold": 6.7336,
+    "within_neuron_p90_dend_over_med_axon_vol_mwu_p": 7.24e-07,
+    "within_neuron_med_dend_over_med_axon_vol_exc_vs_inh": [7.31, 1.758],
+    "within_neuron_med_dend_over_med_axon_vol_mwu_p": 2.9e-06,
+    "axonal_bouton_mito_vol_um3_inh_vs_exc": [0.04694, 0.0142],
+    "shuffle_seed_101_p90_mci_fold": 1.1052,
+    "shuffle_seed_101_within_p90_pol_fold": 0.9713
+  },
+  "adversarial_torture_tests": {
+    "pyc_ground_truth_classifier_confusion_matrix": {
+      "n_pyc_cells": 113,
+      "pred_dend_true_dendritic_precision": 0.98262,
+      "pred_dend_counts": {
+        "true_dendritic": 13459,
+        "axonal_self_crossing_fp": 216,
+        "somatic_fp": 22
+      },
+      "pred_axon_true_axonal_precision": 0.98532,
+      "pred_axon_counts": {
+        "true_axonal": 1007,
+        "dendritic_fp": 15
+      }
+    },
+    "tight_proximity_r1p2um_nin3_self_axon_control": {
+      "n_exc_cells": 113,
+      "n_inh_cells": 9,
+      "median_inh_dend_mitos_per_cell": 143.0,
+      "exc_p90_mci": 31.7,
+      "inh_p90_mci": 10.54,
+      "fold_exc_over_inh": 3.0076,
+      "exc_vs_inh_p95_mci": [36.27, 14.08]
+    },
+    "zero_classifier_whole_cell_cable_normalized_check": {
+      "n_exc_cells": 113,
+      "n_inh_cells": 10,
+      "mci_ge20_per_mm_dendrite_exc_vs_inh": [25.73, 8.3],
+      "mci_ge20_per_mm_mwu_p": 7.8e-05,
+      "whole_cell_ge25um_top5_mean_mci_exc_vs_inh": [86.87, 28.42],
+      "whole_cell_ge25um_top5_mean_mci_mwu_p": 3.96e-09,
+      "basket_rare_99th_percentile_note": "2 Basket cells reach rare max MCI 62.58 and 68.26 (top-5 mean 39.88-48.14) across ~288 interior dendritic mitos while keeping 90% below MCI 11.7-14.2; Chandelier/Bipolar max MCI <= 20.6."
+    },
+    "non_mci_10th_interneuron_completeness_check": {
+      "restored_cellid": 648518346349526691,
+      "n_unmapped_mitos_total": 739,
+      "n_strict_interior_dend_mitos": 365,
+      "restored_cell_p90_vol_um3": 0.13327,
+      "restored_cell_frac_gt5um": 0.0274,
+      "all_10_inh_vs_113_exc_frac_gt5um": [0.403, 0.0938],
+      "all_10_inh_vs_113_exc_frac_gt8um": [0.2645, 0.0182]
+    },
+    "martinotti_sample_size_caveat": "Discovery split contains only n = 1 Martinotti interneuron (cellid 648518346349538179); sparsely spiny intermediate ranking must be labeled n = 1 exploratory in discovery pending holdout replication across multiple Martinotti somata."
+  },
+  "literature_audit_summary": {
+    "core_dendrite_axon_polarity_collapse_unreported": true,
+    "closest_precedents_checked_fulltext": [
+      "Turner et al., Cell 2022 (PMC9337909, Figs. 4, 5, S2: restricted 3D mitochondrial volume/length/MCI analyses strictly to 351 pyramidal neurons; explicitly noted inhibitory organelle analysis was unperformed)",
+      "Kole et al., Nat. Commun. 2022 (13:7598, PMC9734141, Supp. Fig. 3 & Fig. 5: measured 2D mt-GFP area/aspect ratio within PV+ basket dendrites vs axons [observing Dendrite > Axon qualitatively and stating agreement with L2/3 PNs without E-vs-I dendritic MCI or polarity ratio comparison] and traced myelinated vs unmyelinated PV+ axonal cutouts in MICrONS L2/3 EM)",
+      "Lewis et al., Nat. Commun. 2018 (PMC6258764: MFF-driven axonal fission vs elongated dendritic filaments in cortical pyramidal neurons; 0 full-text mentions of interneurons/GABA/parvalbumin)",
+      "Virga et al., Nat. Commun. 2024 (PMC10923867: activity-dependent compartmentalization of pyramidal dendritic mitochondria; 0 full-text mentions of interneurons/parvalbumin)",
+      "Kontou et al., eLife 2021 (10:e65215, PMC8294849: Miro1-dependent mitochondrial trafficking and branch-point accumulation in PV+ interneuron axons)",
+      "Cserep et al., eNeuro 2018 (PMC5788698) & eNeuro 2021 (PMC8387155: GABAergic presynaptic mitochondrial ultrastructure and inhibitory-vs-excitatory nuclear mitochondrial gene expression)",
+      "Gulyas et al., Eur. J. Neurosci. 2006 (24:113-124, PMID:16817861: cytochrome-c and mitochondrial content in hippocampal interneurons; NB: README mis-cites journal as J. Neurosci. 2006)"
+    ],
+    "required_post_holdout_readme_edits": [
+      "Fix citation venue error: replace 'Gulyas et al., J. Neurosci. 2006' with 'Gulyas et al., Eur. J. Neurosci. 2006 (24:113-124, PMID: 16817861)'.",
+      "Cite Kole et al., Nat. Commun. 2022 (13:7598, Supp. Fig. 3 & Fig. 5), Kontou et al., eLife 2021 (10:e65215), and Cserep et al., eNeuro 2021 under [PARTIALLY KNOWN], noting both PV+ within-cell Dendrite > Axon mt-GFP precedent and myelinated-internode contribution to PV+ axonal mitochondrial enlargement.",
+      "Explicitly qualify the sparsely spiny Martinotti intermediate ranking as an n = 1 exploratory observation in discovery (cellid 648518346349538179) unless replicated across multiple Martinotti somata on blind holdout, and note rare 99th-percentile filaments (max MCI 62-68) in large Basket arbors.",
+      "Summarize the 98.26%/98.53% ground-truth PyC classifier precision, tight r = 1.2 um basket self-axon control (31.70 vs 10.54 P90 MCI), zero-classifier cable-normalized MCI >= 20 / mm check (25.73 vs 8.30 / mm, p = 7.80e-5), and 10th non-MCI interneuron check (40.30% vs 9.38% >= 5.0 um)."
+    ]
+  }
+}

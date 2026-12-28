@@ -1,0 +1,1548 @@
+{
+  "MANC_v1.0": {
+    "per_type_summary": {
+      "DN|acetylcholine": {
+        "n_unique_types": 71,
+        "n_unique_neurons": 133,
+        "n_joint_instances": 301,
+        "type_mean_co_idx_ci95": [
+          0.09408764699194785,
+          0.05768856350511934,
+          0.1331838350686551
+        ],
+        "type_weighted_co_idx_mean": 0.08870971116949908,
+        "type_mean_hits_both": 0.1509585289514867,
+        "n_types_max_joint_ge60": 34,
+        "ge60_type_mean_co_idx_ci95": [
+          0.12269012306457515,
+          0.07063088950242159,
+          0.18072890092745195
+        ]
+      },
+      "DN|gaba": {
+        "n_unique_types": 17,
+        "n_unique_neurons": 29,
+        "n_joint_instances": 143,
+        "type_mean_co_idx_ci95": [
+          0.20606442144010786,
+          0.09307530558705403,
+          0.32587348991643467
+        ],
+        "type_weighted_co_idx_mean": 0.2227202180284625,
+        "type_mean_hits_both": 0.36004901960784313,
+        "n_types_max_joint_ge60": 8,
+        "ge60_type_mean_co_idx_ci95": [
+          0.3922519749253086,
+          0.20753327867346846,
+          0.5354474128330791
+        ]
+      },
+      "DN|glutamate": {
+        "n_unique_types": 9,
+        "n_unique_neurons": 10,
+        "n_joint_instances": 11,
+        "type_mean_co_idx_ci95": [
+          0.05555555555555555,
+          0.0,
+          0.16666666666666666
+        ],
+        "type_weighted_co_idx_mean": 0.05555555555555555,
+        "type_mean_hits_both": 0.1111111111111111,
+        "n_types_max_joint_ge60": 1,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "VNC_intrinsic|acetylcholine": {
+        "n_unique_types": 330,
+        "n_unique_neurons": 1758,
+        "n_joint_instances": 2821,
+        "type_mean_co_idx_ci95": [
+          0.0899655570149446,
+          0.07459232253793638,
+          0.1073400135690128
+        ],
+        "type_weighted_co_idx_mean": 0.0858330805028082,
+        "type_mean_hits_both": 0.17304574197883932,
+        "n_types_max_joint_ge60": 184,
+        "ge60_type_mean_co_idx_ci95": [
+          0.09500617458559742,
+          0.07656088349795989,
+          0.11398753630667711
+        ]
+      },
+      "VNC_intrinsic|gaba": {
+        "n_unique_types": 146,
+        "n_unique_neurons": 719,
+        "n_joint_instances": 1077,
+        "type_mean_co_idx_ci95": [
+          0.08210591856428186,
+          0.06019680090350141,
+          0.1060591730900911
+        ],
+        "type_weighted_co_idx_mean": 0.07625590136403429,
+        "type_mean_hits_both": 0.1811058679900201,
+        "n_types_max_joint_ge60": 85,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0756145747045647,
+          0.053931793325881244,
+          0.1012684291504518
+        ]
+      },
+      "VNC_intrinsic|glutamate": {
+        "n_unique_types": 153,
+        "n_unique_neurons": 726,
+        "n_joint_instances": 993,
+        "type_mean_co_idx_ci95": [
+          0.07775336170495915,
+          0.05544083764949663,
+          0.10233700014083465
+        ],
+        "type_weighted_co_idx_mean": 0.07741534260224113,
+        "type_mean_hits_both": 0.15605877928203,
+        "n_types_max_joint_ge60": 98,
+        "ge60_type_mean_co_idx_ci95": [
+          0.07031856334295919,
+          0.04821188043984845,
+          0.09721869266402122
+        ]
+      }
+    },
+    "high_weight_types_ge60": {},
+    "all_dn_gaba_types": [
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl046",
+        "n_neurons": 2,
+        "total_joint_instances": 19,
+        "mean_motor_syn": 1653.5,
+        "max_joint_syn": 535.0,
+        "type_hits_both": 0.85,
+        "type_co_idx": 0.4466069208041949,
+        "type_weighted_co_idx": 0.5240321825033099
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl080",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 1650.5,
+        "max_joint_syn": 476.0,
+        "type_hits_both": 1.0,
+        "type_co_idx": 0.5408842066312405,
+        "type_weighted_co_idx": 0.552697537299212
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl041",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 645.5,
+        "max_joint_syn": 232.0,
+        "type_hits_both": 0.8333333333333333,
+        "type_co_idx": 0.5282559771532749,
+        "type_weighted_co_idx": 0.5631146763100192
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl040",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 1616.0,
+        "max_joint_syn": 513.0,
+        "type_hits_both": 0.9444444444444444,
+        "type_co_idx": 0.5028866720572511,
+        "type_weighted_co_idx": 0.5826209867402571
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl055",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 2715.0,
+        "max_joint_syn": 781.0,
+        "type_hits_both": 0.9444444444444444,
+        "type_co_idx": 0.5649445650975753,
+        "type_weighted_co_idx": 0.630287587631368
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl048",
+        "n_neurons": 2,
+        "total_joint_instances": 17,
+        "mean_motor_syn": 878.5,
+        "max_joint_syn": 283.0,
+        "type_hits_both": 0.8819444444444444,
+        "type_co_idx": 0.5544374576589318,
+        "type_weighted_co_idx": 0.5811097836187442
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl104",
+        "n_neurons": 2,
+        "total_joint_instances": 8,
+        "mean_motor_syn": 117.5,
+        "max_joint_syn": 58.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg31",
+        "n_neurons": 2,
+        "total_joint_instances": 7,
+        "mean_motor_syn": 321.5,
+        "max_joint_syn": 264.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg38",
+        "n_neurons": 2,
+        "total_joint_instances": 6,
+        "mean_motor_syn": 101.5,
+        "max_joint_syn": 59.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl127",
+        "n_neurons": 2,
+        "total_joint_instances": 4,
+        "mean_motor_syn": 47.5,
+        "max_joint_syn": 36.0,
+        "type_hits_both": 0.16666666666666666,
+        "type_co_idx": 0.07936507936507936,
+        "type_weighted_co_idx": 0.06666666666666667
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNfl007",
+        "n_neurons": 1,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 141.0,
+        "max_joint_syn": 91.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxn067",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 29.5,
+        "max_joint_syn": 31.0,
+        "type_hits_both": 0.5,
+        "type_co_idx": 0.2857142857142857,
+        "type_weighted_co_idx": 0.2857142857142857
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl126",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 33.5,
+        "max_joint_syn": 47.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg37",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 33.0,
+        "max_joint_syn": 33.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl045",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 21.0,
+        "max_joint_syn": 21.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNnt003",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 23.0,
+        "max_joint_syn": 23.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNfl032",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 49.0,
+        "max_joint_syn": 49.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      }
+    ],
+    "p_per_type_dn_gaba_vs_dn_ach": 0.04948056993409368,
+    "p_per_type_dn_gaba_vs_vnc_gaba": 0.150470015928014,
+    "p_ge60_type_dn_gaba_vs_dn_ach": 0.003759716681305008,
+    "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.0030111812059774516
+  },
+  "MaleCNS_v1.0": {
+    "per_type_summary": {
+      "DN|acetylcholine": {
+        "n_unique_types": 74,
+        "n_unique_neurons": 140,
+        "n_joint_instances": 357,
+        "type_mean_co_idx_ci95": [
+          0.08844651782893462,
+          0.05249449953309909,
+          0.12798600738409485
+        ],
+        "type_weighted_co_idx_mean": 0.09054725519493455,
+        "type_mean_hits_both": 0.16882775632775632,
+        "n_types_max_joint_ge60": 45,
+        "ge60_type_mean_co_idx_ci95": [
+          0.12774716080347498,
+          0.0785423179014913,
+          0.18283586879896757
+        ]
+      },
+      "DN|gaba": {
+        "n_unique_types": 16,
+        "n_unique_neurons": 29,
+        "n_joint_instances": 144,
+        "type_mean_co_idx_ci95": [
+          0.21387508706842828,
+          0.09963707024345812,
+          0.3312964703332585
+        ],
+        "type_weighted_co_idx_mean": 0.2073048102328241,
+        "type_mean_hits_both": 0.401238952020202,
+        "n_types_max_joint_ge60": 10,
+        "ge60_type_mean_co_idx_ci95": [
+          0.3172001393094853,
+          0.15882621237165362,
+          0.4677513013183473
+        ]
+      },
+      "DN|glutamate": {
+        "n_unique_types": 8,
+        "n_unique_neurons": 12,
+        "n_joint_instances": 19,
+        "type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type_weighted_co_idx_mean": 0.0,
+        "type_mean_hits_both": 0.0,
+        "n_types_max_joint_ge60": 3,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "VNC_intrinsic|acetylcholine": {
+        "n_unique_types": 435,
+        "n_unique_neurons": 1935,
+        "n_joint_instances": 3272,
+        "type_mean_co_idx_ci95": [
+          0.07693211648054772,
+          0.06441490100215644,
+          0.09011254617353631
+        ],
+        "type_weighted_co_idx_mean": 0.0708166747994088,
+        "type_mean_hits_both": 0.1628621660897628,
+        "n_types_max_joint_ge60": 278,
+        "ge60_type_mean_co_idx_ci95": [
+          0.09130456003871287,
+          0.077057316303135,
+          0.10625143075057558
+        ]
+      },
+      "VNC_intrinsic|gaba": {
+        "n_unique_types": 189,
+        "n_unique_neurons": 720,
+        "n_joint_instances": 1136,
+        "type_mean_co_idx_ci95": [
+          0.058974600662982754,
+          0.041792138775669216,
+          0.07796513369302686
+        ],
+        "type_weighted_co_idx_mean": 0.055883630251751186,
+        "type_mean_hits_both": 0.11520246361516202,
+        "n_types_max_joint_ge60": 106,
+        "ge60_type_mean_co_idx_ci95": [
+          0.06061792449570408,
+          0.042445617084219796,
+          0.08107696529995695
+        ]
+      },
+      "VNC_intrinsic|glutamate": {
+        "n_unique_types": 174,
+        "n_unique_neurons": 703,
+        "n_joint_instances": 928,
+        "type_mean_co_idx_ci95": [
+          0.05435251891561187,
+          0.034233176923770044,
+          0.0758712854168538
+        ],
+        "type_weighted_co_idx_mean": 0.05190876708215256,
+        "type_mean_hits_both": 0.10785706683695188,
+        "n_types_max_joint_ge60": 101,
+        "ge60_type_mean_co_idx_ci95": [
+          0.05251964632154584,
+          0.03476918419761734,
+          0.07299267661384158
+        ]
+      }
+    },
+    "high_weight_types_ge60": {},
+    "all_dn_gaba_types": [
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg93",
+        "n_neurons": 2,
+        "total_joint_instances": 20,
+        "mean_motor_syn": 1388.0,
+        "max_joint_syn": 342.0,
+        "type_hits_both": 0.898989898989899,
+        "type_co_idx": 0.5058743761345962,
+        "type_weighted_co_idx": 0.5783440741268829
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg74_b",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 1243.0,
+        "max_joint_syn": 311.0,
+        "type_hits_both": 0.8888888888888888,
+        "type_co_idx": 0.563030294817912,
+        "type_weighted_co_idx": 0.5388899644085717
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg108",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 1150.0,
+        "max_joint_syn": 331.0,
+        "type_hits_both": 1.0,
+        "type_co_idx": 0.5469587319539253,
+        "type_weighted_co_idx": 0.5140711015074343
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge079",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 2344.5,
+        "max_joint_syn": 592.0,
+        "type_hits_both": 1.0,
+        "type_co_idx": 0.5709498962533615,
+        "type_weighted_co_idx": 0.5118493768038093
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg105",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 3286.0,
+        "max_joint_syn": 692.0,
+        "type_hits_both": 0.9444444444444444,
+        "type_co_idx": 0.4765093682977402,
+        "type_weighted_co_idx": 0.49236529876580803
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg74_a",
+        "n_neurons": 2,
+        "total_joint_instances": 14,
+        "mean_motor_syn": 994.5,
+        "max_joint_syn": 375.0,
+        "type_hits_both": 0.7708333333333333,
+        "type_co_idx": 0.40743340957345314,
+        "type_weighted_co_idx": 0.41920973790618254
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge067",
+        "n_neurons": 2,
+        "total_joint_instances": 10,
+        "mean_motor_syn": 241.5,
+        "max_joint_syn": 176.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg31",
+        "n_neurons": 2,
+        "total_joint_instances": 8,
+        "mean_motor_syn": 549.0,
+        "max_joint_syn": 305.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg37",
+        "n_neurons": 2,
+        "total_joint_instances": 5,
+        "mean_motor_syn": 268.0,
+        "max_joint_syn": 160.0,
+        "type_hits_both": 0.6666666666666666,
+        "type_co_idx": 0.10124531606386444,
+        "type_weighted_co_idx": 0.11580594679186228
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge051",
+        "n_neurons": 2,
+        "total_joint_instances": 3,
+        "mean_motor_syn": 42.0,
+        "max_joint_syn": 40.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge043",
+        "n_neurons": 1,
+        "total_joint_instances": 3,
+        "mean_motor_syn": 86.0,
+        "max_joint_syn": 45.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg38",
+        "n_neurons": 2,
+        "total_joint_instances": 3,
+        "mean_motor_syn": 55.5,
+        "max_joint_syn": 58.0,
+        "type_hits_both": 0.25,
+        "type_co_idx": 0.25,
+        "type_weighted_co_idx": 0.14634146341463414
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg90",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 26.5,
+        "max_joint_syn": 37.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge063",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 16.0,
+        "max_joint_syn": 17.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg34",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 66.0,
+        "max_joint_syn": 66.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg81",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 21.0,
+        "max_joint_syn": 21.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      }
+    ],
+    "p_per_type_dn_gaba_vs_dn_ach": 0.03976920997914052,
+    "p_per_type_dn_gaba_vs_vnc_gaba": 0.02284312197704059,
+    "p_ge60_type_dn_gaba_vs_dn_ach": 0.02243939327001827,
+    "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.004081311007091959
+  },
+  "BANC_v888": {
+    "per_type_summary": {
+      "DN|acetylcholine": {
+        "n_unique_types": 65,
+        "n_unique_neurons": 112,
+        "n_joint_instances": 288,
+        "type_mean_co_idx_ci95": [
+          0.08622789092929933,
+          0.049228975352872476,
+          0.1254167801951238
+        ],
+        "type_weighted_co_idx_mean": 0.0941935693124032,
+        "type_mean_hits_both": 0.16156593406593406,
+        "n_types_max_joint_ge60": 28,
+        "ge60_type_mean_co_idx_ci95": [
+          0.12316667641349163,
+          0.06567686915355196,
+          0.18985201188413123
+        ]
+      },
+      "DN|gaba": {
+        "n_unique_types": 14,
+        "n_unique_neurons": 21,
+        "n_joint_instances": 105,
+        "type_mean_co_idx_ci95": [
+          0.2068454554259487,
+          0.08417692326646006,
+          0.3367163827795686
+        ],
+        "type_weighted_co_idx_mean": 0.2261700748829051,
+        "type_mean_hits_both": 0.3699404761904762,
+        "n_types_max_joint_ge60": 8,
+        "ge60_type_mean_co_idx_ci95": [
+          0.3619795469954102,
+          0.20804539250193704,
+          0.509330386879195
+        ]
+      },
+      "DN|glutamate": {
+        "n_unique_types": 5,
+        "n_unique_neurons": 8,
+        "n_joint_instances": 14,
+        "type_mean_co_idx_ci95": [
+          0.09166666666666666,
+          0.0,
+          0.275
+        ],
+        "type_weighted_co_idx_mean": 0.09166666666666666,
+        "type_mean_hits_both": 0.1,
+        "n_types_max_joint_ge60": 1,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "VNC_intrinsic|acetylcholine": {
+        "n_unique_types": 436,
+        "n_unique_neurons": 1757,
+        "n_joint_instances": 2731,
+        "type_mean_co_idx_ci95": [
+          0.07821612228483416,
+          0.06602756721801992,
+          0.09089170816283405
+        ],
+        "type_weighted_co_idx_mean": 0.07395671508247458,
+        "type_mean_hits_both": 0.15959887569080164,
+        "n_types_max_joint_ge60": 261,
+        "ge60_type_mean_co_idx_ci95": [
+          0.08958626821111952,
+          0.07508986224775042,
+          0.10534214612994382
+        ]
+      },
+      "VNC_intrinsic|gaba": {
+        "n_unique_types": 215,
+        "n_unique_neurons": 787,
+        "n_joint_instances": 1219,
+        "type_mean_co_idx_ci95": [
+          0.08986455760667954,
+          0.06939664868679576,
+          0.11247619675693632
+        ],
+        "type_weighted_co_idx_mean": 0.08141106515249548,
+        "type_mean_hits_both": 0.1704635900275435,
+        "n_types_max_joint_ge60": 121,
+        "ge60_type_mean_co_idx_ci95": [
+          0.08785255940672657,
+          0.06786998696799738,
+          0.11039437908635942
+        ]
+      },
+      "VNC_intrinsic|glutamate": {
+        "n_unique_types": 168,
+        "n_unique_neurons": 648,
+        "n_joint_instances": 844,
+        "type_mean_co_idx_ci95": [
+          0.04159542625929322,
+          0.026728088396835152,
+          0.05880671660261611
+        ],
+        "type_weighted_co_idx_mean": 0.03997732238518646,
+        "type_mean_hits_both": 0.09502914413628699,
+        "n_types_max_joint_ge60": 97,
+        "ge60_type_mean_co_idx_ci95": [
+          0.05079950404567243,
+          0.031288474700599686,
+          0.0719972077586874
+        ]
+      }
+    },
+    "high_weight_types_ge60": {},
+    "all_dn_gaba_types": [
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg93",
+        "n_neurons": 2,
+        "total_joint_instances": 18,
+        "mean_motor_syn": 1710.5,
+        "max_joint_syn": 389.0,
+        "type_hits_both": 0.8888888888888888,
+        "type_co_idx": 0.5392739738180594,
+        "type_weighted_co_idx": 0.5730495795284527
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg74_a",
+        "n_neurons": 2,
+        "total_joint_instances": 17,
+        "mean_motor_syn": 759.5,
+        "max_joint_syn": 185.0,
+        "type_hits_both": 0.6458333333333333,
+        "type_co_idx": 0.3055490267567944,
+        "type_weighted_co_idx": 0.3973503362994527
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge079",
+        "n_neurons": 2,
+        "total_joint_instances": 17,
+        "mean_motor_syn": 2802.0,
+        "max_joint_syn": 641.0,
+        "type_hits_both": 0.8333333333333333,
+        "type_co_idx": 0.4541098796294071,
+        "type_weighted_co_idx": 0.5537829525015698
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg108",
+        "n_neurons": 2,
+        "total_joint_instances": 17,
+        "mean_motor_syn": 1302.5,
+        "max_joint_syn": 338.0,
+        "type_hits_both": 0.8333333333333333,
+        "type_co_idx": 0.4646090178954107,
+        "type_weighted_co_idx": 0.5047598749644786
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg74_b",
+        "n_neurons": 1,
+        "total_joint_instances": 9,
+        "mean_motor_syn": 2271.0,
+        "max_joint_syn": 351.0,
+        "type_hits_both": 0.7777777777777778,
+        "type_co_idx": 0.299207347927046,
+        "type_weighted_co_idx": 0.309114927344782
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg105",
+        "n_neurons": 1,
+        "total_joint_instances": 8,
+        "mean_motor_syn": 3671.0,
+        "max_joint_syn": 711.0,
+        "type_hits_both": 1.0,
+        "type_co_idx": 0.733087129936564,
+        "type_weighted_co_idx": 0.7709071097793517
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge067",
+        "n_neurons": 1,
+        "total_joint_instances": 5,
+        "mean_motor_syn": 149.0,
+        "max_joint_syn": 36.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg31",
+        "n_neurons": 1,
+        "total_joint_instances": 5,
+        "mean_motor_syn": 209.0,
+        "max_joint_syn": 81.0,
+        "type_hits_both": 0.2,
+        "type_co_idx": 0.1,
+        "type_weighted_co_idx": 0.05741626794258373
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg38",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 19.0,
+        "max_joint_syn": 21.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge051",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 74.0,
+        "max_joint_syn": 94.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge146",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 26.0,
+        "max_joint_syn": 27.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge043",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 43.0,
+        "max_joint_syn": 43.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge063",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 17.0,
+        "max_joint_syn": 17.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg90",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 26.0,
+        "max_joint_syn": 26.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      }
+    ],
+    "p_per_type_dn_gaba_vs_dn_ach": 0.04703428433146041,
+    "p_per_type_dn_gaba_vs_vnc_gaba": 0.09437499812877209,
+    "p_ge60_type_dn_gaba_vs_dn_ach": 0.004836304001826604,
+    "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.0006188447375837773
+  },
+  "FANC_4th_connectome": {
+    "per_type_summary": {
+      "DN|acetylcholine": {
+        "n_unique_types": 82,
+        "n_unique_neurons": 169,
+        "n_joint_instances": 396,
+        "type_mean_co_idx_ci95": [
+          0.09020561041018368,
+          0.052524491227859085,
+          0.1303693925703762
+        ],
+        "type_weighted_co_idx_mean": 0.08951142349820142,
+        "type_mean_hits_both": 0.1698703058459156,
+        "n_types_max_joint_ge60": 39,
+        "ge60_type_mean_co_idx_ci95": [
+          0.11675110699640416,
+          0.06617797505049025,
+          0.17400964815522588
+        ]
+      },
+      "DN|gaba": {
+        "n_unique_types": 13,
+        "n_unique_neurons": 21,
+        "n_joint_instances": 71,
+        "type_mean_co_idx_ci95": [
+          0.10669006149876904,
+          0.0,
+          0.27340233747264825
+        ],
+        "type_weighted_co_idx_mean": 0.10431613975643947,
+        "type_mean_hits_both": 0.15,
+        "n_types_max_joint_ge60": 5,
+        "ge60_type_mean_co_idx_ci95": [
+          0.2773941598967995,
+          0.0,
+          0.5895096751673724
+        ]
+      },
+      "DN|glutamate": {
+        "n_unique_types": 4,
+        "n_unique_neurons": 7,
+        "n_joint_instances": 14,
+        "type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "type_weighted_co_idx_mean": 0.0,
+        "type_mean_hits_both": 0.0,
+        "n_types_max_joint_ge60": 1,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "VNC_intrinsic|acetylcholine": {
+        "n_unique_types": 1152,
+        "n_unique_neurons": 1395,
+        "n_joint_instances": 2434,
+        "type_mean_co_idx_ci95": [
+          0.07851980014188806,
+          0.06882670647566873,
+          0.08867771190570892
+        ],
+        "type_weighted_co_idx_mean": 0.07318281104439214,
+        "type_mean_hits_both": 0.15283469303651595,
+        "n_types_max_joint_ge60": 586,
+        "ge60_type_mean_co_idx_ci95": [
+          0.0942462810345915,
+          0.08021321189313804,
+          0.1083017665749994
+        ]
+      },
+      "VNC_intrinsic|gaba": {
+        "n_unique_types": 437,
+        "n_unique_neurons": 584,
+        "n_joint_instances": 910,
+        "type_mean_co_idx_ci95": [
+          0.07454319358660155,
+          0.06028037216102689,
+          0.08902666995436719
+        ],
+        "type_weighted_co_idx_mean": 0.06820829249142976,
+        "type_mean_hits_both": 0.15303385274781156,
+        "n_types_max_joint_ge60": 233,
+        "ge60_type_mean_co_idx_ci95": [
+          0.10226460796485175,
+          0.08166448959113541,
+          0.12379853631684949
+        ]
+      },
+      "VNC_intrinsic|glutamate": {
+        "n_unique_types": 374,
+        "n_unique_neurons": 445,
+        "n_joint_instances": 636,
+        "type_mean_co_idx_ci95": [
+          0.06525856525382785,
+          0.04979457119933766,
+          0.08240672129671997
+        ],
+        "type_weighted_co_idx_mean": 0.060430652960182095,
+        "type_mean_hits_both": 0.14347890671420083,
+        "n_types_max_joint_ge60": 180,
+        "ge60_type_mean_co_idx_ci95": [
+          0.08153183938821235,
+          0.05837158804963602,
+          0.1055598705508339
+        ]
+      }
+    },
+    "high_weight_types_ge60": {},
+    "all_dn_gaba_types": [
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg93",
+        "n_neurons": 2,
+        "total_joint_instances": 19,
+        "mean_motor_syn": 1915.0,
+        "max_joint_syn": 359.0,
+        "type_hits_both": 0.95,
+        "type_co_idx": 0.6066820113075653,
+        "type_weighted_co_idx": 0.6066068000707567
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl080",
+        "n_neurons": 2,
+        "total_joint_instances": 17,
+        "mean_motor_syn": 3354.0,
+        "max_joint_syn": 822.0,
+        "type_hits_both": 1.0,
+        "type_co_idx": 0.7802887881764322,
+        "type_weighted_co_idx": 0.7495030167629564
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl104",
+        "n_neurons": 2,
+        "total_joint_instances": 7,
+        "mean_motor_syn": 130.5,
+        "max_joint_syn": 58.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg31",
+        "n_neurons": 2,
+        "total_joint_instances": 6,
+        "mean_motor_syn": 120.5,
+        "max_joint_syn": 61.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg69",
+        "n_neurons": 2,
+        "total_joint_instances": 5,
+        "mean_motor_syn": 234.0,
+        "max_joint_syn": 168.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNge051",
+        "n_neurons": 2,
+        "total_joint_instances": 4,
+        "mean_motor_syn": 248.0,
+        "max_joint_syn": 156.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg37",
+        "n_neurons": 2,
+        "total_joint_instances": 4,
+        "mean_motor_syn": 74.5,
+        "max_joint_syn": 53.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg34",
+        "n_neurons": 1,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 89.0,
+        "max_joint_syn": 52.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNfl032",
+        "n_neurons": 2,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 30.0,
+        "max_joint_syn": 36.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg64",
+        "n_neurons": 1,
+        "total_joint_instances": 2,
+        "mean_motor_syn": 38.0,
+        "max_joint_syn": 23.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNg49",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 39.0,
+        "max_joint_syn": 39.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxl127",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 25.0,
+        "max_joint_syn": 25.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      },
+      {
+        "group": "DN|gaba",
+        "ctype": "DNxn146",
+        "n_neurons": 1,
+        "total_joint_instances": 1,
+        "mean_motor_syn": 18.0,
+        "max_joint_syn": 18.0,
+        "type_hits_both": 0.0,
+        "type_co_idx": 0.0,
+        "type_weighted_co_idx": 0.0
+      }
+    ],
+    "p_per_type_dn_gaba_vs_dn_ach": 0.830537327552526,
+    "p_per_type_dn_gaba_vs_vnc_gaba": 0.7345516086903741,
+    "p_ge60_type_dn_gaba_vs_dn_ach": 0.4223709476982387,
+    "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.2629185728489467
+  },
+  "manc_3d_antagonist_dendrite_intermingling": {
+    "n_joint_neuromeres": 18,
+    "median_nearest_antagonist_cleft_um": 3.831795150299216,
+    "mean_frac_within_3um": 0.38643413247997777,
+    "mean_frac_within_5um": 0.6549089833853031
+  },
+  "manc_3d_spatial_null_ge60": [
+    {
+      "group": "DN|acetylcholine",
+      "n_hw_instances": 70,
+      "mean_co_index": 0.16965200128009172,
+      "median_80pct_arbor_vol_um3": 65251.69881805673,
+      "median_p10_dist_to_minor_antagonist_um": 1.2298020324535393,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.4943641049173306
+    },
+    {
+      "group": "DN|gaba",
+      "n_hw_instances": 83,
+      "mean_co_index": 0.5028591904316162,
+      "median_80pct_arbor_vol_um3": 82609.32206591999,
+      "median_p10_dist_to_minor_antagonist_um": 0.0,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.6306310272818595
+    },
+    {
+      "group": "DN|glutamate",
+      "n_hw_instances": 2,
+      "mean_co_index": 0.0,
+      "median_80pct_arbor_vol_um3": 38603.65031891202,
+      "median_p10_dist_to_minor_antagonist_um": 2.857581780048269,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.1323529411764706
+    },
+    {
+      "group": "VNC_intrinsic|acetylcholine",
+      "n_hw_instances": 1028,
+      "mean_co_index": 0.1017155324782405,
+      "median_80pct_arbor_vol_um3": 57709.31541057532,
+      "median_p10_dist_to_minor_antagonist_um": 1.3422027911587673,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.48571668175207633
+    },
+    {
+      "group": "VNC_intrinsic|gaba",
+      "n_hw_instances": 500,
+      "mean_co_index": 0.08143846740390183,
+      "median_80pct_arbor_vol_um3": 45285.66381666298,
+      "median_p10_dist_to_minor_antagonist_um": 1.4294556382325616,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.46475683194728595
+    },
+    {
+      "group": "VNC_intrinsic|glutamate",
+      "n_hw_instances": 399,
+      "mean_co_index": 0.0751552632717229,
+      "median_80pct_arbor_vol_um3": 53321.019310079995,
+      "median_p10_dist_to_minor_antagonist_um": 1.488004801760204,
+      "mean_frac_boutons_within_3um_of_minor_pool": 0.45209465910288826
+    }
+  ],
+  "manc_clamp_dn_nt_probs": [
+    {
+      "bodyId": 10466,
+      "type": "DNxl040",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.929882465888385,
+      "ntGabaProb": 0.929882465888385,
+      "ntAcetylcholineProb": 0.00530247648513582,
+      "ntGlutamateProb": 0.05999469044975678
+    },
+    {
+      "bodyId": 10532,
+      "type": "DNxl040",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9497859377909186,
+      "ntGabaProb": 0.9497859377909186,
+      "ntAcetylcholineProb": 0.0053823240969716425,
+      "ntGlutamateProb": 0.04061404700236103
+    },
+    {
+      "bodyId": 10103,
+      "type": "DNxl041",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9120744190774486,
+      "ntGabaProb": 0.9120744190774486,
+      "ntAcetylcholineProb": 0.0027757290733222595,
+      "ntGlutamateProb": 0.08153068922335655
+    },
+    {
+      "bodyId": 10107,
+      "type": "DNxl041",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9551556451169555,
+      "ntGabaProb": 0.9551556451169555,
+      "ntAcetylcholineProb": 0.0020182339869949336,
+      "ntGlutamateProb": 0.04095261096797304
+    },
+    {
+      "bodyId": 10399,
+      "type": "DNxl046",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9222294463877169,
+      "ntGabaProb": 0.9222294463877169,
+      "ntAcetylcholineProb": 0.008938676179208833,
+      "ntGlutamateProb": 0.058402005963189514
+    },
+    {
+      "bodyId": 10420,
+      "type": "DNxl046",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9352711314229922,
+      "ntGabaProb": 0.9352711314229922,
+      "ntAcetylcholineProb": 0.007582068905593357,
+      "ntGlutamateProb": 0.05074601622785393
+    },
+    {
+      "bodyId": 10058,
+      "type": "DNxl048",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.7488880832128948,
+      "ntGabaProb": 0.7488880832128948,
+      "ntAcetylcholineProb": 0.005010915342369542,
+      "ntGlutamateProb": 0.24315422811900791
+    },
+    {
+      "bodyId": 10240,
+      "type": "DNxl048",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.7204085165084111,
+      "ntGabaProb": 0.7204085165084111,
+      "ntAcetylcholineProb": 0.0046598546181855875,
+      "ntGlutamateProb": 0.2704185690899005
+    },
+    {
+      "bodyId": 10086,
+      "type": "DNxl055",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9014056869247715,
+      "ntGabaProb": 0.9014056869247715,
+      "ntAcetylcholineProb": 0.012012916371880216,
+      "ntGlutamateProb": 0.0835998958439752
+    },
+    {
+      "bodyId": 10095,
+      "type": "DNxl055",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.8923010490803894,
+      "ntGabaProb": 0.8923010490803894,
+      "ntAcetylcholineProb": 0.008156734350750866,
+      "ntGlutamateProb": 0.09362233835346709
+    },
+    {
+      "bodyId": 10097,
+      "type": "DNxl080",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9310596123617587,
+      "ntGabaProb": 0.9310596123617587,
+      "ntAcetylcholineProb": 0.007117324021806778,
+      "ntGlutamateProb": 0.05695479037110428
+    },
+    {
+      "bodyId": 10117,
+      "type": "DNxl080",
+      "predictedNt": "gaba",
+      "predictedNtProb": 0.9094358449896084,
+      "ntGabaProb": 0.9094358449896084,
+      "ntAcetylcholineProb": 0.0078032260943793575,
+      "ntGlutamateProb": 0.07481153416380763
+    }
+  ],
+  "banc_clamp_dn_nt_scores": [
+    {
+      "root_id": 720575941535975873,
+      "cell_type": "DNg105",
+      "manc_cell_type": "DNg105",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9896,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941598306949,
+      "cell_type": "DNg105",
+      "manc_cell_type": "DNg105",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9819,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941492471502,
+      "cell_type": "DNg74_a",
+      "manc_cell_type": "DNg74",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.957,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941652728049,
+      "cell_type": "DNg74_a",
+      "manc_cell_type": "DNg74",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9743,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941574390174,
+      "cell_type": "DNg74_b",
+      "manc_cell_type": "DNg74",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9707,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941572471454,
+      "cell_type": "DNg74_b",
+      "manc_cell_type": "DNg74",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9541,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941556851027,
+      "cell_type": "DNg93",
+      "manc_cell_type": "DNg93",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9532,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941478508830,
+      "cell_type": "DNg93",
+      "manc_cell_type": "DNg93",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9708,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941724607290,
+      "cell_type": "DNge079",
+      "manc_cell_type": "DNxl080",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9774,
+      "neurotransmitter_verified": null
+    },
+    {
+      "root_id": 720575941658941264,
+      "cell_type": "DNge079",
+      "manc_cell_type": "DNxl080",
+      "neurotransmitter_predicted": "gaba",
+      "neurotransmitter_score": 0.9946,
+      "neurotransmitter_verified": null
+    }
+  ],
+  "banc_upstream_drivers_of_clamp_dns": [
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0549",
+      "pre_nt": "acetylcholine",
+      "syn": 1709,
+      "n_dn_targets": 6
+    },
+    {
+      "pre_sc": "ascending",
+      "pre_cc": "ascending_neuron",
+      "pre_type": "AN08B099",
+      "pre_nt": "acetylcholine",
+      "syn": 985,
+      "n_dn_targets": 7
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0072",
+      "pre_nt": "gaba",
+      "syn": 914,
+      "n_dn_targets": 5
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0265",
+      "pre_nt": "gaba",
+      "syn": 891,
+      "n_dn_targets": 6
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNp23",
+      "pre_nt": "acetylcholine",
+      "syn": 852,
+      "n_dn_targets": 8
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CL259, CL260",
+      "pre_nt": "acetylcholine",
+      "syn": 709,
+      "n_dn_targets": 4
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0468",
+      "pre_nt": "acetylcholine",
+      "syn": 699,
+      "n_dn_targets": 4
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNg52",
+      "pre_nt": "gaba",
+      "syn": 618,
+      "n_dn_targets": 4
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0534",
+      "pre_nt": "gaba",
+      "syn": 603,
+      "n_dn_targets": 5
+    },
+    {
+      "pre_sc": "ventral_nerve_cord_intrinsic",
+      "pre_cc": "single_leg_neuromere",
+      "pre_type": "IN08A002",
+      "pre_nt": "glutamate",
+      "syn": 560,
+      "n_dn_targets": 5
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNp35",
+      "pre_nt": "acetylcholine",
+      "syn": 523,
+      "n_dn_targets": 4
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB3901",
+      "pre_nt": "gaba",
+      "syn": 516,
+      "n_dn_targets": 5
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNpe050",
+      "pre_nt": "acetylcholine",
+      "syn": 456,
+      "n_dn_targets": 6
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CL213",
+      "pre_nt": "acetylcholine",
+      "syn": 455,
+      "n_dn_targets": 2
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNg74_a",
+      "pre_nt": "gaba",
+      "syn": 430,
+      "n_dn_targets": 3
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB3887",
+      "pre_nt": "gaba",
+      "syn": 390,
+      "n_dn_targets": 4
+    },
+    {
+      "pre_sc": "ascending",
+      "pre_cc": "ascending_neuron",
+      "pre_type": "AN19B042",
+      "pre_nt": "acetylcholine",
+      "syn": 389,
+      "n_dn_targets": 5
+    },
+    {
+      "pre_sc": "ascending",
+      "pre_cc": "ascending_neuron",
+      "pre_type": "AN17B008",
+      "pre_nt": "gaba",
+      "syn": 360,
+      "n_dn_targets": 3
+    },
+    {
+      "pre_sc": "descending",
+      "pre_cc": "descending_neuron",
+      "pre_type": "DNp101",
+      "pre_nt": "acetylcholine",
+      "syn": 330,
+      "n_dn_targets": 2
+    },
+    {
+      "pre_sc": "central_brain_intrinsic",
+      "pre_cc": null,
+      "pre_type": "CB0030",
+      "pre_nt": "gaba",
+      "syn": 315,
+      "n_dn_targets": 3
+    }
+  ]
+}

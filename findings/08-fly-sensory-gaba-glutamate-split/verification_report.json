@@ -1,0 +1,268 @@
+{
+  "within_neuropil_flywire": [
+    {
+      "neuropil": "GNG",
+      "gaba_sensory_terminal": 60496,
+      "gaba_central_target": 684473,
+      "glutamate_sensory_terminal": 381,
+      "glutamate_central_target": 317709,
+      "gaba_share_sensory_terminal": 0.993741478719385,
+      "gaba_share_central_target": 0.6829827316794754
+    },
+    {
+      "neuropil": "AL_L",
+      "gaba_sensory_terminal": 43921,
+      "gaba_central_target": 93481,
+      "glutamate_sensory_terminal": 267,
+      "glutamate_central_target": 52420,
+      "gaba_share_sensory_terminal": 0.9939576355571649,
+      "gaba_share_central_target": 0.6407152795388654
+    },
+    {
+      "neuropil": "AL_R",
+      "gaba_sensory_terminal": 40274,
+      "gaba_central_target": 95473,
+      "glutamate_sensory_terminal": 200,
+      "glutamate_central_target": 43799,
+      "gaba_share_sensory_terminal": 0.9950585561100954,
+      "gaba_share_central_target": 0.6855146763168476
+    },
+    {
+      "neuropil": "SAD",
+      "gaba_sensory_terminal": 14286,
+      "gaba_central_target": 154580,
+      "glutamate_sensory_terminal": 271,
+      "glutamate_central_target": 49384,
+      "gaba_share_sensory_terminal": 0.9813835268255822,
+      "gaba_share_central_target": 0.7578788413641623
+    },
+    {
+      "neuropil": "AMMC_R",
+      "gaba_sensory_terminal": 8109,
+      "gaba_central_target": 32842,
+      "glutamate_sensory_terminal": 295,
+      "glutamate_central_target": 7720,
+      "gaba_share_sensory_terminal": 0.964897667777249,
+      "gaba_share_central_target": 0.8096740791874167
+    },
+    {
+      "neuropil": "AMMC_L",
+      "gaba_sensory_terminal": 5477,
+      "gaba_central_target": 36199,
+      "glutamate_sensory_terminal": 115,
+      "glutamate_central_target": 4431,
+      "gaba_share_sensory_terminal": 0.9794349070100143,
+      "gaba_share_central_target": 0.8909426532119123
+    }
+  ],
+  "banc_modalities": [
+    {
+      "cell_class": "bristle_neuron",
+      "gaba": 82304,
+      "glutamate": 99,
+      "gaba_share": 0.9987985874300693
+    },
+    {
+      "cell_class": "chordotonal_organ_neuron",
+      "gaba": 30254,
+      "glutamate": 104,
+      "gaba_share": 0.9965742143751235
+    },
+    {
+      "cell_class": "olfactory_receptor_neuron",
+      "gaba": 26109,
+      "glutamate": 28,
+      "gaba_share": 0.9989287217354708
+    },
+    {
+      "cell_class": "taste_bristle_gustatory_neuron",
+      "gaba": 20655,
+      "glutamate": 7,
+      "gaba_share": 0.9996612138224761
+    },
+    {
+      "cell_class": "hair_plate_neuron",
+      "gaba": 15378,
+      "glutamate": 323,
+      "gaba_share": 0.9794280619068849
+    },
+    {
+      "cell_class": "campaniform_sensillum_neuron",
+      "gaba": 12341,
+      "glutamate": 18,
+      "gaba_share": 0.9985435714863662
+    },
+    {
+      "cell_class": "multidendritic_neuron",
+      "gaba": 6166,
+      "glutamate": 18,
+      "gaba_share": 0.9970892626131953
+    },
+    {
+      "cell_class": "orphan_neuron",
+      "gaba": 5639,
+      "glutamate": 13,
+      "gaba_share": 0.9976999292285916
+    },
+    {
+      "cell_class": "internal_taste_sensillum_gustatory_neuron",
+      "gaba": 4888,
+      "glutamate": 11,
+      "gaba_share": 0.9977546438048581
+    },
+    {
+      "cell_class": "thermosensory_receptor_neuron",
+      "gaba": 2916,
+      "glutamate": 692,
+      "gaba_share": 0.8082039911308204
+    },
+    {
+      "cell_class": "hygrosensory_receptor_neuron",
+      "gaba": 1709,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_peg_gustatory_neuron",
+      "gaba": 1207,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_bristle_tactile_neuron",
+      "gaba": 888,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "taste_peg_tactile_neuron",
+      "gaba": 730,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    },
+    {
+      "cell_class": "internal_sensillum_tactile_neuron",
+      "gaba": 724,
+      "glutamate": 0,
+      "gaba_share": 1.0
+    }
+  ],
+  "first_order_diode": {
+    "FlyWire_v783": [
+      {
+        "nt": "acetylcholine",
+        "n_neurons": 1602,
+        "sens_to_neuron_syn": 428335,
+        "neuron_to_sens_syn": 24697,
+        "neuron_total_out_syn": 2312035,
+        "return_to_sens_frac": 0.010681931718161706,
+        "feedforward_only_frac": 0.9893180682818383
+      },
+      {
+        "nt": "gaba",
+        "n_neurons": 1094,
+        "sens_to_neuron_syn": 239053,
+        "neuron_to_sens_syn": 224587,
+        "neuron_total_out_syn": 1359442,
+        "return_to_sens_frac": 0.16520528275571889,
+        "feedforward_only_frac": 0.8347947172442811
+      },
+      {
+        "nt": "glutamate",
+        "n_neurons": 480,
+        "sens_to_neuron_syn": 78535,
+        "neuron_to_sens_syn": 5293,
+        "neuron_total_out_syn": 427374,
+        "return_to_sens_frac": 0.012384936846883526,
+        "feedforward_only_frac": 0.9876150631531164
+      }
+    ],
+    "BANC_v888": [
+      {
+        "nt": "acetylcholine",
+        "n_neurons": 3882,
+        "sens_to_neuron_syn": 662338,
+        "neuron_to_sens_syn": 26249,
+        "neuron_total_out_syn": 4362006,
+        "return_to_sens_frac": 0.006017644175638456,
+        "feedforward_only_frac": 0.9939823558243616
+      },
+      {
+        "nt": "gaba",
+        "n_neurons": 3451,
+        "sens_to_neuron_syn": 570862,
+        "neuron_to_sens_syn": 244271,
+        "neuron_total_out_syn": 3164324,
+        "return_to_sens_frac": 0.07719531881058957,
+        "feedforward_only_frac": 0.9228046811894104
+      },
+      {
+        "nt": "glutamate",
+        "n_neurons": 1215,
+        "sens_to_neuron_syn": 132684,
+        "neuron_to_sens_syn": 2016,
+        "neuron_total_out_syn": 940877,
+        "return_to_sens_frac": 0.002142681774557142,
+        "feedforward_only_frac": 0.9978573182254429
+      }
+    ],
+    "MANC_v1.0": [
+      {
+        "nt": "acetylcholine",
+        "n_neurons": 4415,
+        "sens_to_neuron_syn": 1592725,
+        "neuron_to_sens_syn": 25598,
+        "neuron_total_out_syn": 8547955,
+        "return_to_sens_frac": 0.002994634389160916,
+        "feedforward_only_frac": 0.9970053656108391
+      },
+      {
+        "nt": "gaba",
+        "n_neurons": 3798,
+        "sens_to_neuron_syn": 1283082,
+        "neuron_to_sens_syn": 438681,
+        "neuron_total_out_syn": 7299961,
+        "return_to_sens_frac": 0.06009360871927946,
+        "feedforward_only_frac": 0.9399063912807205
+      },
+      {
+        "nt": "glutamate",
+        "n_neurons": 1852,
+        "sens_to_neuron_syn": 288817,
+        "neuron_to_sens_syn": 16447,
+        "neuron_total_out_syn": 2988960,
+        "return_to_sens_frac": 0.005502582838177828,
+        "feedforward_only_frac": 0.9944974171618222
+      }
+    ],
+    "MaleCNS_v1.0": [
+      {
+        "nt": "acetylcholine",
+        "n_neurons": 5205,
+        "sens_to_neuron_syn": 2198424,
+        "neuron_to_sens_syn": 46979,
+        "neuron_total_out_syn": 11209195,
+        "return_to_sens_frac": 0.004191112742708107,
+        "feedforward_only_frac": 0.9958088872572919
+      },
+      {
+        "nt": "gaba",
+        "n_neurons": 4179,
+        "sens_to_neuron_syn": 1593712,
+        "neuron_to_sens_syn": 656156,
+        "neuron_total_out_syn": 7452591,
+        "return_to_sens_frac": 0.08804401046562195,
+        "feedforward_only_frac": 0.9119559895343781
+      },
+      {
+        "nt": "glutamate",
+        "n_neurons": 1696,
+        "sens_to_neuron_syn": 378444,
+        "neuron_to_sens_syn": 17691,
+        "neuron_total_out_syn": 2796651,
+        "return_to_sens_frac": 0.006325780370879312,
+        "feedforward_only_frac": 0.9936742196291207
+      }
+    ]
+  }
+}

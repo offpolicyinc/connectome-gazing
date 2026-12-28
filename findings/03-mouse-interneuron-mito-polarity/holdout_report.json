@@ -1,0 +1,565 @@
+{
+  "finding_id": "02-interneuron-mitochondrial-polarity-collapse",
+  "title": "Cortical Inhibitory Interneurons Collapse the 7-Fold Dendrite-Over-Axon 3D Mitochondrial Polarization of Spiny Pyramidal Neurons",
+  "data_dir": "datasets/mouse_organelles/cache/holdout",
+  "shuffle_seed": null,
+  "pinky_voxel_calibration_nm": "3.58 x 3.58 x 40.0 nm^3",
+  "cumulative_hypotheses_tested_track07": 18,
+  "sample_counts": {
+    "n_nucleated_neurons_total": 145,
+    "n_unweighted_interior_dendritic_mitos": 18197,
+    "n_unweighted_axonal_bouton_mitos": 1974,
+    "n_exc_cells_ge5_dend_mitos": 130,
+    "n_inh_cells_ge5_dend_mitos": 14,
+    "n_exc_cells_within_neuron_paired": 38,
+    "n_inh_cells_within_neuron_paired": 5
+  },
+  "primary_cell_level_dendritic_architecture": {
+    "experiment_wide_bh_fdr_q_p90_mci": 1.552176775872405e-08,
+    "cell_p90_mci": {
+      "sufficient_data": true,
+      "n_exc_cells": 130,
+      "n_inh_cells": 14,
+      "exc_median": 38.80579,
+      "exc_iqr": [
+        32.08525,
+        47.26206
+      ],
+      "exc_min": 20.36798,
+      "inh_median": 9.45902,
+      "inh_iqr": [
+        8.60653,
+        12.32247
+      ],
+      "inh_max": 16.03418,
+      "median_fold_exc_over_inh": 4.1025,
+      "percentage_diff_exc_vs_inh": 310.25,
+      "n_inh_strictly_below_exc_min": 14,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 1820.0,
+      "mann_whitney_p_two_sided": 8.623204310402248e-10,
+      "perm_10k_p_two_sided": 9.999000099990002e-05,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 3.8431,
+        "diff_mean_log10": 0.584683,
+        "se_log10": 0.03269,
+        "welch_t_stat": 17.8859,
+        "satterthwaite_df": 16.44,
+        "welch_p_two_sided": 3.3137257615059036e-12
+      }
+    },
+    "cell_frac_tubular_gt5um": {
+      "sufficient_data": true,
+      "n_exc_cells": 130,
+      "n_inh_cells": 14,
+      "exc_median": 0.41093,
+      "exc_iqr": [
+        0.37106,
+        0.44118
+      ],
+      "exc_min": 0.22472,
+      "inh_median": 0.04985,
+      "inh_iqr": [
+        0.02115,
+        0.0852
+      ],
+      "inh_max": 0.21053,
+      "median_fold_exc_over_inh": 8.2431,
+      "percentage_diff_exc_vs_inh": 724.31,
+      "n_inh_strictly_below_exc_min": 14,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 1820.0,
+      "mann_whitney_p_two_sided": 8.620531524787071e-10,
+      "perm_10k_p_two_sided": 9.999000099990002e-05,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 239.7854,
+        "diff_mean_log10": 2.379823,
+        "se_log10": 1.049088,
+        "welch_t_stat": 2.2685,
+        "satterthwaite_df": 13.0,
+        "welch_p_two_sided": 0.04098296840738537
+      }
+    },
+    "cell_median_mci": {
+      "sufficient_data": true,
+      "n_exc_cells": 130,
+      "n_inh_cells": 14,
+      "exc_median": 10.08664,
+      "exc_iqr": [
+        8.92511,
+        11.43462
+      ],
+      "exc_min": 5.27417,
+      "inh_median": 4.26293,
+      "inh_iqr": [
+        3.68369,
+        4.82624
+      ],
+      "inh_max": 6.7283,
+      "median_fold_exc_over_inh": 2.3661,
+      "percentage_diff_exc_vs_inh": 136.61,
+      "n_inh_strictly_below_exc_min": 12,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 1817.0,
+      "mann_whitney_p_two_sided": 9.791056155137624e-10,
+      "perm_10k_p_two_sided": 9.999000099990002e-05,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 2.3625,
+        "diff_mean_log10": 0.373366,
+        "se_log10": 0.025674,
+        "welch_t_stat": 14.5425,
+        "satterthwaite_df": 15.54,
+        "welch_p_two_sided": 1.8340733826630735e-10
+      }
+    },
+    "cell_p90_vol_um3": {
+      "sufficient_data": true,
+      "n_exc_cells": 130,
+      "n_inh_cells": 14,
+      "exc_median": 0.4795,
+      "exc_iqr": [
+        0.3843,
+        0.69179
+      ],
+      "exc_min": 0.17144,
+      "inh_median": 0.161,
+      "inh_iqr": [
+        0.12063,
+        0.20494
+      ],
+      "inh_max": 0.46166,
+      "median_fold_exc_over_inh": 2.9783,
+      "percentage_diff_exc_vs_inh": 197.83,
+      "n_inh_strictly_below_exc_min": 7,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 1746.0,
+      "mann_whitney_p_two_sided": 1.7606987055727822e-08,
+      "perm_10k_p_two_sided": 0.00019998000199980003,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 3.0708,
+        "diff_mean_log10": 0.487253,
+        "se_log10": 0.055266,
+        "welch_t_stat": 8.8164,
+        "satterthwaite_df": 15.34,
+        "welch_p_two_sided": 2.1417966546826232e-07
+      }
+    },
+    "cell_median_bbox_diag_um": {
+      "sufficient_data": true,
+      "n_exc_cells": 130,
+      "n_inh_cells": 14,
+      "exc_median": 3.68721,
+      "exc_iqr": [
+        3.2246,
+        4.16738
+      ],
+      "exc_min": 1.97282,
+      "inh_median": 1.76027,
+      "inh_iqr": [
+        1.50467,
+        2.054
+      ],
+      "inh_max": 2.79802,
+      "median_fold_exc_over_inh": 2.0947,
+      "percentage_diff_exc_vs_inh": 109.47,
+      "n_inh_strictly_below_exc_min": 8,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 1801.0,
+      "mann_whitney_p_two_sided": 1.9146500161033398e-09,
+      "perm_10k_p_two_sided": 9.999000099990002e-05,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 2.0366,
+        "diff_mean_log10": 0.308901,
+        "se_log10": 0.026954,
+        "welch_t_stat": 11.4605,
+        "satterthwaite_df": 15.7,
+        "welch_p_two_sided": 4.90814879829675e-09
+      }
+    },
+    "by_cell_subtype": {
+      "excitatory__pyramidal": {
+        "n_cells": 130,
+        "median_n_dend_mitos": 120.5,
+        "median_cell_med_mci": 10.0866,
+        "median_cell_p90_mci": 38.8058,
+        "median_cell_p90_vol_um3": 0.4795,
+        "median_cell_bbox_diag_um": 3.6872,
+        "median_cell_frac_tubular_gt5um": 0.4109
+      },
+      "inhibitory__basket": {
+        "n_cells": 1,
+        "median_n_dend_mitos": 313.0,
+        "median_cell_med_mci": 4.4474,
+        "median_cell_p90_mci": 16.0342,
+        "median_cell_p90_vol_um3": 0.46166,
+        "median_cell_bbox_diag_um": 2.064,
+        "median_cell_frac_tubular_gt5um": 0.2013
+      },
+      "inhibitory__bipolar": {
+        "n_cells": 6,
+        "median_n_dend_mitos": 57.5,
+        "median_cell_med_mci": 4.3629,
+        "median_cell_p90_mci": 10.4674,
+        "median_cell_p90_vol_um3": 0.20294,
+        "median_cell_bbox_diag_um": 2.0326,
+        "median_cell_frac_tubular_gt5um": 0.0559
+      },
+      "inhibitory__neurogliaform": {
+        "n_cells": 1,
+        "median_n_dend_mitos": 440.0,
+        "median_cell_med_mci": 4.2022,
+        "median_cell_p90_mci": 9.9694,
+        "median_cell_p90_vol_um3": 0.13395,
+        "median_cell_bbox_diag_um": 1.684,
+        "median_cell_frac_tubular_gt5um": 0.0364
+      },
+      "inhibitory__unknown_type": {
+        "n_cells": 6,
+        "median_n_dend_mitos": 116.5,
+        "median_cell_med_mci": 4.0779,
+        "median_cell_p90_mci": 8.763,
+        "median_cell_p90_vol_um3": 0.1109,
+        "median_cell_bbox_diag_um": 1.5172,
+        "median_cell_frac_tubular_gt5um": 0.0256
+      }
+    }
+  },
+  "within_neuron_dendrite_over_axon_polarization": {
+    "p90_dend_vol_over_med_axon_vol": {
+      "sufficient_data": true,
+      "n_exc_cells": 38,
+      "n_inh_cells": 5,
+      "exc_median": 27.7465,
+      "exc_iqr": [
+        23.80644,
+        32.29118
+      ],
+      "exc_min": 15.96215,
+      "inh_median": 5.81663,
+      "inh_iqr": [
+        5.07004,
+        6.79775
+      ],
+      "inh_max": 9.6652,
+      "median_fold_exc_over_inh": 4.7702,
+      "percentage_diff_exc_vs_inh": 377.02,
+      "n_inh_strictly_below_exc_min": 5,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 190.0,
+      "mann_whitney_p_two_sided": 2.077710529213649e-06,
+      "perm_10k_p_two_sided": 0.009299070092990702,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 5.0634,
+        "diff_mean_log10": 0.704447,
+        "se_log10": 0.069552,
+        "welch_t_stat": 10.1284,
+        "satterthwaite_df": 6.59,
+        "welch_p_two_sided": 2.9341726714749943e-05
+      }
+    },
+    "med_dend_vol_over_med_axon_vol": {
+      "sufficient_data": true,
+      "n_exc_cells": 38,
+      "n_inh_cells": 5,
+      "exc_median": 7.64796,
+      "exc_iqr": [
+        6.2249,
+        8.69947
+      ],
+      "exc_min": 3.69254,
+      "inh_median": 2.0869,
+      "inh_iqr": [
+        1.60742,
+        2.31361
+      ],
+      "inh_max": 2.31842,
+      "median_fold_exc_over_inh": 3.6647,
+      "percentage_diff_exc_vs_inh": 266.47,
+      "n_inh_strictly_below_exc_min": 5,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 190.0,
+      "mann_whitney_p_two_sided": 2.077710529213649e-06,
+      "perm_10k_p_two_sided": 0.0013998600139986002,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 3.9649,
+        "diff_mean_log10": 0.598227,
+        "se_log10": 0.045943,
+        "welch_t_stat": 13.0212,
+        "satterthwaite_df": 8.01,
+        "welch_p_two_sided": 1.1347447416469997e-06
+      }
+    },
+    "med_dend_mci_over_med_axon_mci": {
+      "sufficient_data": true,
+      "n_exc_cells": 38,
+      "n_inh_cells": 5,
+      "exc_median": 5.17041,
+      "exc_iqr": [
+        4.52138,
+        5.88961
+      ],
+      "exc_min": 2.32252,
+      "inh_median": 1.86825,
+      "inh_iqr": [
+        1.46133,
+        2.2027
+      ],
+      "inh_max": 3.62116,
+      "median_fold_exc_over_inh": 2.7675,
+      "percentage_diff_exc_vs_inh": 176.75,
+      "n_inh_strictly_below_exc_min": 4,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 185.0,
+      "mann_whitney_p_two_sided": 3.947650005505933e-05,
+      "perm_10k_p_two_sided": 0.00039996000399960006,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 2.7279,
+        "diff_mean_log10": 0.43583,
+        "se_log10": 0.099809,
+        "welch_t_stat": 4.3667,
+        "satterthwaite_df": 4.32,
+        "welch_p_two_sided": 0.010128246297811743
+      }
+    },
+    "axonal_bouton_mito_vol_inh_over_exc": {
+      "sufficient_data": true,
+      "n_exc_cells": 5,
+      "n_inh_cells": 38,
+      "exc_median": 0.02303,
+      "exc_iqr": [
+        0.0203,
+        0.04742
+      ],
+      "exc_min": 0.01946,
+      "inh_median": 0.01386,
+      "inh_iqr": [
+        0.01261,
+        0.01524
+      ],
+      "inh_max": 0.02854,
+      "median_fold_exc_over_inh": 1.6611,
+      "percentage_diff_exc_vs_inh": 66.11,
+      "n_inh_strictly_below_exc_min": 37,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 187.0,
+      "mann_whitney_p_two_sided": 0.000526753265149872,
+      "perm_10k_p_two_sided": 0.0007999200079992001,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 2.3651,
+        "diff_mean_log10": 0.373845,
+        "se_log10": 0.112103,
+        "welch_t_stat": 3.3348,
+        "satterthwaite_df": 4.33,
+        "welch_p_two_sided": 0.025669528001206497
+      }
+    },
+    "strict_6face_interior_axonal_bouton_polarization": {
+      "sufficient_data": true,
+      "n_exc_cells": 37,
+      "n_inh_cells": 4,
+      "exc_median": 27.59805,
+      "exc_iqr": [
+        23.56522,
+        32.13217
+      ],
+      "exc_min": 15.96215,
+      "inh_median": 6.85192,
+      "inh_iqr": [
+        5.72828,
+        7.41605
+      ],
+      "inh_max": 8.48051,
+      "median_fold_exc_over_inh": 4.0278,
+      "percentage_diff_exc_vs_inh": 302.78,
+      "n_inh_strictly_below_exc_min": 4,
+      "n_inh_strictly_above_exc_max": 0,
+      "mann_whitney_u": 148.0,
+      "mann_whitney_p_two_sided": 1.9749185346104472e-05,
+      "perm_10k_p_two_sided": 0.0064993500649935,
+      "welch_log10": {
+        "sufficient_data": true,
+        "geom_ratio_a_over_b": 4.8906,
+        "diff_mean_log10": 0.689361,
+        "se_log10": 0.10353,
+        "welch_t_stat": 6.6586,
+        "satterthwaite_df": 3.38,
+        "welch_p_two_sided": 0.004687844490011981
+      }
+    },
+    "by_cell_subtype": {
+      "excitatory__pyramidal": {
+        "n_cells": 38,
+        "median_axon_bouton_vol_um3": 0.01386,
+        "median_dend_over_axon_vol_ratio": 7.648,
+        "p90_dend_over_axon_vol_ratio": 27.7465,
+        "median_dend_over_axon_mci_ratio": 5.1704
+      },
+      "inhibitory__basket": {
+        "n_cells": 1,
+        "median_axon_bouton_vol_um3": 0.06791,
+        "median_dend_over_axon_vol_ratio": 1.6074,
+        "p90_dend_over_axon_vol_ratio": 6.7977,
+        "median_dend_over_axon_mci_ratio": 2.2027
+      },
+      "inhibitory__bipolar": {
+        "n_cells": 1,
+        "median_axon_bouton_vol_um3": 0.04742,
+        "median_dend_over_axon_vol_ratio": 1.5405,
+        "p90_dend_over_axon_vol_ratio": 4.2074,
+        "median_dend_over_axon_mci_ratio": 1.4613
+      },
+      "inhibitory__neurogliaform": {
+        "n_cells": 1,
+        "median_axon_bouton_vol_um3": 0.02303,
+        "median_dend_over_axon_vol_ratio": 2.3184,
+        "p90_dend_over_axon_vol_ratio": 5.8166,
+        "median_dend_over_axon_mci_ratio": 3.6212
+      },
+      "inhibitory__unknown_type": {
+        "n_cells": 2,
+        "median_axon_bouton_vol_um3": 0.01988,
+        "median_dend_over_axon_vol_ratio": 2.2003,
+        "p90_dend_over_axon_vol_ratio": 7.3676,
+        "median_dend_over_axon_mci_ratio": 1.3965
+      }
+    }
+  },
+  "organelle_level_clustered_and_spatial_checks": {
+    "cell_clustered_ols_log10_mci_exc_vs_inh": {
+      "n_obs": 18197,
+      "n_clusters_a": 144,
+      "n_clusters_b": 144,
+      "df_min_cluster": 143,
+      "beta": 0.368565,
+      "se_two_way": 0.020227,
+      "t_two_way": 18.2215,
+      "p_two_sided": 4.182841853712272e-39
+    },
+    "orthogonal_yz_quadrant_exc_over_inh_mci_ratios": {
+      "Y0_Z0": 2.2487,
+      "Y0_Z1": 2.4087,
+      "Y1_Z0": 2.5313,
+      "Y1_Z1": 2.8164
+    }
+  },
+  "physical_confound_controls": {
+    "tandem_unbroken_dendrite_packing": {
+      "exc_median_nn_same_cell_dend_mito_um": 4.004,
+      "inh_median_nn_same_cell_dend_mito_um": 2.3161,
+      "exc_frac_tandem_le_3p5um": 0.4429,
+      "inh_frac_tandem_le_3p5um": 0.7699,
+      "exc_median_organelles_per_cell": 120.5,
+      "inh_median_organelles_per_cell": 116.5
+    },
+    "thin_caliber_distal_pyramidal_basal_control": {
+      "n_thin_distal_pyc_basal_mitos": 2379,
+      "n_inh_dendritic_mitos": 2195,
+      "thin_pyc_median_shaft_diam_um": 0.513,
+      "thin_pyc_median_mci": 14.7951,
+      "inh_dend_median_mci": 4.0942,
+      "thin_pyc_over_inh_mci_fold": 3.6137,
+      "thin_pyc_frac_tubular_gt5um": 0.5443,
+      "inh_dend_frac_tubular_gt5um": 0.0624
+    }
+  },
+  "indirect_cross_connectome_dendritic_spine_context": {
+    "qualification": "3D neuronal mitochondria are segmented directly in 1 mouse visual-cortex volume (MICrONS Pinky v185). Dendritic spine-input fractions in MICrONS minnie65 v1412 and Allen V1DD v742 provide an indirect cross-connectome structural context linking postsynaptic spine isolation (vs direct shaft glutamatergic bombardment) to the observed excitatory-pyramidal vs sparsely-spiny-Martinotti vs aspiny-interneuron gradient.",
+    "microns_minnie65_v1412_dendritic_spine_fraction": {
+      "23P": {
+        "n_cells": 61,
+        "median_dend_spine_fraction": 0.5409
+      },
+      "4P": {
+        "n_cells": 149,
+        "median_dend_spine_fraction": 0.6396
+      },
+      "5P-ET": {
+        "n_cells": 24,
+        "median_dend_spine_fraction": 0.3439
+      },
+      "5P-IT": {
+        "n_cells": 63,
+        "median_dend_spine_fraction": 0.5512
+      },
+      "6P-CT": {
+        "n_cells": 10,
+        "median_dend_spine_fraction": 0.4403
+      },
+      "6P-IT": {
+        "n_cells": 17,
+        "median_dend_spine_fraction": 0.4695
+      },
+      "BC": {
+        "n_cells": 18,
+        "median_dend_spine_fraction": 0.0203
+      },
+      "BPC": {
+        "n_cells": 4,
+        "median_dend_spine_fraction": 0.1057
+      },
+      "MC": {
+        "n_cells": 20,
+        "median_dend_spine_fraction": 0.1055
+      }
+    },
+    "allen_v1dd_v742_dendritic_spine_fraction": {
+      "L2/3 IT": {
+        "n_cells": 1200,
+        "median_dend_spine_fraction": 0.8118
+      },
+      "L4 IT": {
+        "n_cells": 842,
+        "median_dend_spine_fraction": 0.7399
+      },
+      "L5 ET": {
+        "n_cells": 133,
+        "median_dend_spine_fraction": 0.6405
+      },
+      "L5 IT": {
+        "n_cells": 417,
+        "median_dend_spine_fraction": 0.723
+      },
+      "L5 NP": {
+        "n_cells": 61,
+        "median_dend_spine_fraction": 0.3315
+      },
+      "L6 CT/IT": {
+        "n_cells": 2279,
+        "median_dend_spine_fraction": 0.8352
+      },
+      "Lamp5_NGC": {
+        "n_cells": 31,
+        "median_dend_spine_fraction": 0.2079
+      },
+      "Pvalb_BC_ChC": {
+        "n_cells": 275,
+        "median_dend_spine_fraction": 0.0773
+      },
+      "Sst_MC": {
+        "n_cells": 138,
+        "median_dend_spine_fraction": 0.185
+      },
+      "Vip_BPC": {
+        "n_cells": 63,
+        "median_dend_spine_fraction": 0.1365
+      }
+    }
+  },
+  "gates": {
+    "gate_dendritic_suppression": true,
+    "gate_within_neuron_polarization": true,
+    "gate_confound_controls": true
+  },
+  "runtime_seconds": 1.932,
+  "peak_rss_mb": 247.14,
+  "overall_passed": true
+}

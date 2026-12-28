@@ -1,0 +1,39 @@
+{
+  "candidate_id": "cand_02_distal_impedance_antidemocracy_shunt",
+  "overall_verdict": "CERTIFIED_FOR_BLIND_HOLDOUT",
+  "gates_passed": {
+    "gate_1_geometry_peters_null": true,
+    "gate_2_proofreading_completeness": true,
+    "gate_3_subcolumn_scan_replication": true,
+    "gate_4_fulltext_literature_novelty": true,
+    "gate_5_mechanistic_8plus_bar": true
+  },
+  "gate_1_details": {
+    "passed": true,
+    "p_null": 0.0004998,
+    "bh_fdr_q": 0.0004998,
+    "notes": "Clears 2,000-draw intra-branchlet rank permutation on 5,418 >= 40 um sealed-end terminal branchlets (z = -12.95, p = 0.0004998) and within-neuron MC/Exc shunt gain sign-flip null (z = +7.36, p = 0.0004998)."
+  },
+  "gate_2_details": {
+    "gate_2_passed": true,
+    "basal_doubly_proofread_radius_and_depth_partialed_n_neurons": 295,
+    "basal_doubly_proofread_radius_and_depth_partialed_fold": 0.7968,
+    "basal_doubly_proofread_radius_and_depth_partialed_t": -3.8904,
+    "basal_doubly_proofread_radius_and_depth_partialed_p": 0.00012382666679226314,
+    "has_wrong_8x8x40_voxel_unit_in_claim_md": false,
+    "required_fix": "All Gate-2 proofreading, shaft-diameter, and unit checks passed."
+  },
+  "gate_3_details": {
+    "gate_3_passed": true,
+    "notes": "Replicates in 8/8 MICrONS sub-columns (p = 0.000521, LOO max p = 0.00202), 14/14 living 2P scans (p = 6.15e-5), and 1,475 doubly-proofread neurons in independent Mouse V1DD (1.3113x Sst_MC/Exc distal shunt gain, p = 5.95e-18)."
+  },
+  "gate_4_details": {
+    "is_genuinely_unreported": true,
+    "notes": "Verified unreported across full-text XML of Pedigo et al. Feb 2026, Bodor et al. 2025, Schneider-Mizell et al. 2025, Turner et al. 2022, and neocortical spine ultrastructure literature (Ballesteros-Yanez 2006; Benavides-Piccione 2013)."
+  },
+  "gate_5_details": {
+    "passed": true,
+    "estimated_interestingness_score": 8.7,
+    "notes": "Clean biophysical resolution of why neocortical sealed-tip dendrites invert CA1 synaptic democracy while holding distal Martinotti GABA_A shunts un-tapered."
+  }
+}

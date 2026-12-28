@@ -1,0 +1,189 @@
+{
+  "finding_id": "01-bouton-mitochondria-target-bifurcation",
+  "track": "07-subcellular-ultrastructure",
+  "title": "Presynaptic Bouton Mitochondria Amplify Postsynaptic Cleft Volume Nearly Threefold More Strongly Onto Spiny Pyramids Than Onto Aspiny Interneurons Along Divergent Axons",
+  "verify_py_sha256": "9b9acefb6137e99988bbfdada3d5a1f2d78e14d5ad8455d701df9b0afe5a2409",
+  "clean_room_isolation_audit": {
+    "sha256_matches_critic_report": true,
+    "pinky_discovery_neurons": 124,
+    "pinky_holdout_neurons": 145,
+    "overlap_pinky_neurons": 0,
+    "overlap_pinky_post_in_synapses": 0,
+    "overlap_pinky_synapse_ids": 0,
+    "pinky_x_guard_slab_um": 80.5357,
+    "pinky_min_3d_euclidean_soma_separation_um": 83.1374,
+    "v1412_overlap_neurons": 0,
+    "v1412_min_3d_euclidean_soma_separation_um": 82.3633
+  },
+  "blind_holdout_summary": {
+    "holdout_overall_passed": true,
+    "within_axon_fe_geom_fold_on_excitatory": 1.5454,
+    "within_axon_fe_geom_fold_on_inhibitory": 1.1487,
+    "within_axon_fe_percentage_gain_ratio_e_over_i": 3.6678,
+    "within_axon_fe_relative_geom_ratio_e_over_i": 1.3443,
+    "beta_within_axon_fe_interaction_log10": 0.128512,
+    "se_two_way_clustered": 0.014941,
+    "t_two_way_clustered": 8.6011,
+    "p_nominal_df144": 1.2228665526453937e-14,
+    "conservative_inhibitory_receiver_df": 14,
+    "p_conservative_inhibitory_df14": 5.834421024375582e-07,
+    "pooled_geom_fold_on_excitatory": 1.508,
+    "pooled_geom_fold_on_inhibitory": 1.1547,
+    "bouton_mito_occupancy_on_e": 0.57313,
+    "bouton_mito_occupancy_on_i": 0.5969,
+    "spine_3d_volume_mediation_n_spines": 550,
+    "spine_3d_volume_mediated_fraction": 0.7478
+  },
+  "holdout_sender_identity_purifications": {
+    "strictly_divergent_axons_hitting_both_e_and_i": {
+      "n_synapses": 39734,
+      "n_axons": 6709,
+      "fe_fold_e": 1.5239,
+      "fe_fold_i": 1.154,
+      "beta_fe_log10": 0.120587,
+      "se_2way": 0.015858,
+      "t_2way": 7.6044,
+      "p_2way": 3.387628269854702e-12
+    },
+    "confirmed_nucleated_pyc_somata_only": {
+      "n_synapses": 746,
+      "n_axons": 97,
+      "fe_fold_e": 1.549,
+      "fe_fold_i": 1.0416,
+      "beta_fe_log10": 0.173722,
+      "se_2way": 0.062065,
+      "t_2way": 2.7991,
+      "p_2way": 0.006195524151376674
+    },
+    "confirmed_3d_spine_forming_axons_only": {
+      "n_synapses": 707,
+      "n_axons": 80,
+      "fe_fold_e": 1.5491,
+      "fe_fold_i": 1.0811,
+      "beta_fe_log10": 0.157551,
+      "se_2way": 0.062199,
+      "t_2way": 2.533,
+      "p_2way": 0.013289392962995892
+    }
+  },
+  "holdout_counterfactual_shuffle_nulls": {
+    "all_3_seeds_collapsed_to_null": true,
+    "seed_101": {
+      "overall_passed": false,
+      "within_axon_fe_geom_fold_on_excitatory": 0.9939,
+      "within_axon_fe_geom_fold_on_inhibitory": 0.9953,
+      "beta_within_axon_fe_interaction_log10": -9.2e-05,
+      "p_two_way_clustered": 0.9951798518474487
+    },
+    "seed_202": {
+      "overall_passed": false,
+      "within_axon_fe_geom_fold_on_excitatory": 0.9979,
+      "within_axon_fe_geom_fold_on_inhibitory": 0.9506,
+      "beta_within_axon_fe_interaction_log10": 0.021238,
+      "p_two_way_clustered": 0.1539504174193125
+    },
+    "seed_303": {
+      "overall_passed": false,
+      "within_axon_fe_geom_fold_on_excitatory": 0.9945,
+      "within_axon_fe_geom_fold_on_inhibitory": 0.9816,
+      "beta_within_axon_fe_interaction_log10": 0.006272,
+      "p_two_way_clustered": 0.6966850954347986
+    }
+  },
+  "indirect_cross_connectome_and_cross_species_singleton_dispersion": {
+    "modality_qualification": "3D axonal mitochondria are segmented directly in 1 mouse volume (MICrONS Pinky v185). In Pinky holdout, binary mitochondrial presence accounts for 5.07% of pyramidal N=1 singleton log10 cleft variance (5.70% in discovery) while expanding within-group pyramidal cleft SD from 0.3379 (mito-) to 0.4138 (mito+), compared with 0.2755 to 0.3039 on interneurons. Because >85% of the overall E-vs-I singleton dispersion gap reflects baseline spine-versus-shaft heterogeneity, singleton cleft dispersion in MICrONS minnie65 v1412, Allen V1DD v742, and Human H01 c3 serves as an indirect structural consistency check rather than direct multi-animal mitochondrial replication.",
+    "pinky_holdout_singleton_variance_decomposition": {
+      "e_sd_all_mito0_mito1": [
+        0.3925,
+        0.3379,
+        0.4138
+      ],
+      "i_sd_all_mito0_mito1": [
+        0.2939,
+        0.2755,
+        0.3039
+      ],
+      "binary_mito_share_of_e_singleton_var": 0.0507,
+      "binary_mito_share_of_i_singleton_var": 0.01
+    },
+    "microns_minnie65_v1412_holdout_singleton_dispersion": {
+      "n_doubly_proofread_divergent_axons": 8,
+      "mean_within_axon_log10_sd_on_e": 0.54929,
+      "mean_within_axon_log10_sd_on_i": 0.2781,
+      "mean_delta_sd_e_minus_i": 0.27118,
+      "fraction_axons_e_wider_than_i": 0.875,
+      "paired_t_stat": 2.9358,
+      "paired_p_two_sided": 0.021843417449903698
+    },
+    "allen_v1dd_v742_second_mouse_singleton_dispersion": {
+      "all_excitatory_axons": {
+        "n_doubly_proofread_divergent_axons": 416,
+        "mean_within_axon_log10_sd_on_e": 0.41445,
+        "mean_within_axon_log10_sd_on_i": 0.27931,
+        "mean_delta_sd_e_minus_i": 0.13514,
+        "fraction_axons_e_wider_than_i": 0.9543,
+        "paired_t_stat": 35.6788,
+        "paired_p_two_sided": 1.660128586525086e-128
+      },
+      "by_presynaptic_subclass": {
+        "L2/3 IT": {
+          "n_axons": 215,
+          "sd_e": 0.44378,
+          "sd_i": 0.28754,
+          "delta_sd": 0.15624,
+          "frac_e_gt_i": 0.9907,
+          "p_two_sided": 9.664888342598069e-88
+        },
+        "L4 IT": {
+          "n_axons": 56,
+          "sd_e": 0.37732,
+          "sd_i": 0.26258,
+          "delta_sd": 0.11474,
+          "frac_e_gt_i": 0.9286,
+          "p_two_sided": 3.578480685434173e-16
+        },
+        "L5 IT": {
+          "n_axons": 41,
+          "sd_e": 0.39928,
+          "sd_i": 0.26472,
+          "delta_sd": 0.13456,
+          "frac_e_gt_i": 0.9756,
+          "p_two_sided": 2.1432780428385655e-19
+        },
+        "L5 ET": {
+          "n_axons": 22,
+          "sd_e": 0.39712,
+          "sd_i": 0.31987,
+          "delta_sd": 0.07725,
+          "frac_e_gt_i": 0.7727,
+          "p_two_sided": 0.005983476771181207
+        },
+        "L5 NP": {
+          "n_axons": 16,
+          "sd_e": 0.32514,
+          "sd_i": 0.30243,
+          "delta_sd": 0.02271,
+          "frac_e_gt_i": 0.6875,
+          "p_two_sided": 0.29063870730823327
+        },
+        "L6 CT/IT": {
+          "n_axons": 66,
+          "sd_e": 0.38726,
+          "sd_i": 0.2566,
+          "delta_sd": 0.13066,
+          "frac_e_gt_i": 0.9697,
+          "p_two_sided": 1.6910020660048563e-24
+        }
+      }
+    },
+    "human_h01_c3_discovery_singleton_dispersion": {
+      "n_divergent_human_excitatory_axons_ge3_per_arm": 232,
+      "mean_within_axon_log10_sd_on_e": 0.42537,
+      "mean_within_axon_log10_sd_on_i": 0.33788,
+      "mean_delta_sd_e_minus_i": 0.08749,
+      "fraction_axons_e_wider_than_i": 0.6164,
+      "paired_t_stat": 4.7584,
+      "paired_p_two_sided": 3.4395562198524186e-06
+    }
+  }
+}

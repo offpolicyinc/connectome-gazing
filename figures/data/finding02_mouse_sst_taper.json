@@ -1,0 +1,172 @@
+{
+  "tb_curve_discovery": [
+    {
+      "bin": 0,
+      "u_mid": 0.1,
+      "fold": 1.0,
+      "ci_lo": 0.9704,
+      "ci_hi": 1.0305
+    },
+    {
+      "bin": 1,
+      "u_mid": 0.3,
+      "fold": 0.9697,
+      "ci_lo": 0.9445,
+      "ci_hi": 0.9956
+    },
+    {
+      "bin": 2,
+      "u_mid": 0.5,
+      "fold": 0.9058,
+      "ci_lo": 0.8824,
+      "ci_hi": 0.9297
+    },
+    {
+      "bin": 3,
+      "u_mid": 0.7,
+      "fold": 0.8029,
+      "ci_lo": 0.7805,
+      "ci_hi": 0.826
+    },
+    {
+      "bin": 4,
+      "u_mid": 0.9,
+      "fold": 0.7567,
+      "ci_lo": 0.733,
+      "ci_hi": 0.7812
+    }
+  ],
+  "tb_curve_holdout": [
+    {
+      "bin": 0,
+      "u_mid": 0.1,
+      "fold": 1.0,
+      "ci_lo": 0.9644,
+      "ci_hi": 1.0369
+    },
+    {
+      "bin": 1,
+      "u_mid": 0.3,
+      "fold": 0.9322,
+      "ci_lo": 0.9022,
+      "ci_hi": 0.9633
+    },
+    {
+      "bin": 2,
+      "u_mid": 0.5,
+      "fold": 0.8468,
+      "ci_lo": 0.8193,
+      "ci_hi": 0.8752
+    },
+    {
+      "bin": 3,
+      "u_mid": 0.7,
+      "fold": 0.8076,
+      "ci_lo": 0.7794,
+      "ci_hi": 0.8367
+    },
+    {
+      "bin": 4,
+      "u_mid": 0.9,
+      "fold": 0.7215,
+      "ci_lo": 0.693,
+      "ci_hi": 0.7511
+    }
+  ],
+  "compartments_discovery": {
+    "basal": {
+      "n": 305,
+      "fold": 0.7749,
+      "ci_lo": 0.6923,
+      "ci_hi": 0.8673
+    },
+    "apical_oblique": {
+      "n": 101,
+      "fold": 0.7828,
+      "ci_lo": 0.6178,
+      "ci_hi": 0.9918
+    },
+    "apical_trunk": {
+      "n": 42,
+      "fold": 0.9836,
+      "ci_lo": 0.6997,
+      "ci_hi": 1.3827
+    },
+    "L1_tuft_vs_distal_basal": {
+      "n": 109,
+      "fold": 1.3039,
+      "ci_lo": 1.0558,
+      "ci_hi": 1.6104
+    },
+    "L1_tuft_vs_distal_basal_all_spines": {
+      "n": 368,
+      "fold": 1.2144,
+      "ci_lo": 1.1812,
+      "ci_hi": 1.2486
+    }
+  },
+  "compartments_holdout": {
+    "basal": {
+      "n": 168,
+      "fold": 0.8392,
+      "ci_lo": 0.729,
+      "ci_hi": 0.9659
+    },
+    "apical_oblique": {
+      "n": 58,
+      "fold": 0.7047,
+      "ci_lo": 0.5093,
+      "ci_hi": 0.9751
+    },
+    "apical_trunk": {
+      "n": 20,
+      "fold": 1.5924,
+      "ci_lo": 0.6939,
+      "ci_hi": 3.6545
+    },
+    "L1_tuft_vs_distal_basal": {
+      "n": 11,
+      "fold": 1.0165,
+      "ci_lo": 0.5711,
+      "ci_hi": 1.8094
+    },
+    "L1_tuft_vs_distal_basal_all_spines": {
+      "n": 250,
+      "fold": 1.2896,
+      "ci_lo": 1.2479,
+      "ci_hi": 1.3326
+    }
+  },
+  "microns_by_pre_pooled": {
+    "Exc": {
+      "n": 413,
+      "fold": 0.8488,
+      "ci_lo": 0.7882,
+      "ci_hi": 0.9141
+    },
+    "BC": {
+      "n": 104,
+      "fold": 0.6759,
+      "ci_lo": 0.5747,
+      "ci_hi": 0.795
+    },
+    "NGC": {
+      "n": 47,
+      "fold": 1.0666,
+      "ci_lo": 0.6871,
+      "ci_hi": 1.6555
+    },
+    "BPC": {
+      "n": 25,
+      "fold": 1.0642,
+      "ci_lo": 0.6353,
+      "ci_hi": 1.7825
+    },
+    "MC": {
+      "n": 362,
+      "fold": 1.0237,
+      "ci_lo": 0.972,
+      "ci_hi": 1.0781
+    }
+  }
+}

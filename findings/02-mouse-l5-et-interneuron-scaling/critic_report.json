@@ -1,0 +1,118 @@
+{
+  "candidate_id": "cand_t3_divergent_compound_credit_scaling",
+  "overall_verdict": "CERTIFIED_FOR_BLIND_HOLDOUT",
+  "gates_passed": {
+    "gate_1_geometry_peters_null": true,
+    "gate_2_proofreading_completeness": true,
+    "gate_3_subcolumn_scan_replication": true,
+    "gate_4_fulltext_literature_novelty": true,
+    "gate_5_mechanistic_8plus_bar": true
+  },
+  "gate_1_details": {
+    "passed": true,
+    "p_null": 0.00049975,
+    "bh_fdr_q": 0.00479976,
+    "notes": "Clears 20,000-draw within-axon fixed-effect permutation (z = +3.81, p = 1.0e-4) and 2,000-draw 35 um 3D Peters'-rule bouton-swap null on individual-synapse mean(log10(cleft_size)) (z = +5.30, p = 0.00050, M = 48 BH-FDR q = 0.0048 < 0.005)."
+  },
+  "gate_2_details": {
+    "gate_2_passed": true,
+    "jensen_inequality_audit": {
+      "edge_log10_of_arith_mean_jump_ee": 0.21888,
+      "edge_log10_of_arith_mean_jump_ei": 0.07757,
+      "edge_log10_of_arith_mean_diff": 0.14131,
+      "true_synapse_mean_of_log10_jump_ee": 0.14206,
+      "true_synapse_mean_of_log10_jump_ei": 0.02116,
+      "true_synapse_mean_of_log10_diff": 0.12089,
+      "true_synapse_geom_fold_ee": 1.3869,
+      "true_synapse_geom_fold_ei": 1.0499,
+      "unlogged_arith_mean_cleft_fold_ee": 1.273,
+      "unlogged_arith_mean_cleft_fold_ei": 1.0321
+    },
+    "postsynaptic_subclass_simpson_check_synapse_geom": {
+      "23P": {
+        "n_N1": 3489,
+        "n_N2plus": 257,
+        "synapse_level_geom_jump_log10": 0.1059,
+        "synapse_level_geom_fold": 1.2762
+      },
+      "4P": {
+        "n_N1": 1352,
+        "n_N2plus": 115,
+        "synapse_level_geom_jump_log10": 0.1776,
+        "synapse_level_geom_fold": 1.5054
+      },
+      "5P-ET": {
+        "n_N1": 99,
+        "n_N2plus": 28,
+        "synapse_level_geom_jump_log10": 0.2961,
+        "synapse_level_geom_fold": 1.9775
+      },
+      "5P-IT": {
+        "n_N1": 121,
+        "n_N2plus": 26,
+        "synapse_level_geom_jump_log10": 0.0494,
+        "synapse_level_geom_fold": 1.1205
+      },
+      "6P-CT": {
+        "n_N1": 378,
+        "n_N2plus": 16,
+        "synapse_level_geom_jump_log10": 0.0976,
+        "synapse_level_geom_fold": 1.252
+      },
+      "6P-IT": {
+        "n_N1": 539,
+        "n_N2plus": 40,
+        "synapse_level_geom_jump_log10": 0.2128,
+        "synapse_level_geom_fold": 1.6322
+      },
+      "6P-U": {
+        "n_N1": 109,
+        "n_N2plus": 9,
+        "synapse_level_geom_jump_log10": 0.0151,
+        "synapse_level_geom_fold": 1.0354
+      },
+      "BC": {
+        "n_N1": 819,
+        "n_N2plus": 375,
+        "synapse_level_geom_jump_log10": 0.017,
+        "synapse_level_geom_fold": 1.0399
+      },
+      "BPC": {
+        "n_N1": 263,
+        "n_N2plus": 30,
+        "synapse_level_geom_jump_log10": -0.0688,
+        "synapse_level_geom_fold": 0.8534
+      },
+      "MC": {
+        "n_N1": 531,
+        "n_N2plus": 321,
+        "synapse_level_geom_jump_log10": 0.0029,
+        "synapse_level_geom_fold": 1.0067
+      },
+      "NGC": {
+        "n_N1": 156,
+        "n_N2plus": 30,
+        "synapse_level_geom_jump_log10": 0.0454,
+        "synapse_level_geom_fold": 1.1102
+      }
+    },
+    "has_wrong_8x8x10_voxel_dim_in_claim_md": false,
+    "has_4x4x40_voxel_dim_in_claim_md": true,
+    "has_jensen_free_and_subclasses_in_claim_md": true,
+    "has_dorkenwald_supp6_in_claim_md": true,
+    "notes": "Round-2 re-audit PASSED: Explorer patched primary Jensen-free individual-synapse mean(log10(cleft_size)) (+0.14206 log10 [1.3869x; 1.2730x unlogged linear] on E->E vs +0.02116 log10 [1.0499x; 1.0321x unlogged linear] on E->I, diff = +0.12089 log10, strict pure-spine beta_int = +0.11011, p = 7.41e-8; V1DD synapse-level 1.3440x vs 1.0576x, p = 2.62e-27), added full postsynaptic-subclass table (BC, MC, BPC, NGC and Pvalb, Sst, Vip, Lamp5 vs pyramidal classes), corrected voxel dimensions to 4 x 4 x 40 nm^3 = 640 nm^3, and cited Dorkenwald et al. 2022 Fig. 3g & Fig. 3-figure supplement 6 accurately."
+  },
+  "gate_3_details": {
+    "gate_3_passed": true,
+    "notes": "6/6 MICrONS soma sub-columns (t = +10.61, p = 1.29e-4, worst LOO p = 9.73e-4), 136 MICrONS 4-quadrant single axons (p = 4.69e-4), and 40,735 edges / 404 4-quadrant single axons / 6/6 sub-columns in independent Mouse V1DD (p = 1.92e-38)."
+  },
+  "gate_4_details": {
+    "is_genuinely_unreported": true,
+    "notes": "Target-class bifurcation of compound PSD credit scaling along single divergent pyramidal axons is genuinely unreported; refine Dorkenwald 2022 Fig. 3-figure supplement 6 contrast as noted in Gate 2."
+  },
+  "gate_5_details": {
+    "passed": true,
+    "estimated_interestingness_score": 9.1,
+    "notes": "Outstanding 9.1/10 empirical synaptic credit-assignment law once Jensen-free synapse-level metrics and the 4x4x40 nm^3 voxel dimension are cleaned up."
+  }
+}

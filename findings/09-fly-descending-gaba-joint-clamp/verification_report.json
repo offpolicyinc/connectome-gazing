@@ -1,0 +1,296 @@
+{
+  "MANC_v1.0": {
+    "summary": [
+      {
+        "group": "DN|acetylcholine",
+        "n_joint_instances": 301,
+        "n_unique_neurons": 133,
+        "median_joint_synapses": 34.0,
+        "frac_hitting_both_antagonists": 0.20930232558139536,
+        "mean_co_innervation_index": 0.12350054290376075
+      },
+      {
+        "group": "DN|gaba",
+        "n_joint_instances": 143,
+        "n_unique_neurons": 29,
+        "median_joint_synapses": 81.0,
+        "frac_hitting_both_antagonists": 0.6993006993006993,
+        "mean_co_innervation_index": 0.40091267836150574
+      },
+      {
+        "group": "DN|glutamate",
+        "n_joint_instances": 11,
+        "n_unique_neurons": 10,
+        "median_joint_synapses": 30.0,
+        "frac_hitting_both_antagonists": 0.09090909090909091,
+        "mean_co_innervation_index": 0.045454545454545456
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "n_joint_instances": 2821,
+        "n_unique_neurons": 1758,
+        "median_joint_synapses": 42.0,
+        "frac_hitting_both_antagonists": 0.21800779865295994,
+        "mean_co_innervation_index": 0.10363048409952996
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "n_joint_instances": 1077,
+        "n_unique_neurons": 719,
+        "median_joint_synapses": 54.0,
+        "frac_hitting_both_antagonists": 0.23862581244196843,
+        "mean_co_innervation_index": 0.09909387435420898
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "n_joint_instances": 993,
+        "n_unique_neurons": 726,
+        "median_joint_synapses": 47.0,
+        "frac_hitting_both_antagonists": 0.2054380664652568,
+        "mean_co_innervation_index": 0.09664367497774841
+      }
+    ],
+    "weight_bin_matched": [
+      {
+        "group": "DN|acetylcholine",
+        "30-59": 0.10621815661324724,
+        "15-29": 0.11212225852615769,
+        "60-119": 0.12527445018845906,
+        "120+": 0.2978538155448083
+      },
+      {
+        "group": "DN|gaba",
+        "30-59": 0.29403072103035627,
+        "15-29": 0.2257426189653497,
+        "60-119": 0.3871484726926792,
+        "120+": 0.5527344998018477
+      },
+      {
+        "group": "DN|glutamate",
+        "30-59": 0.0,
+        "15-29": 0.1,
+        "60-119": 0.0,
+        "120+": 0.0
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "30-59": 0.10912664341178777,
+        "15-29": 0.10073723556051899,
+        "60-119": 0.11831839146025819,
+        "120+": 0.08177077040348264
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "30-59": 0.128467101694595,
+        "15-29": 0.10036797124390587,
+        "60-119": 0.10705905458755932,
+        "120+": 0.06333791604889465
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "30-59": 0.11185175128010638,
+        "15-29": 0.11041959846734488,
+        "60-119": 0.097729864059987,
+        "120+": 0.048239393101100335
+      }
+    ],
+    "p_dn_gaba_vs_dn_ach": 1.0876384604836624e-21,
+    "p_dn_gaba_vs_vnc_gaba": 8.971230553371756e-36
+  },
+  "MaleCNS_v1.0": {
+    "summary": [
+      {
+        "group": "DN|acetylcholine",
+        "n_joint_instances": 357,
+        "n_unique_neurons": 140,
+        "median_joint_synapses": 40.0,
+        "frac_hitting_both_antagonists": 0.22969187675070027,
+        "mean_co_innervation_index": 0.1239739205773625
+      },
+      {
+        "group": "DN|gaba",
+        "n_joint_instances": 144,
+        "n_unique_neurons": 29,
+        "median_joint_synapses": 129.0,
+        "frac_hitting_both_antagonists": 0.7083333333333334,
+        "mean_co_innervation_index": 0.3902474976602617
+      },
+      {
+        "group": "DN|glutamate",
+        "n_joint_instances": 19,
+        "n_unique_neurons": 12,
+        "median_joint_synapses": 27.0,
+        "frac_hitting_both_antagonists": 0.0,
+        "mean_co_innervation_index": 0.0
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "n_joint_instances": 3272,
+        "n_unique_neurons": 1935,
+        "median_joint_synapses": 45.0,
+        "frac_hitting_both_antagonists": 0.20079462102689485,
+        "mean_co_innervation_index": 0.09521172096414562
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "n_joint_instances": 1136,
+        "n_unique_neurons": 720,
+        "median_joint_synapses": 51.0,
+        "frac_hitting_both_antagonists": 0.16725352112676056,
+        "mean_co_innervation_index": 0.08033496259579052
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "n_joint_instances": 928,
+        "n_unique_neurons": 703,
+        "median_joint_synapses": 52.5,
+        "frac_hitting_both_antagonists": 0.14331896551724138,
+        "mean_co_innervation_index": 0.06795047539174925
+      }
+    ],
+    "weight_bin_matched": [
+      {
+        "group": "DN|acetylcholine",
+        "120+": 0.22866117397326988,
+        "60-119": 0.19533462306442143,
+        "30-59": 0.09074356613589715,
+        "15-29": 0.07669093070935273
+      },
+      {
+        "group": "DN|gaba",
+        "120+": 0.46075711708952943,
+        "60-119": 0.4661005172938447,
+        "30-59": 0.31945654599778056,
+        "15-29": 0.1552627576371997
+      },
+      {
+        "group": "DN|glutamate",
+        "120+": 0.0,
+        "60-119": 0.0,
+        "30-59": 0.0,
+        "15-29": 0.0
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "120+": 0.05929726076455272,
+        "60-119": 0.09389421327491058,
+        "30-59": 0.11200953067874128,
+        "15-29": 0.10284354090335567
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "120+": 0.047693856661606075,
+        "60-119": 0.09385160193439579,
+        "30-59": 0.08234891635501333,
+        "15-29": 0.09577634111472129
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "120+": 0.04459110313851645,
+        "60-119": 0.06667736459528593,
+        "30-59": 0.08068683774755608,
+        "15-29": 0.08088399725321857
+      }
+    ],
+    "p_dn_gaba_vs_dn_ach": 1.3217708608754875e-22,
+    "p_dn_gaba_vs_vnc_gaba": 3.2185309841250133e-50
+  },
+  "BANC_v888": {
+    "summary": [
+      {
+        "group": "DN|acetylcholine",
+        "n_joint_instances": 288,
+        "n_unique_neurons": 112,
+        "median_joint_synapses": 35.0,
+        "frac_hitting_both_antagonists": 0.2222222222222222,
+        "mean_co_innervation_index": 0.12268927907297154
+      },
+      {
+        "group": "DN|gaba",
+        "n_joint_instances": 105,
+        "n_unique_neurons": 21,
+        "median_joint_synapses": 140.0,
+        "frac_hitting_both_antagonists": 0.6761904761904762,
+        "mean_co_innervation_index": 0.37256377120711953
+      },
+      {
+        "group": "DN|glutamate",
+        "n_joint_instances": 14,
+        "n_unique_neurons": 8,
+        "median_joint_synapses": 33.0,
+        "frac_hitting_both_antagonists": 0.07142857142857142,
+        "mean_co_innervation_index": 0.06547619047619048
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "n_joint_instances": 2731,
+        "n_unique_neurons": 1757,
+        "median_joint_synapses": 45.0,
+        "frac_hitting_both_antagonists": 0.1878432808495057,
+        "mean_co_innervation_index": 0.09343775904922685
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "n_joint_instances": 1219,
+        "n_unique_neurons": 787,
+        "median_joint_synapses": 53.0,
+        "frac_hitting_both_antagonists": 0.2165709598031173,
+        "mean_co_innervation_index": 0.1047165234638397
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "n_joint_instances": 844,
+        "n_unique_neurons": 648,
+        "median_joint_synapses": 51.0,
+        "frac_hitting_both_antagonists": 0.1481042654028436,
+        "mean_co_innervation_index": 0.06236764896722428
+      }
+    ],
+    "weight_bin_matched": [
+      {
+        "group": "DN|acetylcholine",
+        "30-59": 0.09777035320396399,
+        "15-29": 0.059998596113414814,
+        "120+": 0.40437652740605545,
+        "60-119": 0.19123667649881773
+      },
+      {
+        "group": "DN|gaba",
+        "30-59": 0.1717522861753631,
+        "15-29": 0.038461538461538464,
+        "120+": 0.5317316557451464,
+        "60-119": 0.26409429634520665
+      },
+      {
+        "group": "DN|glutamate",
+        "30-59": 0.0,
+        "15-29": 0.15277777777777776,
+        "120+": null,
+        "60-119": 0.0
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "30-59": 0.09001374186111238,
+        "15-29": 0.09612405550425698,
+        "120+": 0.07001863124762292,
+        "60-119": 0.11003528353902181
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "30-59": 0.11862497281893035,
+        "15-29": 0.11300361184947381,
+        "120+": 0.06689711981325941,
+        "60-119": 0.12646204261487967
+      },
+      {
+        "group": "VNC_intrinsic|glutamate",
+        "30-59": 0.07732093598622074,
+        "15-29": 0.05026747524431061,
+        "120+": 0.06424657519067542,
+        "60-119": 0.057160578002048254
+      }
+    ],
+    "p_dn_gaba_vs_dn_ach": 4.269221175513723e-16,
+    "p_dn_gaba_vs_vnc_gaba": 9.839857664410718e-27
+  }
+}

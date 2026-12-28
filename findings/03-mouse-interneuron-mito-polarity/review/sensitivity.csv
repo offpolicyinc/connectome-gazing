@@ -1,0 +1,12 @@
+check_name,n_exc_cells,n_inh_cells,exc_metric,inh_metric,fold_ratio_or_effect,p_value,notes
+primary_verify_py_cell_p90_mci,113,9,40.659,10.666,3.8120x,6.84e-07,"8/9 interneurons strictly below min(PyC)=18.339; Welch log10 t=+13.70 (df=9.05, p=2.33e-7); BH-FDR q=1.23e-5"
+primary_verify_py_frac_tubular_gt5um,113,9,0.4030,0.1198,3.3645x,6.84e-07,"8/9 interneurons strictly below min(PyC)=0.1471; Welch log10 t=+5.87 (df=8.09, p=3.57e-4)"
+within_neuron_p90_dend_over_med_axon_vol,32,6,34.275,5.090,6.7336x,7.24e-07,"6/6 paired interneurons strictly below min(PyC)=13.137x; Welch log10 t=+10.25 (df=7.09, p=1.66e-5)"
+within_neuron_med_dend_over_med_axon_vol,32,6,7.310,1.758,4.1581x,2.90e-06,"5/6 paired interneurons strictly below min(PyC); strict 6-face interior axon box gives 34.49x vs 5.20x (p=7.24e-7)"
+axonal_bouton_mito_vol_inh_over_exc,32,6,0.01420,0.04694,3.3063x_inh_larger,2.90e-06,"Welch log10 t=+5.60 (df=5.38, p=0.00199); Basket=0.06050, Chandelier=0.05184, Bipolar=0.03393, Martinotti(n=1)=0.01866 um^3"
+pyc_ground_truth_classifier_confusion_audit,113,0,0.9826_dend_prec,0.9853_axon_prec,1.58pct_self_axon_FP,NA,"On 113 PyCs with ground-truth Turner 2022 compartments: 13459/13697 pred_dend are true dendritic (216 axonal FP); 1007/1022 pred_axon are true axonal"
+tight_proximity_r1p2um_nin3_self_axon_control,113,9,31.70,10.54,3.0076x,NA,"Tightening incoming synapse radius from 2.5 um to 1.2 um (>=3 in-syn, 0 out-syn within 2.5 um) preserves all 9 interneurons (median 143 mitos/cell)"
+zero_classifier_whole_cell_cable_normalized_mci_ge20_per_mm,113,10,25.73,8.30,3.1000x,7.80e-05,"Zero compartment-classifier test (>=25 um, 6-face interior) divided by skeleton total_dend_length_um; top-5 mean MCI 86.87 vs 28.42 (p=3.96e-9)"
+no_isfinite_mci_filter_10th_interneuron_included,113,10,0.4030_frac_gt5,0.0938_frac_gt5,4.2964x,NA,"Dropping isfinite(mci) restores 10th interneuron (648518346349526691, 365 interior dend mitos: P90 vol 0.1333 um^3, 2.74% >=5 um, 0.00% >=8 um)"
+thin_caliber_distal_pyc_basal_control,113,9,13.78_mci,4.54_mci,3.0352x,NA,"2053 distal PyC basal mitos (>=60 um path dist, 0.35..0.60 um shaft diam, median 0.515 um, 53.3% >=5 um) vs 1546 interneuron dendritic mitos (11.1% >=5 um)"
+counterfactual_cell_label_shuffle_seed_101,113,9,38.94,35.23,1.1052x,0.2230,"Within-cell P90_dend/axon ratio collapses to 0.9713x (p=0.933); overall_passed=False"

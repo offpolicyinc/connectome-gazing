@@ -1,0 +1,11 @@
+# Falsified & Prior-Art-Eliminated Candidates (`falsified/`)
+
+Roughly 85–90% of candidate hypotheses generated during exploration across the human, mouse, and *Drosophila* datasets were rejected during blind holdout testing, physical/morphological confound controls, proofreading-completeness audits, or full-text prior-art reviews. We preserve these rejection ledgers so readers and automated research agents do not re-chase artifacts or already-published results:
+
+- **[`patchseq_biophysics.md`](patchseq_biophysics.md)** — Rejected single-cell Patch-seq transcriptomic-biophysical candidates across human surgical and mouse cortical cohorts (`CDH7`, `ATRNL1`, `RRAGC`, ambient neuropil RNA contamination traps, and slice-temperature confounds).
+- **[`mouse_cortical_connectome.md`](mouse_cortical_connectome.md)** — Rejected mouse `MICrONS` / `V1DD` wiring-geometry candidates (single-spine winner-take-all artifacts, axon-branch routing confounds, and truncations).
+- **[`mouse_subcellular_organelles.md`](mouse_subcellular_organelles.md)** — Rejected `Pinky100` / `minnie65` organelle and thalamocortical cleft-scaling candidates eliminated on blind spatial holdout or caliber matching.
+- **[`mouse_structure_function.md`](mouse_structure_function.md)** — Rejected 2P calcium-imaging × EM structure-function candidates (all 12 candidates failed blind holdout or variance/SNR controls).
+- **[`mouse_cortical_subtypes.md`](mouse_cortical_subtypes.md)** — Rejected mouse `VISp` transcriptomic-subtype functional gates (`20+` candidates eliminated on animal-disjoint holdout or locomotion/arousal confounds).
+- **[`human_vs_mouse_em.md`](human_vs_mouse_em.md)** — Rejected `H01` human temporal-cortex EM comparisons (homotypic cleft-size crossover artifacts; additionally, a perineuronal satellite-oligodendrocyte soma-cradling candidate in `H01` was removed during final literature review due to overlap with MERFISH perineuronal oligodendrocyte observations in Fang et al., *Science* 2022).
+- **[`drosophila_connectomes.md`](drosophila_connectomes.md)** — Ledger of 30 falsified or prior-art-eliminated *Drosophila* whole-CNS hypotheses across `MaleCNS`, `FlyWire`, `BANC`, `MANC`, `FANC`, and `Hemibrain`.

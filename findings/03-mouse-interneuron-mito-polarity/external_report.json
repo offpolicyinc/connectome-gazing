@@ -1,0 +1,191 @@
+{
+  "finding_id": "02-interneuron-mitochondrial-polarity-collapse",
+  "track": "07-subcellular-ultrastructure",
+  "title": "Cortical Inhibitory Interneurons Collapse the 7-Fold Dendrite-Over-Axon 3D Mitochondrial Polarization of Spiny Pyramidal Neurons",
+  "verify_py_sha256": "5744cb57a50e9c3aa79f06992a28057b5b0ee8d953cabc5e28a37f2bae24c513",
+  "clean_room_isolation_audit": {
+    "sha256_matches_critic_report": true,
+    "pinky_discovery_neurons": 124,
+    "pinky_holdout_neurons": 145,
+    "overlap_pinky_neurons": 0,
+    "pinky_discovery_mitochondria": 67459,
+    "pinky_holdout_mitochondria": 70417,
+    "overlap_pinky_mito_ids": 0,
+    "pinky_x_guard_slab_um": 80.5357,
+    "pinky_min_3d_euclidean_soma_separation_um": 83.1374
+  },
+  "blind_holdout_summary": {
+    "holdout_overall_passed": true,
+    "n_exc_cells_dendritic": 130,
+    "n_inh_cells_dendritic": 14,
+    "holdout_interneuron_subtypes_present": {
+      "basket": 1,
+      "bipolar": 6,
+      "neurogliaform": 1,
+      "unknown_type": 6,
+      "martinotti": 0
+    },
+    "cell_p90_mci_exc_vs_inh_median": [
+      38.80579,
+      9.45902
+    ],
+    "cell_p90_mci_exc_min_vs_inh_max": [
+      20.36798,
+      16.03418
+    ],
+    "cell_p90_mci_n_inh_strictly_below_exc_min": "14 / 14 (100%)",
+    "cell_p90_mci_median_fold_exc_over_inh": 4.1025,
+    "cell_p90_mci_mwu_p": 8.623204310402248e-10,
+    "cell_p90_mci_welch_satterthwaite_df": 16.44,
+    "cell_p90_mci_welch_p": 3.3137257615059036e-12,
+    "cell_p90_mci_bh_fdr_q": 1.552176775872405e-08,
+    "cell_frac_tubular_gt5um_exc_vs_inh_median": [
+      0.41093,
+      0.04985
+    ],
+    "cell_frac_tubular_gt5um_n_inh_strictly_below_exc_min": "14 / 14 (100%)",
+    "cell_frac_tubular_gt5um_fold_exc_over_inh": 8.2431,
+    "cell_frac_tubular_gt5um_mwu_p": 8.620531524787071e-10,
+    "within_neuron_paired_n_exc_vs_inh": [
+      38,
+      5
+    ],
+    "within_neuron_p90_dend_over_med_axon_vol_exc_vs_inh": [
+      27.7465,
+      5.81663
+    ],
+    "within_neuron_p90_dend_over_med_axon_vol_n_inh_below_exc_min": "5 / 5 (100%)",
+    "within_neuron_p90_dend_over_med_axon_vol_fold": 4.7702,
+    "within_neuron_p90_dend_over_med_axon_vol_mwu_p": 2.077710529213649e-06,
+    "within_neuron_p90_dend_over_med_axon_vol_satterthwaite_df": 6.59,
+    "within_neuron_p90_dend_over_med_axon_vol_welch_p": 2.9341726714749943e-05,
+    "within_neuron_med_dend_over_med_axon_vol_exc_vs_inh": [
+      7.64796,
+      2.0869
+    ],
+    "within_neuron_med_dend_over_med_axon_vol_fold": 3.6647,
+    "within_neuron_med_dend_over_med_axon_vol_mwu_p": 2.077710529213649e-06,
+    "axonal_bouton_mito_vol_um3_inh_vs_exc_median": [
+      0.02303,
+      0.01386
+    ],
+    "axonal_bouton_mito_vol_inh_over_exc_geom_ratio": 2.3651,
+    "axonal_bouton_mito_vol_mwu_p": 0.000526753265149872
+  },
+  "holdout_adversarial_classifier_and_caliber_controls": {
+    "ground_truth_pyc_classifier_precision": {
+      "dendritic_precision": 0.98714,
+      "axonal_precision": 0.98799
+    },
+    "tight_r1p2um_nin3_self_axon_control": {
+      "n_exc_cells": 77,
+      "n_inh_cells": 14,
+      "exc_median_p90_mci": 26.9555,
+      "inh_median_p90_mci": 8.8383,
+      "fold_exc_over_inh": 3.0498
+    },
+    "zero_classifier_whole_cell_ge25um_interior_mci_ge20_per_mm_dendrite": {
+      "n_exc_cells": 129,
+      "n_inh_cells": 14,
+      "exc_median_per_mm": 26.0552,
+      "inh_median_per_mm": 0.8272,
+      "mwu_p": 8.746805842573676e-10
+    },
+    "thin_caliber_distal_pyramidal_basal_control": {
+      "n_thin_distal_pyc_basal_mitos": 2379,
+      "thin_pyc_median_shaft_diam_um": 0.513,
+      "thin_pyc_median_mci": 14.7951,
+      "inh_dend_median_mci": 4.0942,
+      "thin_pyc_over_inh_mci_fold": 3.6137,
+      "thin_pyc_frac_tubular_gt5um": 0.5443,
+      "inh_dend_frac_tubular_gt5um": 0.0624
+    },
+    "tandem_unbroken_dendrite_packing": {
+      "exc_median_nn_same_cell_dend_mito_um": 4.004,
+      "inh_median_nn_same_cell_dend_mito_um": 2.3161,
+      "exc_frac_tandem_le_3p5um": 0.4429,
+      "inh_frac_tandem_le_3p5um": 0.7699
+    }
+  },
+  "holdout_counterfactual_shuffle_nulls": {
+    "all_3_seeds_collapsed_to_null": true,
+    "seed_101": {
+      "overall_passed": false,
+      "cell_p90_mci_fold_exc_over_inh": 1.0246,
+      "cell_p90_mci_mwu_p": 0.8598420133569579,
+      "within_p90_dend_over_axon_vol_fold": 0.8489,
+      "within_p90_dend_over_axon_vol_mwu_p": 0.811337650815813
+    },
+    "seed_202": {
+      "overall_passed": false,
+      "cell_p90_mci_fold_exc_over_inh": 1.0621,
+      "cell_p90_mci_mwu_p": 0.5301197566913245,
+      "within_p90_dend_over_axon_vol_fold": 0.9845,
+      "within_p90_dend_over_axon_vol_mwu_p": 0.9359139556172127
+    },
+    "seed_303": {
+      "overall_passed": false,
+      "cell_p90_mci_fold_exc_over_inh": 1.0362,
+      "cell_p90_mci_mwu_p": 0.9530648715647432,
+      "within_p90_dend_over_axon_vol_fold": 1.1538,
+      "within_p90_dend_over_axon_vol_mwu_p": 0.22706425735353702
+    }
+  },
+  "indirect_cross_connectome_and_cross_species_structural_context": {
+    "modality_qualification": "3D segmented neuronal mitochondria are available directly in 1 mouse visual-cortex EM volume (MICrONS Pinky v185). Notice also that holdout_vault contains 0 labeled Martinotti interneurons (adding 1 Neurogliaform interneuron at P90 MCI = 9.97 alongside Basket 16.03, 6 Bipolar median 10.47, and 6 untyped interneurons median 8.76), so the sparsely spiny Martinotti intermediate position observed in discovery (n = 1 cell) remains strictly an n = 1 exploratory subclass observation. Dendritic spine-isolation fractions across MICrONS minnie65 v1412 holdout, Allen V1DD v742, and Human H01 proofread_104 provide indirect cross-connectome and cross-species anatomical context on shaft-versus-spine glutamatergic bombardment.",
+    "microns_minnie65_v1412_holdout_dendritic_spine_fraction": {
+      "23P": {
+        "n_cells": 61,
+        "median_dend_spine_fraction": 0.5409
+      },
+      "4P": {
+        "n_cells": 149,
+        "median_dend_spine_fraction": 0.6396
+      },
+      "BC": {
+        "n_cells": 18,
+        "median_dend_spine_fraction": 0.0203
+      },
+      "BPC": {
+        "n_cells": 4,
+        "median_dend_spine_fraction": 0.1057
+      },
+      "MC": {
+        "n_cells": 20,
+        "median_dend_spine_fraction": 0.1055
+      }
+    },
+    "allen_v1dd_v742_second_mouse_dendritic_spine_fraction": {
+      "L2/3 IT": {
+        "n_cells": 1200,
+        "median_dend_spine_fraction": 0.8118
+      },
+      "Pvalb_BC_ChC": {
+        "n_cells": 275,
+        "median_dend_spine_fraction": 0.0773
+      },
+      "Vip_BPC": {
+        "n_cells": 63,
+        "median_dend_spine_fraction": 0.1365
+      },
+      "Sst_MC": {
+        "n_cells": 138,
+        "median_dend_spine_fraction": 0.185
+      },
+      "Lamp5_NGC": {
+        "n_cells": 31,
+        "median_dend_spine_fraction": 0.2079
+      }
+    },
+    "human_h01_proofread104_discovery_dendritic_spine_fraction": {
+      "excitatory": {
+        "n_trees": 42,
+        "median_dend_spine_fraction": 0.6842
+      },
+      "inhibitory": {
+        "n_trees": 8,
+        "median_dend_spine_fraction": 0.1801
+      }
+    }
+  }
+}

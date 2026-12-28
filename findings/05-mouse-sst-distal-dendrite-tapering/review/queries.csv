@@ -1,0 +1,12 @@
+id,europe_pmc_query
+0,(CITES:19640476_MED OR CITES:11884759_MED OR CITES:17206140_MED) AND (synapse OR spine)
+1,"(TITLE_ABS:(dendrit* AND (distal OR taper* OR tip* OR proxim* OR gradient)) AND TITLE_ABS:(""synapse size"" OR ""spine size"" OR ""spine volume"" OR ""spine head"" OR ""synaptic size"" OR ""postsynaptic density area"" OR ""synaptic scaling""))"
+2,"(Martinotti OR ""SST interneurons"" OR ""somatostatin interneurons"") AND (""synapse size"" OR ""synaptic junction"" OR ""shaft circumference"" OR ""synaptic area"" OR ""synaptic size"" OR ""cleft volume"")"
+3,"(""MICrONS"" OR V1DD OR ""visual cortex"") AND (""cleft size"" OR ""cleft volume"" OR ""synapse size"") AND dendrit*"
+4,"(""terminal branches"" OR ""dendritic tips"" OR ""branch tips"" OR ""sealed end"") AND (""spine volume"" OR ""spine size"" OR ""synapse size"" OR ""synaptic size"" OR ""spine head size"")"
+5,"(TITLE_ABS:(dendrit* AND (SST OR Martinotti OR somatostatin)) AND TITLE_ABS:(plasticity OR inhibition) AND (NMDAR OR ""long-term potentiation"" OR ""iLTP""))"
+6,"(TITLE_ABS:(cortex OR hippocamp*) AND TITLE_ABS:(""synaptic democracy"" OR ""distance-dependent scaling"" OR ""dendritic democracy"" OR ""synaptic gradients"" OR ""distance-dependent gradient""))"
+7,CITES:19640476_MED OR CITES:28209776_MED
+8,"(""spine head diameter"" OR ""spine head volume"" OR ""spine size"" OR ""synaptic junction area"") AND (""basal dendrites"" OR ""apical obliques"") AND (neocort* OR ""visual cortex"") AND (distal OR proxim*)"
+9,(TITLE_ABS:(synap* AND (MICrONS OR connectom*) AND (inhibitory OR visual cortex)) AND (Sst OR dendritic))
+10,(CITES:26142457_MED OR CITES:29346754_MED OR CITES:40205210_MED OR CITES:32169170_MED) AND (synap* AND dendrit*)

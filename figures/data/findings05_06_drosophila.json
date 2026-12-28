@@ -1,0 +1,8886 @@
+{
+  "finding5_diode": {
+    "within_neuropil_flywire": [
+      {
+        "neuropil": "GNG",
+        "gaba_sensory_terminal": 60496,
+        "gaba_central_target": 684473,
+        "glutamate_sensory_terminal": 381,
+        "glutamate_central_target": 317709,
+        "gaba_share_sensory_terminal": 0.993741478719385,
+        "gaba_share_central_target": 0.6829827316794754
+      },
+      {
+        "neuropil": "AL_L",
+        "gaba_sensory_terminal": 43921,
+        "gaba_central_target": 93481,
+        "glutamate_sensory_terminal": 267,
+        "glutamate_central_target": 52420,
+        "gaba_share_sensory_terminal": 0.9939576355571649,
+        "gaba_share_central_target": 0.6407152795388654
+      },
+      {
+        "neuropil": "AL_R",
+        "gaba_sensory_terminal": 40274,
+        "gaba_central_target": 95473,
+        "glutamate_sensory_terminal": 200,
+        "glutamate_central_target": 43799,
+        "gaba_share_sensory_terminal": 0.9950585561100954,
+        "gaba_share_central_target": 0.6855146763168476
+      },
+      {
+        "neuropil": "SAD",
+        "gaba_sensory_terminal": 14286,
+        "gaba_central_target": 154580,
+        "glutamate_sensory_terminal": 271,
+        "glutamate_central_target": 49384,
+        "gaba_share_sensory_terminal": 0.9813835268255822,
+        "gaba_share_central_target": 0.7578788413641623
+      },
+      {
+        "neuropil": "AMMC_R",
+        "gaba_sensory_terminal": 8109,
+        "gaba_central_target": 32842,
+        "glutamate_sensory_terminal": 295,
+        "glutamate_central_target": 7720,
+        "gaba_share_sensory_terminal": 0.964897667777249,
+        "gaba_share_central_target": 0.8096740791874167
+      },
+      {
+        "neuropil": "AMMC_L",
+        "gaba_sensory_terminal": 5477,
+        "gaba_central_target": 36199,
+        "glutamate_sensory_terminal": 115,
+        "glutamate_central_target": 4431,
+        "gaba_share_sensory_terminal": 0.9794349070100143,
+        "gaba_share_central_target": 0.8909426532119123
+      }
+    ],
+    "banc_modalities": [
+      {
+        "cell_class": "bristle_neuron",
+        "gaba": 82304,
+        "glutamate": 99,
+        "gaba_share": 0.9987985874300693
+      },
+      {
+        "cell_class": "chordotonal_organ_neuron",
+        "gaba": 30254,
+        "glutamate": 104,
+        "gaba_share": 0.9965742143751235
+      },
+      {
+        "cell_class": "olfactory_receptor_neuron",
+        "gaba": 26109,
+        "glutamate": 28,
+        "gaba_share": 0.9989287217354708
+      },
+      {
+        "cell_class": "taste_bristle_gustatory_neuron",
+        "gaba": 20655,
+        "glutamate": 7,
+        "gaba_share": 0.9996612138224761
+      },
+      {
+        "cell_class": "hair_plate_neuron",
+        "gaba": 15378,
+        "glutamate": 323,
+        "gaba_share": 0.9794280619068849
+      },
+      {
+        "cell_class": "campaniform_sensillum_neuron",
+        "gaba": 12341,
+        "glutamate": 18,
+        "gaba_share": 0.9985435714863662
+      },
+      {
+        "cell_class": "multidendritic_neuron",
+        "gaba": 6166,
+        "glutamate": 18,
+        "gaba_share": 0.9970892626131953
+      },
+      {
+        "cell_class": "orphan_neuron",
+        "gaba": 5639,
+        "glutamate": 13,
+        "gaba_share": 0.9976999292285916
+      },
+      {
+        "cell_class": "internal_taste_sensillum_gustatory_neuron",
+        "gaba": 4888,
+        "glutamate": 11,
+        "gaba_share": 0.9977546438048581
+      },
+      {
+        "cell_class": "thermosensory_receptor_neuron",
+        "gaba": 2916,
+        "glutamate": 692,
+        "gaba_share": 0.8082039911308204
+      },
+      {
+        "cell_class": "hygrosensory_receptor_neuron",
+        "gaba": 1709,
+        "glutamate": 0,
+        "gaba_share": 1.0
+      },
+      {
+        "cell_class": "taste_peg_gustatory_neuron",
+        "gaba": 1207,
+        "glutamate": 0,
+        "gaba_share": 1.0
+      },
+      {
+        "cell_class": "taste_bristle_tactile_neuron",
+        "gaba": 888,
+        "glutamate": 0,
+        "gaba_share": 1.0
+      },
+      {
+        "cell_class": "taste_peg_tactile_neuron",
+        "gaba": 730,
+        "glutamate": 0,
+        "gaba_share": 1.0
+      },
+      {
+        "cell_class": "internal_sensillum_tactile_neuron",
+        "gaba": 724,
+        "glutamate": 0,
+        "gaba_share": 1.0
+      }
+    ],
+    "first_order_diode": {
+      "FlyWire_v783": [
+        {
+          "nt": "acetylcholine",
+          "n_neurons": 1602,
+          "sens_to_neuron_syn": 428335,
+          "neuron_to_sens_syn": 24697,
+          "neuron_total_out_syn": 2312035,
+          "return_to_sens_frac": 0.010681931718161706,
+          "feedforward_only_frac": 0.9893180682818383
+        },
+        {
+          "nt": "gaba",
+          "n_neurons": 1094,
+          "sens_to_neuron_syn": 239053,
+          "neuron_to_sens_syn": 224587,
+          "neuron_total_out_syn": 1359442,
+          "return_to_sens_frac": 0.16520528275571889,
+          "feedforward_only_frac": 0.8347947172442811
+        },
+        {
+          "nt": "glutamate",
+          "n_neurons": 480,
+          "sens_to_neuron_syn": 78535,
+          "neuron_to_sens_syn": 5293,
+          "neuron_total_out_syn": 427374,
+          "return_to_sens_frac": 0.012384936846883526,
+          "feedforward_only_frac": 0.9876150631531164
+        }
+      ],
+      "BANC_v888": [
+        {
+          "nt": "acetylcholine",
+          "n_neurons": 3882,
+          "sens_to_neuron_syn": 662338,
+          "neuron_to_sens_syn": 26249,
+          "neuron_total_out_syn": 4362006,
+          "return_to_sens_frac": 0.006017644175638456,
+          "feedforward_only_frac": 0.9939823558243616
+        },
+        {
+          "nt": "gaba",
+          "n_neurons": 3451,
+          "sens_to_neuron_syn": 570862,
+          "neuron_to_sens_syn": 244271,
+          "neuron_total_out_syn": 3164324,
+          "return_to_sens_frac": 0.07719531881058957,
+          "feedforward_only_frac": 0.9228046811894104
+        },
+        {
+          "nt": "glutamate",
+          "n_neurons": 1215,
+          "sens_to_neuron_syn": 132684,
+          "neuron_to_sens_syn": 2016,
+          "neuron_total_out_syn": 940877,
+          "return_to_sens_frac": 0.002142681774557142,
+          "feedforward_only_frac": 0.9978573182254429
+        }
+      ],
+      "MANC_v1.0": [
+        {
+          "nt": "acetylcholine",
+          "n_neurons": 4415,
+          "sens_to_neuron_syn": 1592725,
+          "neuron_to_sens_syn": 25598,
+          "neuron_total_out_syn": 8547955,
+          "return_to_sens_frac": 0.002994634389160916,
+          "feedforward_only_frac": 0.9970053656108391
+        },
+        {
+          "nt": "gaba",
+          "n_neurons": 3798,
+          "sens_to_neuron_syn": 1283082,
+          "neuron_to_sens_syn": 438681,
+          "neuron_total_out_syn": 7299961,
+          "return_to_sens_frac": 0.06009360871927946,
+          "feedforward_only_frac": 0.9399063912807205
+        },
+        {
+          "nt": "glutamate",
+          "n_neurons": 1852,
+          "sens_to_neuron_syn": 288817,
+          "neuron_to_sens_syn": 16447,
+          "neuron_total_out_syn": 2988960,
+          "return_to_sens_frac": 0.005502582838177828,
+          "feedforward_only_frac": 0.9944974171618222
+        }
+      ],
+      "MaleCNS_v1.0": [
+        {
+          "nt": "acetylcholine",
+          "n_neurons": 5205,
+          "sens_to_neuron_syn": 2198424,
+          "neuron_to_sens_syn": 46979,
+          "neuron_total_out_syn": 11209195,
+          "return_to_sens_frac": 0.004191112742708107,
+          "feedforward_only_frac": 0.9958088872572919
+        },
+        {
+          "nt": "gaba",
+          "n_neurons": 4179,
+          "sens_to_neuron_syn": 1593712,
+          "neuron_to_sens_syn": 656156,
+          "neuron_total_out_syn": 7452591,
+          "return_to_sens_frac": 0.08804401046562195,
+          "feedforward_only_frac": 0.9119559895343781
+        },
+        {
+          "nt": "glutamate",
+          "n_neurons": 1696,
+          "sens_to_neuron_syn": 378444,
+          "neuron_to_sens_syn": 17691,
+          "neuron_total_out_syn": 2796651,
+          "return_to_sens_frac": 0.006325780370879312,
+          "feedforward_only_frac": 0.9936742196291207
+        }
+      ]
+    },
+    "per_type_cluster": {
+      "FlyWire_v783": {
+        "dataset": "FlyWire v783 (All Central/Asc/Desc)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 1094,
+            "n_unique_types": 441,
+            "pooled_return_frac": 0.16520528275571889,
+            "per_neuron_mean": 0.12894868147767655,
+            "per_neuron_median": 0.009402102523940347,
+            "frac_neurons_returning_ge5_syn": 0.5457038391224863,
+            "per_type_mean_ci95": [
+              0.0983888125446559,
+              0.08089230537123998,
+              0.11688942977955682
+            ],
+            "per_type_median": 0.00662102460507272,
+            "frac_types_return_ge5pct": 0.2766439909297052
+          },
+          "glutamate": {
+            "n_neurons": 480,
+            "n_unique_types": 196,
+            "pooled_return_frac": 0.012384936846883526,
+            "per_neuron_mean": 0.02302510755379675,
+            "per_neuron_median": 0.0021147664700785418,
+            "frac_neurons_returning_ge5_syn": 0.3104166666666667,
+            "per_type_mean_ci95": [
+              0.02164171151933421,
+              0.012003874888245532,
+              0.03303025830231195
+            ],
+            "per_type_median": 0.002371985356814186,
+            "frac_types_return_ge5pct": 0.0663265306122449
+          },
+          "acetylcholine": {
+            "n_neurons": 1602,
+            "n_unique_types": 610,
+            "pooled_return_frac": 0.010681931718161706,
+            "per_neuron_mean": 0.009533563320063098,
+            "per_neuron_median": 0.0011344478334169852,
+            "frac_neurons_returning_ge5_syn": 0.23845193508114856,
+            "per_type_mean_ci95": [
+              0.009592125137236625,
+              0.006676766346100207,
+              0.013047546862852467
+            ],
+            "per_type_median": 0.001271575715894444,
+            "frac_types_return_ge5pct": 0.03278688524590164
+          }
+        },
+        "p_type_gaba_gt_glu": 2.8845509552268196e-08
+      },
+      "BANC_v888": {
+        "dataset": "BANC v888 (All Central/VNC/Asc/Desc)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 3451,
+            "n_unique_types": 1134,
+            "pooled_return_frac": 0.07719531881058957,
+            "per_neuron_mean": 0.0930015462098987,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.3239640683859751,
+            "per_type_mean_ci95": [
+              0.08333246852358106,
+              0.07251768896401928,
+              0.09463016075745784
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.2239858906525573
+          },
+          "glutamate": {
+            "n_neurons": 1215,
+            "n_unique_types": 414,
+            "pooled_return_frac": 0.002142681774557142,
+            "per_neuron_mean": 0.0018145624670821148,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.056790123456790124,
+            "per_type_mean_ci95": [
+              0.0015931397699668279,
+              0.0009280541659666483,
+              0.0024795929629980416
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.004830917874396135
+          },
+          "acetylcholine": {
+            "n_neurons": 3882,
+            "n_unique_types": 1320,
+            "pooled_return_frac": 0.006017644175638456,
+            "per_neuron_mean": 0.0024867557150962385,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.05692941782586296,
+            "per_type_mean_ci95": [
+              0.0026731163746711185,
+              0.0016605039881949495,
+              0.0039699477725154905
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.010606060606060607
+          }
+        },
+        "p_type_gaba_gt_glu": 3.7956801291090963e-26
+      },
+      "MANC_v1.0": {
+        "dataset": "MANC v1.0 (All VNC/Asc/Desc)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 3798,
+            "n_unique_types": 1024,
+            "pooled_return_frac": 0.06009360871927946,
+            "per_neuron_mean": 0.07237098045902467,
+            "per_neuron_median": 0.00306999603526914,
+            "frac_neurons_returning_ge5_syn": 0.47367035281727227,
+            "per_type_mean_ci95": [
+              0.0743693577291928,
+              0.06517156798487414,
+              0.08418107298809913
+            ],
+            "per_type_median": 0.006594062692861785,
+            "frac_types_return_ge5pct": 0.2353515625
+          },
+          "glutamate": {
+            "n_neurons": 1852,
+            "n_unique_types": 503,
+            "pooled_return_frac": 0.005502582838177828,
+            "per_neuron_mean": 0.005397559845994306,
+            "per_neuron_median": 0.0012262457182897818,
+            "frac_neurons_returning_ge5_syn": 0.27213822894168466,
+            "per_type_mean_ci95": [
+              0.009539072635054493,
+              0.00789442100012905,
+              0.011364367083120903
+            ],
+            "per_type_median": 0.0026515151515151517,
+            "frac_types_return_ge5pct": 0.03578528827037773
+          },
+          "acetylcholine": {
+            "n_neurons": 4415,
+            "n_unique_types": 1238,
+            "pooled_return_frac": 0.002994634389160916,
+            "per_neuron_mean": 0.003354928910507182,
+            "per_neuron_median": 0.000998003992015968,
+            "frac_neurons_returning_ge5_syn": 0.25911664779161947,
+            "per_type_mean_ci95": [
+              0.004400047683096402,
+              0.003909421099688768,
+              0.004924223365824979
+            ],
+            "per_type_median": 0.001429350331289033,
+            "frac_types_return_ge5pct": 0.007269789983844911
+          }
+        },
+        "p_type_gaba_gt_glu": 1.085394460903563e-14
+      },
+      "MaleCNS_v1.0": {
+        "dataset": "MaleCNS v1.0 (All Central/VNC/Asc/Desc)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 4179,
+            "n_unique_types": 1195,
+            "pooled_return_frac": 0.08804401046562195,
+            "per_neuron_mean": 0.0817426309736708,
+            "per_neuron_median": 0.002466091245376079,
+            "frac_neurons_returning_ge5_syn": 0.43240009571667865,
+            "per_type_mean_ci95": [
+              0.06849897154668728,
+              0.059179039186309935,
+              0.07811731593082992
+            ],
+            "per_type_median": 0.0027074316333540655,
+            "frac_types_return_ge5pct": 0.18828451882845187
+          },
+          "glutamate": {
+            "n_neurons": 1696,
+            "n_unique_types": 487,
+            "pooled_return_frac": 0.006325780370879312,
+            "per_neuron_mean": 0.008592514873823759,
+            "per_neuron_median": 0.0007473841554559044,
+            "frac_neurons_returning_ge5_syn": 0.22464622641509435,
+            "per_type_mean_ci95": [
+              0.00713793214634544,
+              0.004308111809658797,
+              0.010624884443490553
+            ],
+            "per_type_median": 0.000847457627118644,
+            "frac_types_return_ge5pct": 0.01642710472279261
+          },
+          "acetylcholine": {
+            "n_neurons": 5205,
+            "n_unique_types": 1508,
+            "pooled_return_frac": 0.004191112742708107,
+            "per_neuron_mean": 0.0032217785655272438,
+            "per_neuron_median": 0.0005688282138794084,
+            "frac_neurons_returning_ge5_syn": 0.2282420749279539,
+            "per_type_mean_ci95": [
+              0.002966528407082699,
+              0.0025115809064857296,
+              0.003495074491030082
+            ],
+            "per_type_median": 0.0007203175149187323,
+            "frac_types_return_ge5pct": 0.006631299734748011
+          }
+        },
+        "p_type_gaba_gt_glu": 1.616580508932406e-19
+      }
+    },
+    "ground_truth": {
+      "flywire_known_nt": {
+        "dataset": "FlyWire v783 (STRICT Ground-Truth known_nt ONLY)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 141,
+            "n_unique_types": 47,
+            "pooled_return_frac": 0.18400746641582644,
+            "per_neuron_mean": 0.1442488324233482,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.425531914893617,
+            "per_type_mean_ci95": [
+              0.10139627784954093,
+              0.045965904504812534,
+              0.16440239011690072
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.2553191489361702
+          },
+          "glutamate": {
+            "n_neurons": 5,
+            "n_unique_types": 3,
+            "pooled_return_frac": 0.0029468289557975655,
+            "per_neuron_mean": 0.007733131871483607,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.4,
+            "per_type_mean_ci95": [
+              0.011598915734827403,
+              0.0,
+              0.030927835051546393
+            ],
+            "per_type_median": 0.0038689121529358215,
+            "frac_types_return_ge5pct": 0.0
+          },
+          "acetylcholine": {
+            "n_neurons": 363,
+            "n_unique_types": 95,
+            "pooled_return_frac": 0.008972782860465631,
+            "per_neuron_mean": 0.00538504394687481,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.21212121212121213,
+            "per_type_mean_ci95": [
+              0.004722804233307904,
+              0.0012531004339990791,
+              0.010908391697154877
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.010526315789473684
+          }
+        },
+        "p_type_gaba_gt_glu": 0.6801164104162702
+      },
+      "flywire_gt_onto_sensory": [
+        {
+          "nt": "glutamate",
+          "syn": 26,
+          "n_pre": 3
+        },
+        {
+          "nt": "gaba",
+          "syn": 27246,
+          "n_pre": 119
+        }
+      ],
+      "banc_verified_nt": {
+        "dataset": "BANC v888 (STRICT neurotransmitter_verified ONLY)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 1927,
+            "n_unique_types": 543,
+            "pooled_return_frac": 0.06801367978301034,
+            "per_neuron_mean": 0.11714895141462808,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.28801245459263103,
+            "per_type_mean_ci95": [
+              0.11324758087952684,
+              0.09253100581265385,
+              0.13557444630990237
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.21915285451197053
+          },
+          "glutamate": {
+            "n_neurons": 249,
+            "n_unique_types": 100,
+            "pooled_return_frac": 0.0026383710926297676,
+            "per_neuron_mean": 0.0054666274454694495,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.028112449799196786,
+            "per_type_mean_ci95": [
+              0.007255530577884854,
+              6.20270889008847e-05,
+              0.019792000601602404
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.03
+          },
+          "acetylcholine": {
+            "n_neurons": 1894,
+            "n_unique_types": 595,
+            "pooled_return_frac": 0.0011981349659870555,
+            "per_neuron_mean": 0.0010221260543538534,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.0395987328405491,
+            "per_type_mean_ci95": [
+              0.0007901562457208752,
+              0.00026506940640945296,
+              0.0014790141032283012
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.0033613445378151263
+          }
+        },
+        "p_type_gaba_gt_glu": 3.790127588815703e-09
+      },
+      "manc_lacin_gt": {
+        "dataset": "MANC v1.0 (STRICT Lacin 2019 FISH-Verified Hemilineages ONLY)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 2689,
+            "n_unique_types": 413,
+            "pooled_return_frac": 0.0437248122159971,
+            "per_neuron_mean": 0.07547342082432246,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.29490516920788395,
+            "per_type_mean_ci95": [
+              0.0602589209706059,
+              0.04472513658769386,
+              0.07738846857529123
+            ],
+            "per_type_median": 0.0004588815236044281,
+            "frac_types_return_ge5pct": 0.14769975786924938
+          },
+          "glutamate": {
+            "n_neurons": 1037,
+            "n_unique_types": 133,
+            "pooled_return_frac": 0.0009920015356630798,
+            "per_neuron_mean": 0.000989635905704121,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.05785920925747348,
+            "per_type_mean_ci95": [
+              0.0011232992075080152,
+              0.000494238222293834,
+              0.002090218907149071
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.007518796992481203
+          },
+          "acetylcholine": {
+            "n_neurons": 3296,
+            "n_unique_types": 531,
+            "pooled_return_frac": 0.0007715168518169094,
+            "per_neuron_mean": 0.0008121281209845798,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.045813106796116505,
+            "per_type_mean_ci95": [
+              0.0010913722509193304,
+              0.0006011041961944024,
+              0.0018679972893184702
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.0018832391713747645
+          }
+        },
+        "p_type_gaba_gt_glu": 6.294409014228858e-09
+      },
+      "fanc_lacin_gt": {
+        "dataset": "FANC (5th Connectome, Female VNC, Pure Lacin Hemilineage GT)",
+        "by_nt": {
+          "gaba": {
+            "n_neurons": 1109,
+            "n_unique_types": 1109,
+            "pooled_return_frac": 0.05602876353570843,
+            "per_neuron_mean": 0.052457562746979707,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.26149684400360684,
+            "per_type_mean_ci95": [
+              0.052457562746979707,
+              0.04420508863353283,
+              0.06117809366294465
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.17132551848512173
+          },
+          "glutamate": {
+            "n_neurons": 331,
+            "n_unique_types": 331,
+            "pooled_return_frac": 0.004455204108981147,
+            "per_neuron_mean": 0.004587167699124436,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.09667673716012085,
+            "per_type_mean_ci95": [
+              0.004587167699124436,
+              0.0024143272768233953,
+              0.0074747878537010475
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.01812688821752266
+          },
+          "acetylcholine": {
+            "n_neurons": 1067,
+            "n_unique_types": 1067,
+            "pooled_return_frac": 0.0018218972351478444,
+            "per_neuron_mean": 0.0024943793962534672,
+            "per_neuron_median": 0.0,
+            "frac_neurons_returning_ge5_syn": 0.07310215557638237,
+            "per_type_mean_ci95": [
+              0.002494379396253467,
+              0.0015702152232002207,
+              0.0036222158276704953
+            ],
+            "per_type_median": 0.0,
+            "frac_types_return_ge5pct": 0.008434864104967198
+          }
+        },
+        "p_type_gaba_gt_glu": 2.1960751689803663e-11
+      },
+      "fanc_lacin_onto_sensory_w5": [
+        {
+          "nt": "gaba",
+          "syn": 42464,
+          "n_pre": 396
+        },
+        {
+          "nt": "glutamate",
+          "syn": 634,
+          "n_pre": 26
+        }
+      ]
+    },
+    "threshold_sweep": {
+      "FlyWire": {
+        "5": {
+          "gaba": 0.14095,
+          "acetylcholine": 0.00967,
+          "glutamate": 0.012
+        },
+        "15": {
+          "acetylcholine": 0.01068,
+          "glutamate": 0.01238,
+          "gaba": 0.16521
+        },
+        "50": {
+          "acetylcholine": 0.01211,
+          "glutamate": 0.00917,
+          "gaba": 0.20473
+        },
+        "100": {
+          "glutamate": 0.01054,
+          "acetylcholine": 0.01322,
+          "gaba": 0.23922
+        }
+      },
+      "BANC": {
+        "5": {
+          "acetylcholine": 0.00524,
+          "gaba": 0.07099,
+          "glutamate": 0.00181
+        },
+        "15": {
+          "gaba": 0.0772,
+          "acetylcholine": 0.00602,
+          "glutamate": 0.00214
+        },
+        "50": {
+          "gaba": 0.09107,
+          "glutamate": 0.00289,
+          "acetylcholine": 0.00796
+        },
+        "100": {
+          "acetylcholine": 0.00985,
+          "glutamate": 0.00372,
+          "gaba": 0.11266
+        }
+      },
+      "MANC": {
+        "5": {
+          "gaba": 0.05489,
+          "acetylcholine": 0.00268,
+          "glutamate": 0.00502
+        },
+        "15": {
+          "gaba": 0.06009,
+          "glutamate": 0.0055,
+          "acetylcholine": 0.00299
+        },
+        "50": {
+          "glutamate": 0.00696,
+          "acetylcholine": 0.00366,
+          "gaba": 0.07026
+        },
+        "100": {
+          "acetylcholine": 0.00433,
+          "glutamate": 0.00853,
+          "gaba": 0.08359
+        }
+      },
+      "MaleCNS": {
+        "5": {
+          "acetylcholine": 0.00375,
+          "glutamate": 0.00562,
+          "gaba": 0.07878
+        },
+        "15": {
+          "acetylcholine": 0.00419,
+          "gaba": 0.08804,
+          "glutamate": 0.00633
+        },
+        "50": {
+          "gaba": 0.10633,
+          "acetylcholine": 0.0051,
+          "glutamate": 0.00725
+        },
+        "100": {
+          "glutamate": 0.00812,
+          "acetylcholine": 0.00588,
+          "gaba": 0.12375
+        }
+      }
+    },
+    "em_slice_manc_t1l": {
+      "z_center_um": 402.7,
+      "slab_thickness_um": 10.0,
+      "x_bounds": [
+        83.1,
+        160.3
+      ],
+      "y_bounds": [
+        283.8,
+        325.1
+      ],
+      "total_gaba_to_sens_in_slab": 2412,
+      "total_glu_to_sens_in_slab": 76,
+      "total_sens_to_glu_in_slab": 1164,
+      "pts_gaba_to_sens": [
+        [
+          135.86,
+          297.62
+        ],
+        [
+          144.26,
+          293.66
+        ],
+        [
+          137.46,
+          299.86
+        ],
+        [
+          148.48,
+          309.22
+        ],
+        [
+          139.46,
+          309.17
+        ],
+        [
+          146.13,
+          309.37
+        ],
+        [
+          140.68,
+          309.94
+        ],
+        [
+          148.7,
+          315.54
+        ],
+        [
+          145.54,
+          315.49
+        ],
+        [
+          141.77,
+          316.22
+        ],
+        [
+          83.8,
+          315.7
+        ],
+        [
+          151.3,
+          316.63
+        ],
+        [
+          138.49,
+          312.47
+        ],
+        [
+          139.75,
+          312.95
+        ],
+        [
+          141.85,
+          311.9
+        ],
+        [
+          149.24,
+          312.9
+        ],
+        [
+          83.91,
+          312.39
+        ],
+        [
+          150.12,
+          312.58
+        ],
+        [
+          99.9,
+          322.38
+        ],
+        [
+          100.2,
+          323.15
+        ],
+        [
+          110.94,
+          321.91
+        ],
+        [
+          133.22,
+          323.42
+        ],
+        [
+          90.88,
+          321.76
+        ],
+        [
+          123.31,
+          322.13
+        ],
+        [
+          98.02,
+          322.99
+        ],
+        [
+          109.65,
+          323.44
+        ],
+        [
+          98.7,
+          323.11
+        ],
+        [
+          138.1,
+          323.14
+        ],
+        [
+          155.38,
+          321.42
+        ],
+        [
+          133.25,
+          323.7
+        ],
+        [
+          139.58,
+          324.66
+        ],
+        [
+          127.98,
+          323.92
+        ],
+        [
+          132.4,
+          324.3
+        ],
+        [
+          137.95,
+          324.59
+        ],
+        [
+          139.46,
+          317.78
+        ],
+        [
+          130.8,
+          318.14
+        ],
+        [
+          131.9,
+          317.96
+        ],
+        [
+          139.39,
+          318.14
+        ],
+        [
+          131.82,
+          317.8
+        ],
+        [
+          130.66,
+          318.08
+        ],
+        [
+          131.18,
+          318.32
+        ],
+        [
+          118.95,
+          319.42
+        ],
+        [
+          106.01,
+          318.58
+        ],
+        [
+          85.34,
+          314.02
+        ],
+        [
+          154.11,
+          314.69
+        ],
+        [
+          129.97,
+          313.52
+        ],
+        [
+          146.29,
+          313.73
+        ],
+        [
+          131.68,
+          313.98
+        ],
+        [
+          146.29,
+          314.01
+        ],
+        [
+          153.03,
+          314.74
+        ],
+        [
+          153.94,
+          315.01
+        ],
+        [
+          133.03,
+          314.04
+        ],
+        [
+          148.83,
+          314.11
+        ],
+        [
+          137.7,
+          315.35
+        ],
+        [
+          145.18,
+          315.22
+        ],
+        [
+          145.18,
+          315.22
+        ],
+        [
+          91.56,
+          314.02
+        ],
+        [
+          91.56,
+          314.02
+        ],
+        [
+          130.34,
+          314.43
+        ],
+        [
+          137.76,
+          314.79
+        ],
+        [
+          145.38,
+          314.84
+        ],
+        [
+          136.27,
+          313.8
+        ],
+        [
+          158.51,
+          320.54
+        ],
+        [
+          97.22,
+          319.85
+        ],
+        [
+          108.45,
+          321.37
+        ],
+        [
+          128.22,
+          320.28
+        ],
+        [
+          150.97,
+          307.17
+        ],
+        [
+          133.54,
+          298.7
+        ],
+        [
+          134.18,
+          301.38
+        ],
+        [
+          134.82,
+          302.57
+        ],
+        [
+          135.23,
+          302.78
+        ],
+        [
+          149.87,
+          307.51
+        ],
+        [
+          150.82,
+          307.34
+        ],
+        [
+          144.2,
+          307.97
+        ],
+        [
+          146.71,
+          311.3
+        ],
+        [
+          146.42,
+          311.7
+        ],
+        [
+          132.65,
+          314.79
+        ],
+        [
+          143.58,
+          313.58
+        ],
+        [
+          147.42,
+          315.17
+        ],
+        [
+          143.4,
+          314.25
+        ],
+        [
+          133.3,
+          313.89
+        ],
+        [
+          143.42,
+          314.82
+        ],
+        [
+          150.55,
+          313.75
+        ],
+        [
+          147.09,
+          324.22
+        ],
+        [
+          122.06,
+          323.99
+        ],
+        [
+          122.48,
+          323.88
+        ],
+        [
+          122.48,
+          323.88
+        ],
+        [
+          138.42,
+          324.6
+        ],
+        [
+          137.4,
+          316.98
+        ],
+        [
+          145.78,
+          315.42
+        ],
+        [
+          144.54,
+          316.82
+        ],
+        [
+          151.66,
+          316.46
+        ],
+        [
+          140.71,
+          317.34
+        ],
+        [
+          153.88,
+          315.96
+        ],
+        [
+          141.42,
+          317.4
+        ],
+        [
+          106.02,
+          316.15
+        ],
+        [
+          133.94,
+          319.86
+        ],
+        [
+          149.37,
+          319.6
+        ],
+        [
+          137.14,
+          320.17
+        ],
+        [
+          155.11,
+          320.7
+        ],
+        [
+          158.14,
+          321.49
+        ],
+        [
+          126.7,
+          321.4
+        ],
+        [
+          133.48,
+          319.79
+        ],
+        [
+          131.19,
+          320.1
+        ],
+        [
+          126.72,
+          320.81
+        ],
+        [
+          152.34,
+          320.42
+        ],
+        [
+          128.45,
+          321.55
+        ],
+        [
+          129.03,
+          321.54
+        ],
+        [
+          141.63,
+          321.55
+        ],
+        [
+          121.47,
+          322.3
+        ],
+        [
+          100.49,
+          322.58
+        ],
+        [
+          107.62,
+          323.23
+        ],
+        [
+          139.71,
+          321.58
+        ],
+        [
+          140.48,
+          321.94
+        ],
+        [
+          121.42,
+          321.62
+        ],
+        [
+          153.62,
+          317.66
+        ],
+        [
+          154.42,
+          318.27
+        ],
+        [
+          133.59,
+          317.77
+        ],
+        [
+          135.66,
+          318.25
+        ],
+        [
+          151.84,
+          318.33
+        ],
+        [
+          152.26,
+          318.62
+        ],
+        [
+          105.37,
+          319.06
+        ],
+        [
+          151.89,
+          318.31
+        ],
+        [
+          150.82,
+          318.99
+        ],
+        [
+          152.61,
+          318.01
+        ],
+        [
+          138.67,
+          318.2
+        ],
+        [
+          138.5,
+          285.56
+        ],
+        [
+          93.9,
+          285.38
+        ],
+        [
+          120.64,
+          297.03
+        ],
+        [
+          147.02,
+          305.97
+        ],
+        [
+          144.56,
+          307.1
+        ],
+        [
+          145.83,
+          307.06
+        ],
+        [
+          145.83,
+          307.06
+        ],
+        [
+          147.14,
+          305.46
+        ],
+        [
+          147.25,
+          305.66
+        ],
+        [
+          147.21,
+          305.92
+        ],
+        [
+          147.14,
+          290.34
+        ],
+        [
+          97.62,
+          289.09
+        ],
+        [
+          98.96,
+          290.49
+        ],
+        [
+          145.14,
+          308.61
+        ],
+        [
+          150.39,
+          308.02
+        ],
+        [
+          141.17,
+          308.69
+        ],
+        [
+          136.1,
+          299.81
+        ],
+        [
+          136.79,
+          299.99
+        ],
+        [
+          136.22,
+          300.32
+        ],
+        [
+          117.91,
+          300.67
+        ],
+        [
+          137.5,
+          302.29
+        ],
+        [
+          134.91,
+          302.8
+        ],
+        [
+          135.01,
+          301.37
+        ],
+        [
+          135.34,
+          301.54
+        ],
+        [
+          138.7,
+          302.06
+        ],
+        [
+          135.14,
+          303.12
+        ],
+        [
+          135.93,
+          303.27
+        ],
+        [
+          135.93,
+          303.27
+        ],
+        [
+          151.74,
+          304.71
+        ],
+        [
+          152.81,
+          305.1
+        ],
+        [
+          146.67,
+          311.82
+        ],
+        [
+          150.75,
+          313.18
+        ],
+        [
+          85.86,
+          312.94
+        ],
+        [
+          149.38,
+          313.46
+        ],
+        [
+          129.65,
+          319.48
+        ],
+        [
+          130.89,
+          319.27
+        ],
+        [
+          152.7,
+          317.88
+        ],
+        [
+          152.22,
+          318.17
+        ],
+        [
+          142.69,
+          318.5
+        ],
+        [
+          145.55,
+          318.86
+        ],
+        [
+          153.17,
+          319.18
+        ],
+        [
+          138.26,
+          317.64
+        ],
+        [
+          145.78,
+          318.15
+        ],
+        [
+          145.85,
+          318.08
+        ],
+        [
+          142.79,
+          317.34
+        ],
+        [
+          142.58,
+          318.13
+        ],
+        [
+          137.49,
+          317.07
+        ],
+        [
+          152.33,
+          316.98
+        ],
+        [
+          93.44,
+          315.62
+        ],
+        [
+          129.92,
+          324.67
+        ],
+        [
+          128.62,
+          319.62
+        ],
+        [
+          151.42,
+          320.63
+        ],
+        [
+          151.37,
+          321.08
+        ],
+        [
+          152.45,
+          321.46
+        ],
+        [
+          135.62,
+          319.58
+        ],
+        [
+          131.52,
+          320.92
+        ],
+        [
+          151.3,
+          319.62
+        ],
+        [
+          150.12,
+          320.85
+        ],
+        [
+          149.66,
+          319.63
+        ],
+        [
+          147.6,
+          321.59
+        ],
+        [
+          120.07,
+          322.28
+        ],
+        [
+          147.37,
+          322.08
+        ],
+        [
+          141.11,
+          321.89
+        ],
+        [
+          119.11,
+          322.22
+        ],
+        [
+          119.11,
+          322.22
+        ],
+        [
+          138.22,
+          323.34
+        ],
+        [
+          149.13,
+          323.38
+        ],
+        [
+          125.67,
+          322.33
+        ],
+        [
+          125.67,
+          322.33
+        ],
+        [
+          126.77,
+          323.27
+        ],
+        [
+          153.73,
+          284.3
+        ],
+        [
+          152.37,
+          284.76
+        ],
+        [
+          95.27,
+          286.74
+        ],
+        [
+          155.9,
+          285.58
+        ],
+        [
+          140.84,
+          298.82
+        ],
+        [
+          139.1,
+          299.98
+        ],
+        [
+          139.15,
+          300.07
+        ],
+        [
+          141.57,
+          299.12
+        ],
+        [
+          147.73,
+          305.98
+        ],
+        [
+          147.87,
+          306.05
+        ],
+        [
+          147.87,
+          306.05
+        ],
+        [
+          147.23,
+          306.26
+        ],
+        [
+          147.23,
+          306.26
+        ],
+        [
+          150.92,
+          304.44
+        ],
+        [
+          153.18,
+          305.01
+        ],
+        [
+          152.88,
+          304.37
+        ],
+        [
+          131.79,
+          304.71
+        ],
+        [
+          149.82,
+          303.13
+        ],
+        [
+          153.64,
+          304.12
+        ],
+        [
+          141.32,
+          301.1
+        ],
+        [
+          138.38,
+          302.1
+        ],
+        [
+          151.25,
+          302.78
+        ],
+        [
+          150.0,
+          301.84
+        ],
+        [
+          140.24,
+          308.41
+        ],
+        [
+          140.24,
+          308.41
+        ],
+        [
+          141.0,
+          308.33
+        ],
+        [
+          139.48,
+          309.14
+        ],
+        [
+          151.5,
+          309.82
+        ],
+        [
+          140.14,
+          311.02
+        ],
+        [
+          148.51,
+          309.68
+        ],
+        [
+          142.2,
+          310.26
+        ],
+        [
+          139.97,
+          310.32
+        ],
+        [
+          150.05,
+          310.32
+        ],
+        [
+          138.58,
+          309.5
+        ],
+        [
+          141.32,
+          309.43
+        ],
+        [
+          144.09,
+          309.46
+        ],
+        [
+          149.26,
+          309.99
+        ],
+        [
+          139.81,
+          310.86
+        ],
+        [
+          146.88,
+          311.43
+        ],
+        [
+          112.02,
+          312.63
+        ],
+        [
+          147.82,
+          312.86
+        ],
+        [
+          140.57,
+          312.3
+        ],
+        [
+          102.68,
+          316.19
+        ],
+        [
+          94.13,
+          317.25
+        ],
+        [
+          141.26,
+          315.45
+        ],
+        [
+          141.66,
+          315.9
+        ],
+        [
+          138.22,
+          313.58
+        ],
+        [
+          133.59,
+          324.04
+        ],
+        [
+          134.3,
+          323.87
+        ],
+        [
+          145.99,
+          323.88
+        ],
+        [
+          147.96,
+          319.59
+        ],
+        [
+          137.14,
+          320.14
+        ],
+        [
+          147.99,
+          320.65
+        ],
+        [
+          147.57,
+          321.02
+        ],
+        [
+          133.82,
+          319.94
+        ],
+        [
+          152.36,
+          319.8
+        ],
+        [
+          128.27,
+          320.78
+        ],
+        [
+          128.27,
+          320.78
+        ],
+        [
+          124.05,
+          321.18
+        ],
+        [
+          124.02,
+          321.11
+        ],
+        [
+          141.36,
+          321.19
+        ],
+        [
+          141.36,
+          321.19
+        ],
+        [
+          152.56,
+          319.52
+        ],
+        [
+          127.89,
+          320.4
+        ],
+        [
+          128.4,
+          320.0
+        ],
+        [
+          147.43,
+          320.12
+        ],
+        [
+          147.86,
+          320.55
+        ],
+        [
+          150.27,
+          320.55
+        ],
+        [
+          134.98,
+          321.21
+        ],
+        [
+          143.78,
+          318.36
+        ],
+        [
+          145.62,
+          318.54
+        ],
+        [
+          152.66,
+          319.46
+        ],
+        [
+          144.58,
+          318.7
+        ],
+        [
+          135.5,
+          319.25
+        ],
+        [
+          140.73,
+          318.65
+        ],
+        [
+          92.47,
+          318.41
+        ],
+        [
+          141.18,
+          318.71
+        ],
+        [
+          126.86,
+          322.29
+        ],
+        [
+          147.18,
+          322.06
+        ],
+        [
+          132.1,
+          322.37
+        ],
+        [
+          146.63,
+          322.82
+        ],
+        [
+          149.72,
+          322.93
+        ],
+        [
+          145.95,
+          322.56
+        ],
+        [
+          131.58,
+          323.3
+        ],
+        [
+          156.94,
+          284.48
+        ],
+        [
+          143.15,
+          284.42
+        ],
+        [
+          84.95,
+          288.16
+        ],
+        [
+          84.51,
+          287.8
+        ],
+        [
+          155.0,
+          285.02
+        ],
+        [
+          85.74,
+          290.03
+        ],
+        [
+          91.44,
+          296.18
+        ],
+        [
+          91.98,
+          293.66
+        ],
+        [
+          152.05,
+          300.01
+        ],
+        [
+          153.79,
+          301.0
+        ],
+        [
+          150.62,
+          301.86
+        ],
+        [
+          153.3,
+          303.9
+        ],
+        [
+          137.89,
+          304.12
+        ],
+        [
+          137.15,
+          304.62
+        ],
+        [
+          140.65,
+          313.31
+        ],
+        [
+          144.38,
+          315.86
+        ],
+        [
+          124.94,
+          323.31
+        ],
+        [
+          145.97,
+          323.38
+        ],
+        [
+          123.41,
+          322.27
+        ],
+        [
+          140.58,
+          322.08
+        ],
+        [
+          136.59,
+          322.62
+        ],
+        [
+          147.45,
+          323.02
+        ],
+        [
+          123.37,
+          323.32
+        ],
+        [
+          146.48,
+          323.36
+        ],
+        [
+          140.17,
+          321.58
+        ],
+        [
+          122.66,
+          322.26
+        ],
+        [
+          123.34,
+          322.19
+        ],
+        [
+          124.75,
+          322.57
+        ],
+        [
+          150.55,
+          323.24
+        ],
+        [
+          116.2,
+          321.48
+        ],
+        [
+          152.93,
+          309.78
+        ],
+        [
+          140.46,
+          310.35
+        ],
+        [
+          91.3,
+          309.78
+        ],
+        [
+          148.85,
+          310.03
+        ],
+        [
+          141.92,
+          309.61
+        ],
+        [
+          141.67,
+          310.18
+        ],
+        [
+          141.46,
+          309.78
+        ],
+        [
+          132.66,
+          324.53
+        ],
+        [
+          136.94,
+          323.92
+        ],
+        [
+          137.26,
+          323.7
+        ],
+        [
+          130.2,
+          323.64
+        ],
+        [
+          124.36,
+          323.82
+        ],
+        [
+          138.3,
+          323.82
+        ],
+        [
+          138.44,
+          323.69
+        ],
+        [
+          149.2,
+          324.62
+        ],
+        [
+          128.18,
+          319.99
+        ],
+        [
+          116.63,
+          321.5
+        ],
+        [
+          118.74,
+          320.39
+        ],
+        [
+          118.98,
+          320.79
+        ],
+        [
+          129.01,
+          319.79
+        ],
+        [
+          128.18,
+          320.0
+        ],
+        [
+          116.26,
+          321.02
+        ],
+        [
+          129.06,
+          321.02
+        ],
+        [
+          147.19,
+          320.92
+        ],
+        [
+          128.51,
+          319.81
+        ],
+        [
+          115.47,
+          320.11
+        ],
+        [
+          128.39,
+          320.06
+        ],
+        [
+          130.31,
+          321.22
+        ],
+        [
+          130.31,
+          321.22
+        ],
+        [
+          139.94,
+          313.56
+        ],
+        [
+          140.62,
+          314.33
+        ],
+        [
+          141.2,
+          318.66
+        ],
+        [
+          141.2,
+          318.66
+        ],
+        [
+          145.25,
+          318.47
+        ],
+        [
+          138.05,
+          319.19
+        ],
+        [
+          97.22,
+          318.18
+        ],
+        [
+          145.62,
+          318.18
+        ],
+        [
+          142.06,
+          318.62
+        ],
+        [
+          144.96,
+          318.86
+        ],
+        [
+          150.23,
+          319.38
+        ],
+        [
+          142.1,
+          317.46
+        ],
+        [
+          141.38,
+          317.58
+        ],
+        [
+          143.68,
+          317.54
+        ],
+        [
+          91.05,
+          295.57
+        ],
+        [
+          86.41,
+          288.86
+        ],
+        [
+          86.41,
+          288.86
+        ],
+        [
+          85.61,
+          289.57
+        ],
+        [
+          140.98,
+          313.87
+        ],
+        [
+          140.1,
+          318.64
+        ],
+        [
+          129.18,
+          323.15
+        ]
+      ],
+      "pts_glu_to_sens": [
+        [
+          138.44,
+          300.08
+        ],
+        [
+          140.03,
+          299.92
+        ],
+        [
+          134.51,
+          300.12
+        ],
+        [
+          134.51,
+          300.12
+        ],
+        [
+          134.75,
+          300.17
+        ],
+        [
+          136.29,
+          323.49
+        ],
+        [
+          159.63,
+          321.75
+        ],
+        [
+          159.46,
+          321.65
+        ],
+        [
+          130.86,
+          292.24
+        ],
+        [
+          135.29,
+          300.11
+        ],
+        [
+          135.29,
+          300.11
+        ],
+        [
+          135.29,
+          300.11
+        ],
+        [
+          135.29,
+          300.11
+        ],
+        [
+          133.98,
+          300.35
+        ],
+        [
+          134.18,
+          300.28
+        ],
+        [
+          134.61,
+          300.57
+        ],
+        [
+          140.45,
+          308.55
+        ],
+        [
+          99.71,
+          309.78
+        ],
+        [
+          85.92,
+          313.14
+        ],
+        [
+          85.92,
+          313.14
+        ],
+        [
+          85.41,
+          313.32
+        ],
+        [
+          149.69,
+          312.82
+        ],
+        [
+          149.26,
+          313.05
+        ],
+        [
+          149.74,
+          312.9
+        ],
+        [
+          90.42,
+          314.26
+        ],
+        [
+          92.36,
+          320.32
+        ],
+        [
+          89.55,
+          317.62
+        ],
+        [
+          99.54,
+          318.54
+        ],
+        [
+          89.46,
+          318.56
+        ],
+        [
+          145.34,
+          304.63
+        ],
+        [
+          85.52,
+          305.06
+        ],
+        [
+          141.3,
+          309.7
+        ],
+        [
+          90.58,
+          310.31
+        ],
+        [
+          142.52,
+          311.12
+        ],
+        [
+          142.38,
+          311.57
+        ],
+        [
+          147.58,
+          312.01
+        ],
+        [
+          84.67,
+          314.22
+        ],
+        [
+          84.67,
+          314.22
+        ],
+        [
+          84.56,
+          314.41
+        ],
+        [
+          133.32,
+          315.87
+        ],
+        [
+          129.5,
+          321.71
+        ],
+        [
+          153.92,
+          321.78
+        ],
+        [
+          85.82,
+          285.97
+        ],
+        [
+          85.82,
+          285.97
+        ],
+        [
+          141.21,
+          299.92
+        ],
+        [
+          134.98,
+          300.82
+        ],
+        [
+          135.65,
+          301.15
+        ],
+        [
+          140.66,
+          308.24
+        ],
+        [
+          140.66,
+          308.24
+        ],
+        [
+          140.66,
+          308.24
+        ],
+        [
+          150.3,
+          309.53
+        ],
+        [
+          145.48,
+          309.88
+        ],
+        [
+          139.96,
+          313.33
+        ],
+        [
+          152.33,
+          313.16
+        ],
+        [
+          83.47,
+          317.4
+        ],
+        [
+          84.05,
+          317.9
+        ],
+        [
+          126.67,
+          318.84
+        ],
+        [
+          115.09,
+          322.59
+        ],
+        [
+          108.34,
+          294.92
+        ],
+        [
+          94.77,
+          297.58
+        ],
+        [
+          137.44,
+          302.28
+        ],
+        [
+          142.16,
+          308.68
+        ],
+        [
+          142.16,
+          308.68
+        ],
+        [
+          140.24,
+          307.63
+        ],
+        [
+          148.34,
+          308.86
+        ],
+        [
+          98.66,
+          316.82
+        ],
+        [
+          99.26,
+          316.61
+        ],
+        [
+          149.83,
+          321.83
+        ],
+        [
+          149.83,
+          321.83
+        ],
+        [
+          149.83,
+          321.83
+        ],
+        [
+          90.56,
+          321.98
+        ],
+        [
+          151.34,
+          322.03
+        ],
+        [
+          141.18,
+          313.47
+        ],
+        [
+          141.18,
+          313.47
+        ],
+        [
+          141.33,
+          313.74
+        ],
+        [
+          142.56,
+          314.43
+        ]
+      ],
+      "pts_sens_to_glu": [
+        [
+          102.74,
+          295.4
+        ],
+        [
+          101.24,
+          299.1
+        ],
+        [
+          100.99,
+          299.25
+        ],
+        [
+          103.9,
+          293.98
+        ],
+        [
+          105.23,
+          292.63
+        ],
+        [
+          130.2,
+          299.63
+        ],
+        [
+          130.2,
+          299.63
+        ],
+        [
+          135.0,
+          300.17
+        ],
+        [
+          135.54,
+          300.14
+        ],
+        [
+          137.73,
+          300.16
+        ],
+        [
+          134.11,
+          300.77
+        ],
+        [
+          131.64,
+          300.86
+        ],
+        [
+          88.63,
+          310.32
+        ],
+        [
+          147.98,
+          316.43
+        ],
+        [
+          136.74,
+          317.2
+        ],
+        [
+          101.86,
+          316.68
+        ],
+        [
+          149.16,
+          316.01
+        ],
+        [
+          139.94,
+          317.38
+        ],
+        [
+          132.86,
+          312.25
+        ],
+        [
+          133.38,
+          312.42
+        ],
+        [
+          134.54,
+          313.42
+        ],
+        [
+          142.14,
+          321.93
+        ],
+        [
+          129.74,
+          321.56
+        ],
+        [
+          113.56,
+          322.86
+        ],
+        [
+          133.54,
+          322.81
+        ],
+        [
+          133.54,
+          322.81
+        ],
+        [
+          133.51,
+          324.5
+        ],
+        [
+          137.21,
+          324.58
+        ],
+        [
+          139.76,
+          324.39
+        ],
+        [
+          139.18,
+          324.7
+        ],
+        [
+          144.51,
+          325.02
+        ],
+        [
+          159.7,
+          318.57
+        ],
+        [
+          130.38,
+          317.65
+        ],
+        [
+          106.46,
+          318.47
+        ],
+        [
+          106.46,
+          318.47
+        ],
+        [
+          140.01,
+          317.78
+        ],
+        [
+          92.74,
+          318.29
+        ],
+        [
+          105.79,
+          318.18
+        ],
+        [
+          83.85,
+          313.89
+        ],
+        [
+          149.45,
+          314.25
+        ],
+        [
+          149.46,
+          313.89
+        ],
+        [
+          133.3,
+          313.49
+        ],
+        [
+          157.15,
+          315.1
+        ],
+        [
+          134.97,
+          313.69
+        ],
+        [
+          85.36,
+          315.22
+        ],
+        [
+          157.66,
+          321.09
+        ],
+        [
+          128.86,
+          321.22
+        ],
+        [
+          128.86,
+          321.22
+        ],
+        [
+          134.24,
+          319.9
+        ],
+        [
+          128.83,
+          320.83
+        ],
+        [
+          128.83,
+          320.83
+        ],
+        [
+          128.54,
+          321.17
+        ],
+        [
+          104.72,
+          319.69
+        ],
+        [
+          135.9,
+          319.83
+        ],
+        [
+          111.99,
+          320.85
+        ],
+        [
+          153.12,
+          320.51
+        ],
+        [
+          156.3,
+          321.3
+        ],
+        [
+          157.12,
+          321.34
+        ],
+        [
+          98.63,
+          288.76
+        ],
+        [
+          105.84,
+          289.99
+        ],
+        [
+          98.82,
+          288.86
+        ],
+        [
+          101.0,
+          289.94
+        ],
+        [
+          105.22,
+          291.38
+        ],
+        [
+          131.1,
+          292.28
+        ],
+        [
+          138.13,
+          301.57
+        ],
+        [
+          98.96,
+          303.02
+        ],
+        [
+          137.64,
+          301.56
+        ],
+        [
+          138.65,
+          301.42
+        ],
+        [
+          136.3,
+          299.85
+        ],
+        [
+          100.34,
+          301.0
+        ],
+        [
+          100.34,
+          301.0
+        ],
+        [
+          134.74,
+          300.3
+        ],
+        [
+          135.25,
+          300.38
+        ],
+        [
+          147.86,
+          311.6
+        ],
+        [
+          90.28,
+          312.3
+        ],
+        [
+          90.37,
+          312.38
+        ],
+        [
+          149.49,
+          312.5
+        ],
+        [
+          90.26,
+          312.53
+        ],
+        [
+          141.71,
+          312.78
+        ],
+        [
+          84.9,
+          313.21
+        ],
+        [
+          85.01,
+          313.25
+        ],
+        [
+          85.01,
+          313.02
+        ],
+        [
+          125.92,
+          314.01
+        ],
+        [
+          92.02,
+          313.64
+        ],
+        [
+          91.38,
+          313.69
+        ],
+        [
+          125.19,
+          313.98
+        ],
+        [
+          142.73,
+          315.25
+        ],
+        [
+          92.62,
+          314.76
+        ],
+        [
+          132.52,
+          324.21
+        ],
+        [
+          144.18,
+          325.08
+        ],
+        [
+          145.87,
+          324.74
+        ],
+        [
+          145.3,
+          325.04
+        ],
+        [
+          145.04,
+          324.78
+        ],
+        [
+          132.49,
+          316.52
+        ],
+        [
+          135.94,
+          319.99
+        ],
+        [
+          137.04,
+          319.51
+        ],
+        [
+          128.27,
+          320.82
+        ],
+        [
+          95.07,
+          319.96
+        ],
+        [
+          130.66,
+          321.38
+        ],
+        [
+          131.13,
+          321.32
+        ],
+        [
+          131.08,
+          321.38
+        ],
+        [
+          121.89,
+          321.78
+        ],
+        [
+          154.51,
+          322.38
+        ],
+        [
+          118.54,
+          321.95
+        ],
+        [
+          130.94,
+          322.38
+        ],
+        [
+          130.26,
+          322.62
+        ],
+        [
+          89.72,
+          318.67
+        ],
+        [
+          139.66,
+          318.38
+        ],
+        [
+          130.37,
+          318.93
+        ],
+        [
+          132.75,
+          318.81
+        ],
+        [
+          91.62,
+          319.22
+        ],
+        [
+          84.02,
+          318.45
+        ],
+        [
+          137.57,
+          318.54
+        ],
+        [
+          84.61,
+          284.46
+        ],
+        [
+          98.67,
+          288.76
+        ],
+        [
+          126.25,
+          287.95
+        ],
+        [
+          98.77,
+          288.97
+        ],
+        [
+          97.34,
+          297.98
+        ],
+        [
+          97.57,
+          298.13
+        ],
+        [
+          145.07,
+          305.79
+        ],
+        [
+          94.78,
+          305.66
+        ],
+        [
+          98.27,
+          288.94
+        ],
+        [
+          98.18,
+          289.17
+        ],
+        [
+          146.78,
+          291.04
+        ],
+        [
+          135.65,
+          300.87
+        ],
+        [
+          131.64,
+          299.73
+        ],
+        [
+          140.6,
+          301.1
+        ],
+        [
+          134.2,
+          302.46
+        ],
+        [
+          138.74,
+          302.56
+        ],
+        [
+          134.61,
+          302.63
+        ],
+        [
+          145.25,
+          304.87
+        ],
+        [
+          149.53,
+          312.45
+        ],
+        [
+          142.44,
+          311.54
+        ],
+        [
+          139.46,
+          312.38
+        ],
+        [
+          133.65,
+          314.34
+        ],
+        [
+          93.0,
+          314.74
+        ],
+        [
+          90.37,
+          313.74
+        ],
+        [
+          145.42,
+          315.26
+        ],
+        [
+          137.66,
+          319.1
+        ],
+        [
+          137.26,
+          319.01
+        ],
+        [
+          137.92,
+          319.07
+        ],
+        [
+          133.74,
+          319.22
+        ],
+        [
+          137.96,
+          319.11
+        ],
+        [
+          88.81,
+          318.94
+        ],
+        [
+          137.74,
+          319.13
+        ],
+        [
+          83.34,
+          316.1
+        ],
+        [
+          143.23,
+          315.92
+        ],
+        [
+          84.08,
+          316.17
+        ],
+        [
+          84.87,
+          316.98
+        ],
+        [
+          153.7,
+          316.99
+        ],
+        [
+          93.74,
+          316.05
+        ],
+        [
+          93.74,
+          316.05
+        ],
+        [
+          138.51,
+          316.11
+        ],
+        [
+          92.64,
+          317.37
+        ],
+        [
+          92.64,
+          317.37
+        ],
+        [
+          92.82,
+          317.39
+        ],
+        [
+          157.78,
+          319.75
+        ],
+        [
+          136.83,
+          320.27
+        ],
+        [
+          137.27,
+          320.24
+        ],
+        [
+          136.98,
+          319.57
+        ],
+        [
+          130.1,
+          320.78
+        ],
+        [
+          156.9,
+          320.55
+        ],
+        [
+          102.62,
+          320.34
+        ],
+        [
+          105.62,
+          321.46
+        ],
+        [
+          129.93,
+          321.24
+        ],
+        [
+          130.42,
+          321.1
+        ],
+        [
+          83.19,
+          322.11
+        ],
+        [
+          120.43,
+          323.31
+        ],
+        [
+          111.62,
+          322.5
+        ],
+        [
+          139.28,
+          283.91
+        ],
+        [
+          126.3,
+          287.72
+        ],
+        [
+          87.38,
+          287.32
+        ],
+        [
+          85.28,
+          285.03
+        ],
+        [
+          136.32,
+          294.7
+        ],
+        [
+          123.54,
+          289.82
+        ],
+        [
+          142.46,
+          290.84
+        ],
+        [
+          147.02,
+          291.09
+        ],
+        [
+          90.02,
+          292.68
+        ],
+        [
+          91.61,
+          296.36
+        ],
+        [
+          136.43,
+          300.77
+        ],
+        [
+          133.04,
+          299.06
+        ],
+        [
+          138.22,
+          300.3
+        ],
+        [
+          137.88,
+          301.05
+        ],
+        [
+          148.64,
+          305.38
+        ],
+        [
+          108.0,
+          303.46
+        ],
+        [
+          136.26,
+          303.5
+        ],
+        [
+          153.84,
+          304.94
+        ],
+        [
+          118.55,
+          301.12
+        ],
+        [
+          138.63,
+          301.92
+        ],
+        [
+          138.66,
+          301.83
+        ],
+        [
+          137.85,
+          302.01
+        ],
+        [
+          143.64,
+          310.07
+        ],
+        [
+          150.5,
+          309.4
+        ],
+        [
+          142.06,
+          310.58
+        ],
+        [
+          140.83,
+          309.26
+        ],
+        [
+          140.8,
+          310.05
+        ],
+        [
+          145.27,
+          309.86
+        ],
+        [
+          142.26,
+          313.04
+        ],
+        [
+          143.81,
+          312.5
+        ],
+        [
+          107.21,
+          313.18
+        ],
+        [
+          149.71,
+          312.89
+        ],
+        [
+          138.27,
+          312.86
+        ],
+        [
+          139.07,
+          313.22
+        ],
+        [
+          143.34,
+          313.03
+        ],
+        [
+          92.94,
+          316.7
+        ],
+        [
+          94.86,
+          315.62
+        ],
+        [
+          94.2,
+          316.1
+        ],
+        [
+          93.08,
+          316.83
+        ],
+        [
+          137.54,
+          316.6
+        ],
+        [
+          91.29,
+          316.91
+        ],
+        [
+          144.84,
+          315.99
+        ],
+        [
+          146.83,
+          316.54
+        ],
+        [
+          143.34,
+          314.4
+        ],
+        [
+          102.38,
+          315.09
+        ],
+        [
+          141.32,
+          315.1
+        ],
+        [
+          140.13,
+          314.48
+        ],
+        [
+          134.12,
+          324.36
+        ],
+        [
+          136.24,
+          324.5
+        ],
+        [
+          108.13,
+          320.26
+        ],
+        [
+          139.34,
+          319.82
+        ],
+        [
+          101.34,
+          320.38
+        ],
+        [
+          124.58,
+          320.9
+        ],
+        [
+          124.42,
+          320.76
+        ],
+        [
+          94.42,
+          321.3
+        ],
+        [
+          117.3,
+          319.54
+        ],
+        [
+          132.8,
+          320.24
+        ],
+        [
+          125.02,
+          321.1
+        ],
+        [
+          117.57,
+          319.46
+        ],
+        [
+          91.01,
+          320.32
+        ],
+        [
+          152.62,
+          317.98
+        ],
+        [
+          134.74,
+          318.94
+        ],
+        [
+          134.1,
+          318.9
+        ],
+        [
+          136.06,
+          318.97
+        ],
+        [
+          94.24,
+          322.19
+        ],
+        [
+          132.33,
+          321.7
+        ],
+        [
+          132.78,
+          321.65
+        ],
+        [
+          132.78,
+          321.65
+        ],
+        [
+          94.16,
+          322.34
+        ],
+        [
+          103.63,
+          322.06
+        ],
+        [
+          124.69,
+          323.14
+        ],
+        [
+          132.34,
+          323.39
+        ],
+        [
+          84.52,
+          287.66
+        ],
+        [
+          120.04,
+          290.78
+        ],
+        [
+          85.82,
+          290.43
+        ],
+        [
+          141.21,
+          291.11
+        ],
+        [
+          150.3,
+          292.58
+        ],
+        [
+          103.71,
+          295.09
+        ],
+        [
+          104.09,
+          295.06
+        ],
+        [
+          91.54,
+          296.87
+        ],
+        [
+          104.18,
+          294.96
+        ],
+        [
+          99.46,
+          295.06
+        ],
+        [
+          94.77,
+          296.79
+        ],
+        [
+          99.81,
+          297.58
+        ],
+        [
+          92.46,
+          297.42
+        ],
+        [
+          137.93,
+          299.02
+        ],
+        [
+          111.06,
+          293.54
+        ],
+        [
+          138.14,
+          302.49
+        ],
+        [
+          138.14,
+          302.49
+        ],
+        [
+          109.04,
+          303.06
+        ],
+        [
+          138.8,
+          302.52
+        ],
+        [
+          143.86,
+          304.1
+        ],
+        [
+          143.91,
+          303.88
+        ],
+        [
+          144.19,
+          304.6
+        ],
+        [
+          108.78,
+          303.27
+        ],
+        [
+          142.38,
+          304.74
+        ],
+        [
+          139.85,
+          307.06
+        ],
+        [
+          104.1,
+          305.42
+        ],
+        [
+          137.93,
+          306.15
+        ],
+        [
+          139.54,
+          308.34
+        ],
+        [
+          139.98,
+          308.55
+        ],
+        [
+          141.45,
+          308.62
+        ],
+        [
+          142.66,
+          309.16
+        ],
+        [
+          139.23,
+          313.1
+        ],
+        [
+          139.23,
+          313.1
+        ],
+        [
+          132.74,
+          316.69
+        ],
+        [
+          94.26,
+          317.43
+        ],
+        [
+          142.65,
+          315.76
+        ],
+        [
+          142.61,
+          316.11
+        ],
+        [
+          125.89,
+          323.25
+        ],
+        [
+          129.92,
+          323.54
+        ],
+        [
+          128.86,
+          321.68
+        ],
+        [
+          150.86,
+          322.67
+        ],
+        [
+          115.38,
+          322.04
+        ],
+        [
+          129.23,
+          322.6
+        ],
+        [
+          130.22,
+          323.39
+        ],
+        [
+          140.12,
+          309.85
+        ],
+        [
+          139.23,
+          311.18
+        ],
+        [
+          130.42,
+          323.93
+        ],
+        [
+          132.26,
+          324.41
+        ],
+        [
+          145.57,
+          324.1
+        ],
+        [
+          145.57,
+          324.1
+        ],
+        [
+          132.36,
+          324.78
+        ],
+        [
+          132.72,
+          324.99
+        ],
+        [
+          148.62,
+          324.79
+        ],
+        [
+          101.31,
+          320.16
+        ],
+        [
+          101.31,
+          320.16
+        ],
+        [
+          101.46,
+          319.62
+        ],
+        [
+          128.43,
+          321.34
+        ],
+        [
+          89.47,
+          320.06
+        ],
+        [
+          95.6,
+          317.74
+        ],
+        [
+          135.05,
+          317.61
+        ],
+        [
+          101.14,
+          319.3
+        ],
+        [
+          84.27,
+          317.92
+        ],
+        [
+          101.67,
+          319.39
+        ],
+        [
+          97.23,
+          317.82
+        ],
+        [
+          145.1,
+          318.3
+        ],
+        [
+          132.82,
+          317.72
+        ],
+        [
+          83.26,
+          318.6
+        ],
+        [
+          139.99,
+          318.63
+        ],
+        [
+          140.65,
+          318.85
+        ],
+        [
+          99.08,
+          319.07
+        ],
+        [
+          100.06,
+          319.22
+        ],
+        [
+          101.68,
+          319.42
+        ],
+        [
+          140.38,
+          319.33
+        ],
+        [
+          137.05,
+          310.6
+        ],
+        [
+          149.32,
+          324.14
+        ],
+        [
+          149.11,
+          324.1
+        ],
+        [
+          99.34,
+          319.4
+        ],
+        [
+          124.6,
+          322.73
+        ],
+        [
+          125.27,
+          322.59
+        ]
+      ]
+    }
+  },
+  "finding6_clamp": {
+    "instance_and_weight_bins": {
+      "MANC_v1.0": {
+        "summary": [
+          {
+            "group": "DN|acetylcholine",
+            "n_joint_instances": 301,
+            "n_unique_neurons": 133,
+            "median_joint_synapses": 34.0,
+            "frac_hitting_both_antagonists": 0.20930232558139536,
+            "mean_co_innervation_index": 0.12350054290376075
+          },
+          {
+            "group": "DN|gaba",
+            "n_joint_instances": 143,
+            "n_unique_neurons": 29,
+            "median_joint_synapses": 81.0,
+            "frac_hitting_both_antagonists": 0.6993006993006993,
+            "mean_co_innervation_index": 0.40091267836150574
+          },
+          {
+            "group": "DN|glutamate",
+            "n_joint_instances": 11,
+            "n_unique_neurons": 10,
+            "median_joint_synapses": 30.0,
+            "frac_hitting_both_antagonists": 0.09090909090909091,
+            "mean_co_innervation_index": 0.045454545454545456
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "n_joint_instances": 2821,
+            "n_unique_neurons": 1758,
+            "median_joint_synapses": 42.0,
+            "frac_hitting_both_antagonists": 0.21800779865295994,
+            "mean_co_innervation_index": 0.10363048409952996
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "n_joint_instances": 1077,
+            "n_unique_neurons": 719,
+            "median_joint_synapses": 54.0,
+            "frac_hitting_both_antagonists": 0.23862581244196843,
+            "mean_co_innervation_index": 0.09909387435420898
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "n_joint_instances": 993,
+            "n_unique_neurons": 726,
+            "median_joint_synapses": 47.0,
+            "frac_hitting_both_antagonists": 0.2054380664652568,
+            "mean_co_innervation_index": 0.09664367497774841
+          }
+        ],
+        "weight_bin_matched": [
+          {
+            "group": "DN|acetylcholine",
+            "30-59": 0.10621815661324724,
+            "15-29": 0.11212225852615769,
+            "60-119": 0.12527445018845906,
+            "120+": 0.2978538155448083
+          },
+          {
+            "group": "DN|gaba",
+            "30-59": 0.29403072103035627,
+            "15-29": 0.2257426189653497,
+            "60-119": 0.3871484726926792,
+            "120+": 0.5527344998018477
+          },
+          {
+            "group": "DN|glutamate",
+            "30-59": 0.0,
+            "15-29": 0.1,
+            "60-119": 0.0,
+            "120+": 0.0
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "30-59": 0.10912664341178777,
+            "15-29": 0.10073723556051899,
+            "60-119": 0.11831839146025819,
+            "120+": 0.08177077040348264
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "30-59": 0.128467101694595,
+            "15-29": 0.10036797124390587,
+            "60-119": 0.10705905458755932,
+            "120+": 0.06333791604889465
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "30-59": 0.11185175128010638,
+            "15-29": 0.11041959846734488,
+            "60-119": 0.097729864059987,
+            "120+": 0.048239393101100335
+          }
+        ],
+        "p_dn_gaba_vs_dn_ach": 1.0876384604836624e-21,
+        "p_dn_gaba_vs_vnc_gaba": 8.971230553371756e-36
+      },
+      "MaleCNS_v1.0": {
+        "summary": [
+          {
+            "group": "DN|acetylcholine",
+            "n_joint_instances": 357,
+            "n_unique_neurons": 140,
+            "median_joint_synapses": 40.0,
+            "frac_hitting_both_antagonists": 0.22969187675070027,
+            "mean_co_innervation_index": 0.1239739205773625
+          },
+          {
+            "group": "DN|gaba",
+            "n_joint_instances": 144,
+            "n_unique_neurons": 29,
+            "median_joint_synapses": 129.0,
+            "frac_hitting_both_antagonists": 0.7083333333333334,
+            "mean_co_innervation_index": 0.3902474976602617
+          },
+          {
+            "group": "DN|glutamate",
+            "n_joint_instances": 19,
+            "n_unique_neurons": 12,
+            "median_joint_synapses": 27.0,
+            "frac_hitting_both_antagonists": 0.0,
+            "mean_co_innervation_index": 0.0
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "n_joint_instances": 3272,
+            "n_unique_neurons": 1935,
+            "median_joint_synapses": 45.0,
+            "frac_hitting_both_antagonists": 0.20079462102689485,
+            "mean_co_innervation_index": 0.09521172096414562
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "n_joint_instances": 1136,
+            "n_unique_neurons": 720,
+            "median_joint_synapses": 51.0,
+            "frac_hitting_both_antagonists": 0.16725352112676056,
+            "mean_co_innervation_index": 0.08033496259579052
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "n_joint_instances": 928,
+            "n_unique_neurons": 703,
+            "median_joint_synapses": 52.5,
+            "frac_hitting_both_antagonists": 0.14331896551724138,
+            "mean_co_innervation_index": 0.06795047539174925
+          }
+        ],
+        "weight_bin_matched": [
+          {
+            "group": "DN|acetylcholine",
+            "120+": 0.22866117397326988,
+            "60-119": 0.19533462306442143,
+            "30-59": 0.09074356613589715,
+            "15-29": 0.07669093070935273
+          },
+          {
+            "group": "DN|gaba",
+            "120+": 0.46075711708952943,
+            "60-119": 0.4661005172938447,
+            "30-59": 0.31945654599778056,
+            "15-29": 0.1552627576371997
+          },
+          {
+            "group": "DN|glutamate",
+            "120+": 0.0,
+            "60-119": 0.0,
+            "30-59": 0.0,
+            "15-29": 0.0
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "120+": 0.05929726076455272,
+            "60-119": 0.09389421327491058,
+            "30-59": 0.11200953067874128,
+            "15-29": 0.10284354090335567
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "120+": 0.047693856661606075,
+            "60-119": 0.09385160193439579,
+            "30-59": 0.08234891635501333,
+            "15-29": 0.09577634111472129
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "120+": 0.04459110313851645,
+            "60-119": 0.06667736459528593,
+            "30-59": 0.08068683774755608,
+            "15-29": 0.08088399725321857
+          }
+        ],
+        "p_dn_gaba_vs_dn_ach": 1.3217708608754875e-22,
+        "p_dn_gaba_vs_vnc_gaba": 3.2185309841250133e-50
+      },
+      "BANC_v888": {
+        "summary": [
+          {
+            "group": "DN|acetylcholine",
+            "n_joint_instances": 288,
+            "n_unique_neurons": 112,
+            "median_joint_synapses": 35.0,
+            "frac_hitting_both_antagonists": 0.2222222222222222,
+            "mean_co_innervation_index": 0.12268927907297154
+          },
+          {
+            "group": "DN|gaba",
+            "n_joint_instances": 105,
+            "n_unique_neurons": 21,
+            "median_joint_synapses": 140.0,
+            "frac_hitting_both_antagonists": 0.6761904761904762,
+            "mean_co_innervation_index": 0.37256377120711953
+          },
+          {
+            "group": "DN|glutamate",
+            "n_joint_instances": 14,
+            "n_unique_neurons": 8,
+            "median_joint_synapses": 33.0,
+            "frac_hitting_both_antagonists": 0.07142857142857142,
+            "mean_co_innervation_index": 0.06547619047619048
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "n_joint_instances": 2731,
+            "n_unique_neurons": 1757,
+            "median_joint_synapses": 45.0,
+            "frac_hitting_both_antagonists": 0.1878432808495057,
+            "mean_co_innervation_index": 0.09343775904922685
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "n_joint_instances": 1219,
+            "n_unique_neurons": 787,
+            "median_joint_synapses": 53.0,
+            "frac_hitting_both_antagonists": 0.2165709598031173,
+            "mean_co_innervation_index": 0.1047165234638397
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "n_joint_instances": 844,
+            "n_unique_neurons": 648,
+            "median_joint_synapses": 51.0,
+            "frac_hitting_both_antagonists": 0.1481042654028436,
+            "mean_co_innervation_index": 0.06236764896722428
+          }
+        ],
+        "weight_bin_matched": [
+          {
+            "group": "DN|acetylcholine",
+            "30-59": 0.09777035320396399,
+            "15-29": 0.059998596113414814,
+            "120+": 0.40437652740605545,
+            "60-119": 0.19123667649881773
+          },
+          {
+            "group": "DN|gaba",
+            "30-59": 0.1717522861753631,
+            "15-29": 0.038461538461538464,
+            "120+": 0.5317316557451464,
+            "60-119": 0.26409429634520665
+          },
+          {
+            "group": "DN|glutamate",
+            "30-59": 0.0,
+            "15-29": 0.15277777777777776,
+            "120+": null,
+            "60-119": 0.0
+          },
+          {
+            "group": "VNC_intrinsic|acetylcholine",
+            "30-59": 0.09001374186111238,
+            "15-29": 0.09612405550425698,
+            "120+": 0.07001863124762292,
+            "60-119": 0.11003528353902181
+          },
+          {
+            "group": "VNC_intrinsic|gaba",
+            "30-59": 0.11862497281893035,
+            "15-29": 0.11300361184947381,
+            "120+": 0.06689711981325941,
+            "60-119": 0.12646204261487967
+          },
+          {
+            "group": "VNC_intrinsic|glutamate",
+            "30-59": 0.07732093598622074,
+            "15-29": 0.05026747524431061,
+            "120+": 0.06424657519067542,
+            "60-119": 0.057160578002048254
+          }
+        ],
+        "p_dn_gaba_vs_dn_ach": 4.269221175513723e-16,
+        "p_dn_gaba_vs_vnc_gaba": 9.839857664410718e-27
+      }
+    },
+    "cluster_and_spatial_audit": {
+      "MANC_per_type": {
+        "per_type_summary": {
+          "DN|acetylcholine": {
+            "n_unique_types": 71,
+            "n_unique_neurons": 133,
+            "n_joint_instances": 301,
+            "type_mean_co_idx_ci95": [
+              0.09408764699194785,
+              0.05768856350511934,
+              0.1331838350686551
+            ],
+            "type_weighted_co_idx_mean": 0.08870971116949908,
+            "type_mean_hits_both": 0.1509585289514867,
+            "n_types_max_joint_ge60": 34,
+            "ge60_type_mean_co_idx_ci95": [
+              0.12269012306457515,
+              0.07063088950242159,
+              0.18072890092745195
+            ]
+          },
+          "DN|gaba": {
+            "n_unique_types": 17,
+            "n_unique_neurons": 29,
+            "n_joint_instances": 143,
+            "type_mean_co_idx_ci95": [
+              0.20606442144010786,
+              0.09307530558705403,
+              0.32587348991643467
+            ],
+            "type_weighted_co_idx_mean": 0.2227202180284625,
+            "type_mean_hits_both": 0.36004901960784313,
+            "n_types_max_joint_ge60": 8,
+            "ge60_type_mean_co_idx_ci95": [
+              0.3922519749253086,
+              0.20753327867346846,
+              0.5354474128330791
+            ]
+          },
+          "DN|glutamate": {
+            "n_unique_types": 9,
+            "n_unique_neurons": 10,
+            "n_joint_instances": 11,
+            "type_mean_co_idx_ci95": [
+              0.05555555555555555,
+              0.0,
+              0.16666666666666666
+            ],
+            "type_weighted_co_idx_mean": 0.05555555555555555,
+            "type_mean_hits_both": 0.1111111111111111,
+            "n_types_max_joint_ge60": 1,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "VNC_intrinsic|acetylcholine": {
+            "n_unique_types": 330,
+            "n_unique_neurons": 1758,
+            "n_joint_instances": 2821,
+            "type_mean_co_idx_ci95": [
+              0.0899655570149446,
+              0.07459232253793638,
+              0.1073400135690128
+            ],
+            "type_weighted_co_idx_mean": 0.0858330805028082,
+            "type_mean_hits_both": 0.17304574197883932,
+            "n_types_max_joint_ge60": 184,
+            "ge60_type_mean_co_idx_ci95": [
+              0.09500617458559742,
+              0.07656088349795989,
+              0.11398753630667711
+            ]
+          },
+          "VNC_intrinsic|gaba": {
+            "n_unique_types": 146,
+            "n_unique_neurons": 719,
+            "n_joint_instances": 1077,
+            "type_mean_co_idx_ci95": [
+              0.08210591856428186,
+              0.06019680090350141,
+              0.1060591730900911
+            ],
+            "type_weighted_co_idx_mean": 0.07625590136403429,
+            "type_mean_hits_both": 0.1811058679900201,
+            "n_types_max_joint_ge60": 85,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0756145747045647,
+              0.053931793325881244,
+              0.1012684291504518
+            ]
+          },
+          "VNC_intrinsic|glutamate": {
+            "n_unique_types": 153,
+            "n_unique_neurons": 726,
+            "n_joint_instances": 993,
+            "type_mean_co_idx_ci95": [
+              0.07775336170495915,
+              0.05544083764949663,
+              0.10233700014083465
+            ],
+            "type_weighted_co_idx_mean": 0.07741534260224113,
+            "type_mean_hits_both": 0.15605877928203,
+            "n_types_max_joint_ge60": 98,
+            "ge60_type_mean_co_idx_ci95": [
+              0.07031856334295919,
+              0.04821188043984845,
+              0.09721869266402122
+            ]
+          }
+        },
+        "high_weight_types_ge60": {},
+        "all_dn_gaba_types": [
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl046",
+            "n_neurons": 2,
+            "total_joint_instances": 19,
+            "mean_motor_syn": 1653.5,
+            "max_joint_syn": 535.0,
+            "type_hits_both": 0.85,
+            "type_co_idx": 0.4466069208041949,
+            "type_weighted_co_idx": 0.5240321825033099
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl080",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 1650.5,
+            "max_joint_syn": 476.0,
+            "type_hits_both": 1.0,
+            "type_co_idx": 0.5408842066312405,
+            "type_weighted_co_idx": 0.552697537299212
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl041",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 645.5,
+            "max_joint_syn": 232.0,
+            "type_hits_both": 0.8333333333333333,
+            "type_co_idx": 0.5282559771532749,
+            "type_weighted_co_idx": 0.5631146763100192
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl040",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 1616.0,
+            "max_joint_syn": 513.0,
+            "type_hits_both": 0.9444444444444444,
+            "type_co_idx": 0.5028866720572511,
+            "type_weighted_co_idx": 0.5826209867402571
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl055",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 2715.0,
+            "max_joint_syn": 781.0,
+            "type_hits_both": 0.9444444444444444,
+            "type_co_idx": 0.5649445650975753,
+            "type_weighted_co_idx": 0.630287587631368
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl048",
+            "n_neurons": 2,
+            "total_joint_instances": 17,
+            "mean_motor_syn": 878.5,
+            "max_joint_syn": 283.0,
+            "type_hits_both": 0.8819444444444444,
+            "type_co_idx": 0.5544374576589318,
+            "type_weighted_co_idx": 0.5811097836187442
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl104",
+            "n_neurons": 2,
+            "total_joint_instances": 8,
+            "mean_motor_syn": 117.5,
+            "max_joint_syn": 58.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg31",
+            "n_neurons": 2,
+            "total_joint_instances": 7,
+            "mean_motor_syn": 321.5,
+            "max_joint_syn": 264.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg38",
+            "n_neurons": 2,
+            "total_joint_instances": 6,
+            "mean_motor_syn": 101.5,
+            "max_joint_syn": 59.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl127",
+            "n_neurons": 2,
+            "total_joint_instances": 4,
+            "mean_motor_syn": 47.5,
+            "max_joint_syn": 36.0,
+            "type_hits_both": 0.16666666666666666,
+            "type_co_idx": 0.07936507936507936,
+            "type_weighted_co_idx": 0.06666666666666667
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNfl007",
+            "n_neurons": 1,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 141.0,
+            "max_joint_syn": 91.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxn067",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 29.5,
+            "max_joint_syn": 31.0,
+            "type_hits_both": 0.5,
+            "type_co_idx": 0.2857142857142857,
+            "type_weighted_co_idx": 0.2857142857142857
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl126",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 33.5,
+            "max_joint_syn": 47.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg37",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 33.0,
+            "max_joint_syn": 33.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl045",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 21.0,
+            "max_joint_syn": 21.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNnt003",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 23.0,
+            "max_joint_syn": 23.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNfl032",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 49.0,
+            "max_joint_syn": 49.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          }
+        ],
+        "p_per_type_dn_gaba_vs_dn_ach": 0.04948056993409368,
+        "p_per_type_dn_gaba_vs_vnc_gaba": 0.150470015928014,
+        "p_ge60_type_dn_gaba_vs_dn_ach": 0.003759716681305008,
+        "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.0030111812059774516
+      },
+      "MaleCNS_per_type": {
+        "per_type_summary": {
+          "DN|acetylcholine": {
+            "n_unique_types": 74,
+            "n_unique_neurons": 140,
+            "n_joint_instances": 357,
+            "type_mean_co_idx_ci95": [
+              0.08844651782893462,
+              0.05249449953309909,
+              0.12798600738409485
+            ],
+            "type_weighted_co_idx_mean": 0.09054725519493455,
+            "type_mean_hits_both": 0.16882775632775632,
+            "n_types_max_joint_ge60": 45,
+            "ge60_type_mean_co_idx_ci95": [
+              0.12774716080347498,
+              0.0785423179014913,
+              0.18283586879896757
+            ]
+          },
+          "DN|gaba": {
+            "n_unique_types": 16,
+            "n_unique_neurons": 29,
+            "n_joint_instances": 144,
+            "type_mean_co_idx_ci95": [
+              0.21387508706842828,
+              0.09963707024345812,
+              0.3312964703332585
+            ],
+            "type_weighted_co_idx_mean": 0.2073048102328241,
+            "type_mean_hits_both": 0.401238952020202,
+            "n_types_max_joint_ge60": 10,
+            "ge60_type_mean_co_idx_ci95": [
+              0.3172001393094853,
+              0.15882621237165362,
+              0.4677513013183473
+            ]
+          },
+          "DN|glutamate": {
+            "n_unique_types": 8,
+            "n_unique_neurons": 12,
+            "n_joint_instances": 19,
+            "type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "type_weighted_co_idx_mean": 0.0,
+            "type_mean_hits_both": 0.0,
+            "n_types_max_joint_ge60": 3,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "VNC_intrinsic|acetylcholine": {
+            "n_unique_types": 435,
+            "n_unique_neurons": 1935,
+            "n_joint_instances": 3272,
+            "type_mean_co_idx_ci95": [
+              0.07693211648054772,
+              0.06441490100215644,
+              0.09011254617353631
+            ],
+            "type_weighted_co_idx_mean": 0.0708166747994088,
+            "type_mean_hits_both": 0.1628621660897628,
+            "n_types_max_joint_ge60": 278,
+            "ge60_type_mean_co_idx_ci95": [
+              0.09130456003871287,
+              0.077057316303135,
+              0.10625143075057558
+            ]
+          },
+          "VNC_intrinsic|gaba": {
+            "n_unique_types": 189,
+            "n_unique_neurons": 720,
+            "n_joint_instances": 1136,
+            "type_mean_co_idx_ci95": [
+              0.058974600662982754,
+              0.041792138775669216,
+              0.07796513369302686
+            ],
+            "type_weighted_co_idx_mean": 0.055883630251751186,
+            "type_mean_hits_both": 0.11520246361516202,
+            "n_types_max_joint_ge60": 106,
+            "ge60_type_mean_co_idx_ci95": [
+              0.06061792449570408,
+              0.042445617084219796,
+              0.08107696529995695
+            ]
+          },
+          "VNC_intrinsic|glutamate": {
+            "n_unique_types": 174,
+            "n_unique_neurons": 703,
+            "n_joint_instances": 928,
+            "type_mean_co_idx_ci95": [
+              0.05435251891561187,
+              0.034233176923770044,
+              0.0758712854168538
+            ],
+            "type_weighted_co_idx_mean": 0.05190876708215256,
+            "type_mean_hits_both": 0.10785706683695188,
+            "n_types_max_joint_ge60": 101,
+            "ge60_type_mean_co_idx_ci95": [
+              0.05251964632154584,
+              0.03476918419761734,
+              0.07299267661384158
+            ]
+          }
+        },
+        "high_weight_types_ge60": {},
+        "all_dn_gaba_types": [
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg93",
+            "n_neurons": 2,
+            "total_joint_instances": 20,
+            "mean_motor_syn": 1388.0,
+            "max_joint_syn": 342.0,
+            "type_hits_both": 0.898989898989899,
+            "type_co_idx": 0.5058743761345962,
+            "type_weighted_co_idx": 0.5783440741268829
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg74_b",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 1243.0,
+            "max_joint_syn": 311.0,
+            "type_hits_both": 0.8888888888888888,
+            "type_co_idx": 0.563030294817912,
+            "type_weighted_co_idx": 0.5388899644085717
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg108",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 1150.0,
+            "max_joint_syn": 331.0,
+            "type_hits_both": 1.0,
+            "type_co_idx": 0.5469587319539253,
+            "type_weighted_co_idx": 0.5140711015074343
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge079",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 2344.5,
+            "max_joint_syn": 592.0,
+            "type_hits_both": 1.0,
+            "type_co_idx": 0.5709498962533615,
+            "type_weighted_co_idx": 0.5118493768038093
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg105",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 3286.0,
+            "max_joint_syn": 692.0,
+            "type_hits_both": 0.9444444444444444,
+            "type_co_idx": 0.4765093682977402,
+            "type_weighted_co_idx": 0.49236529876580803
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg74_a",
+            "n_neurons": 2,
+            "total_joint_instances": 14,
+            "mean_motor_syn": 994.5,
+            "max_joint_syn": 375.0,
+            "type_hits_both": 0.7708333333333333,
+            "type_co_idx": 0.40743340957345314,
+            "type_weighted_co_idx": 0.41920973790618254
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge067",
+            "n_neurons": 2,
+            "total_joint_instances": 10,
+            "mean_motor_syn": 241.5,
+            "max_joint_syn": 176.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg31",
+            "n_neurons": 2,
+            "total_joint_instances": 8,
+            "mean_motor_syn": 549.0,
+            "max_joint_syn": 305.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg37",
+            "n_neurons": 2,
+            "total_joint_instances": 5,
+            "mean_motor_syn": 268.0,
+            "max_joint_syn": 160.0,
+            "type_hits_both": 0.6666666666666666,
+            "type_co_idx": 0.10124531606386444,
+            "type_weighted_co_idx": 0.11580594679186228
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge051",
+            "n_neurons": 2,
+            "total_joint_instances": 3,
+            "mean_motor_syn": 42.0,
+            "max_joint_syn": 40.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge043",
+            "n_neurons": 1,
+            "total_joint_instances": 3,
+            "mean_motor_syn": 86.0,
+            "max_joint_syn": 45.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg38",
+            "n_neurons": 2,
+            "total_joint_instances": 3,
+            "mean_motor_syn": 55.5,
+            "max_joint_syn": 58.0,
+            "type_hits_both": 0.25,
+            "type_co_idx": 0.25,
+            "type_weighted_co_idx": 0.14634146341463414
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg90",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 26.5,
+            "max_joint_syn": 37.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge063",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 16.0,
+            "max_joint_syn": 17.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg34",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 66.0,
+            "max_joint_syn": 66.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg81",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 21.0,
+            "max_joint_syn": 21.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          }
+        ],
+        "p_per_type_dn_gaba_vs_dn_ach": 0.03976920997914052,
+        "p_per_type_dn_gaba_vs_vnc_gaba": 0.02284312197704059,
+        "p_ge60_type_dn_gaba_vs_dn_ach": 0.02243939327001827,
+        "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.004081311007091959
+      },
+      "BANC_per_type": {
+        "per_type_summary": {
+          "DN|acetylcholine": {
+            "n_unique_types": 65,
+            "n_unique_neurons": 112,
+            "n_joint_instances": 288,
+            "type_mean_co_idx_ci95": [
+              0.08622789092929933,
+              0.049228975352872476,
+              0.1254167801951238
+            ],
+            "type_weighted_co_idx_mean": 0.0941935693124032,
+            "type_mean_hits_both": 0.16156593406593406,
+            "n_types_max_joint_ge60": 28,
+            "ge60_type_mean_co_idx_ci95": [
+              0.12316667641349163,
+              0.06567686915355196,
+              0.18985201188413123
+            ]
+          },
+          "DN|gaba": {
+            "n_unique_types": 14,
+            "n_unique_neurons": 21,
+            "n_joint_instances": 105,
+            "type_mean_co_idx_ci95": [
+              0.2068454554259487,
+              0.08417692326646006,
+              0.3367163827795686
+            ],
+            "type_weighted_co_idx_mean": 0.2261700748829051,
+            "type_mean_hits_both": 0.3699404761904762,
+            "n_types_max_joint_ge60": 8,
+            "ge60_type_mean_co_idx_ci95": [
+              0.3619795469954102,
+              0.20804539250193704,
+              0.509330386879195
+            ]
+          },
+          "DN|glutamate": {
+            "n_unique_types": 5,
+            "n_unique_neurons": 8,
+            "n_joint_instances": 14,
+            "type_mean_co_idx_ci95": [
+              0.09166666666666666,
+              0.0,
+              0.275
+            ],
+            "type_weighted_co_idx_mean": 0.09166666666666666,
+            "type_mean_hits_both": 0.1,
+            "n_types_max_joint_ge60": 1,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "VNC_intrinsic|acetylcholine": {
+            "n_unique_types": 436,
+            "n_unique_neurons": 1757,
+            "n_joint_instances": 2731,
+            "type_mean_co_idx_ci95": [
+              0.07821612228483416,
+              0.06602756721801992,
+              0.09089170816283405
+            ],
+            "type_weighted_co_idx_mean": 0.07395671508247458,
+            "type_mean_hits_both": 0.15959887569080164,
+            "n_types_max_joint_ge60": 261,
+            "ge60_type_mean_co_idx_ci95": [
+              0.08958626821111952,
+              0.07508986224775042,
+              0.10534214612994382
+            ]
+          },
+          "VNC_intrinsic|gaba": {
+            "n_unique_types": 215,
+            "n_unique_neurons": 787,
+            "n_joint_instances": 1219,
+            "type_mean_co_idx_ci95": [
+              0.08986455760667954,
+              0.06939664868679576,
+              0.11247619675693632
+            ],
+            "type_weighted_co_idx_mean": 0.08141106515249548,
+            "type_mean_hits_both": 0.1704635900275435,
+            "n_types_max_joint_ge60": 121,
+            "ge60_type_mean_co_idx_ci95": [
+              0.08785255940672657,
+              0.06786998696799738,
+              0.11039437908635942
+            ]
+          },
+          "VNC_intrinsic|glutamate": {
+            "n_unique_types": 168,
+            "n_unique_neurons": 648,
+            "n_joint_instances": 844,
+            "type_mean_co_idx_ci95": [
+              0.04159542625929322,
+              0.026728088396835152,
+              0.05880671660261611
+            ],
+            "type_weighted_co_idx_mean": 0.03997732238518646,
+            "type_mean_hits_both": 0.09502914413628699,
+            "n_types_max_joint_ge60": 97,
+            "ge60_type_mean_co_idx_ci95": [
+              0.05079950404567243,
+              0.031288474700599686,
+              0.0719972077586874
+            ]
+          }
+        },
+        "high_weight_types_ge60": {},
+        "all_dn_gaba_types": [
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg93",
+            "n_neurons": 2,
+            "total_joint_instances": 18,
+            "mean_motor_syn": 1710.5,
+            "max_joint_syn": 389.0,
+            "type_hits_both": 0.8888888888888888,
+            "type_co_idx": 0.5392739738180594,
+            "type_weighted_co_idx": 0.5730495795284527
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg74_a",
+            "n_neurons": 2,
+            "total_joint_instances": 17,
+            "mean_motor_syn": 759.5,
+            "max_joint_syn": 185.0,
+            "type_hits_both": 0.6458333333333333,
+            "type_co_idx": 0.3055490267567944,
+            "type_weighted_co_idx": 0.3973503362994527
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge079",
+            "n_neurons": 2,
+            "total_joint_instances": 17,
+            "mean_motor_syn": 2802.0,
+            "max_joint_syn": 641.0,
+            "type_hits_both": 0.8333333333333333,
+            "type_co_idx": 0.4541098796294071,
+            "type_weighted_co_idx": 0.5537829525015698
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg108",
+            "n_neurons": 2,
+            "total_joint_instances": 17,
+            "mean_motor_syn": 1302.5,
+            "max_joint_syn": 338.0,
+            "type_hits_both": 0.8333333333333333,
+            "type_co_idx": 0.4646090178954107,
+            "type_weighted_co_idx": 0.5047598749644786
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg74_b",
+            "n_neurons": 1,
+            "total_joint_instances": 9,
+            "mean_motor_syn": 2271.0,
+            "max_joint_syn": 351.0,
+            "type_hits_both": 0.7777777777777778,
+            "type_co_idx": 0.299207347927046,
+            "type_weighted_co_idx": 0.309114927344782
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg105",
+            "n_neurons": 1,
+            "total_joint_instances": 8,
+            "mean_motor_syn": 3671.0,
+            "max_joint_syn": 711.0,
+            "type_hits_both": 1.0,
+            "type_co_idx": 0.733087129936564,
+            "type_weighted_co_idx": 0.7709071097793517
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge067",
+            "n_neurons": 1,
+            "total_joint_instances": 5,
+            "mean_motor_syn": 149.0,
+            "max_joint_syn": 36.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg31",
+            "n_neurons": 1,
+            "total_joint_instances": 5,
+            "mean_motor_syn": 209.0,
+            "max_joint_syn": 81.0,
+            "type_hits_both": 0.2,
+            "type_co_idx": 0.1,
+            "type_weighted_co_idx": 0.05741626794258373
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg38",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 19.0,
+            "max_joint_syn": 21.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge051",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 74.0,
+            "max_joint_syn": 94.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge146",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 26.0,
+            "max_joint_syn": 27.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge043",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 43.0,
+            "max_joint_syn": 43.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge063",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 17.0,
+            "max_joint_syn": 17.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg90",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 26.0,
+            "max_joint_syn": 26.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          }
+        ],
+        "p_per_type_dn_gaba_vs_dn_ach": 0.04703428433146041,
+        "p_per_type_dn_gaba_vs_vnc_gaba": 0.09437499812877209,
+        "p_ge60_type_dn_gaba_vs_dn_ach": 0.004836304001826604,
+        "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.0006188447375837773
+      },
+      "FANC_per_type": {
+        "per_type_summary": {
+          "DN|acetylcholine": {
+            "n_unique_types": 82,
+            "n_unique_neurons": 169,
+            "n_joint_instances": 396,
+            "type_mean_co_idx_ci95": [
+              0.09020561041018368,
+              0.052524491227859085,
+              0.1303693925703762
+            ],
+            "type_weighted_co_idx_mean": 0.08951142349820142,
+            "type_mean_hits_both": 0.1698703058459156,
+            "n_types_max_joint_ge60": 39,
+            "ge60_type_mean_co_idx_ci95": [
+              0.11675110699640416,
+              0.06617797505049025,
+              0.17400964815522588
+            ]
+          },
+          "DN|gaba": {
+            "n_unique_types": 13,
+            "n_unique_neurons": 21,
+            "n_joint_instances": 71,
+            "type_mean_co_idx_ci95": [
+              0.10669006149876904,
+              0.0,
+              0.27340233747264825
+            ],
+            "type_weighted_co_idx_mean": 0.10431613975643947,
+            "type_mean_hits_both": 0.15,
+            "n_types_max_joint_ge60": 5,
+            "ge60_type_mean_co_idx_ci95": [
+              0.2773941598967995,
+              0.0,
+              0.5895096751673724
+            ]
+          },
+          "DN|glutamate": {
+            "n_unique_types": 4,
+            "n_unique_neurons": 7,
+            "n_joint_instances": 14,
+            "type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "type_weighted_co_idx_mean": 0.0,
+            "type_mean_hits_both": 0.0,
+            "n_types_max_joint_ge60": 1,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "VNC_intrinsic|acetylcholine": {
+            "n_unique_types": 1152,
+            "n_unique_neurons": 1395,
+            "n_joint_instances": 2434,
+            "type_mean_co_idx_ci95": [
+              0.07851980014188806,
+              0.06882670647566873,
+              0.08867771190570892
+            ],
+            "type_weighted_co_idx_mean": 0.07318281104439214,
+            "type_mean_hits_both": 0.15283469303651595,
+            "n_types_max_joint_ge60": 586,
+            "ge60_type_mean_co_idx_ci95": [
+              0.0942462810345915,
+              0.08021321189313804,
+              0.1083017665749994
+            ]
+          },
+          "VNC_intrinsic|gaba": {
+            "n_unique_types": 437,
+            "n_unique_neurons": 584,
+            "n_joint_instances": 910,
+            "type_mean_co_idx_ci95": [
+              0.07454319358660155,
+              0.06028037216102689,
+              0.08902666995436719
+            ],
+            "type_weighted_co_idx_mean": 0.06820829249142976,
+            "type_mean_hits_both": 0.15303385274781156,
+            "n_types_max_joint_ge60": 233,
+            "ge60_type_mean_co_idx_ci95": [
+              0.10226460796485175,
+              0.08166448959113541,
+              0.12379853631684949
+            ]
+          },
+          "VNC_intrinsic|glutamate": {
+            "n_unique_types": 374,
+            "n_unique_neurons": 445,
+            "n_joint_instances": 636,
+            "type_mean_co_idx_ci95": [
+              0.06525856525382785,
+              0.04979457119933766,
+              0.08240672129671997
+            ],
+            "type_weighted_co_idx_mean": 0.060430652960182095,
+            "type_mean_hits_both": 0.14347890671420083,
+            "n_types_max_joint_ge60": 180,
+            "ge60_type_mean_co_idx_ci95": [
+              0.08153183938821235,
+              0.05837158804963602,
+              0.1055598705508339
+            ]
+          }
+        },
+        "high_weight_types_ge60": {},
+        "all_dn_gaba_types": [
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg93",
+            "n_neurons": 2,
+            "total_joint_instances": 19,
+            "mean_motor_syn": 1915.0,
+            "max_joint_syn": 359.0,
+            "type_hits_both": 0.95,
+            "type_co_idx": 0.6066820113075653,
+            "type_weighted_co_idx": 0.6066068000707567
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl080",
+            "n_neurons": 2,
+            "total_joint_instances": 17,
+            "mean_motor_syn": 3354.0,
+            "max_joint_syn": 822.0,
+            "type_hits_both": 1.0,
+            "type_co_idx": 0.7802887881764322,
+            "type_weighted_co_idx": 0.7495030167629564
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl104",
+            "n_neurons": 2,
+            "total_joint_instances": 7,
+            "mean_motor_syn": 130.5,
+            "max_joint_syn": 58.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg31",
+            "n_neurons": 2,
+            "total_joint_instances": 6,
+            "mean_motor_syn": 120.5,
+            "max_joint_syn": 61.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg69",
+            "n_neurons": 2,
+            "total_joint_instances": 5,
+            "mean_motor_syn": 234.0,
+            "max_joint_syn": 168.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNge051",
+            "n_neurons": 2,
+            "total_joint_instances": 4,
+            "mean_motor_syn": 248.0,
+            "max_joint_syn": 156.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg37",
+            "n_neurons": 2,
+            "total_joint_instances": 4,
+            "mean_motor_syn": 74.5,
+            "max_joint_syn": 53.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg34",
+            "n_neurons": 1,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 89.0,
+            "max_joint_syn": 52.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNfl032",
+            "n_neurons": 2,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 30.0,
+            "max_joint_syn": 36.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg64",
+            "n_neurons": 1,
+            "total_joint_instances": 2,
+            "mean_motor_syn": 38.0,
+            "max_joint_syn": 23.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNg49",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 39.0,
+            "max_joint_syn": 39.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxl127",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 25.0,
+            "max_joint_syn": 25.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          },
+          {
+            "group": "DN|gaba",
+            "ctype": "DNxn146",
+            "n_neurons": 1,
+            "total_joint_instances": 1,
+            "mean_motor_syn": 18.0,
+            "max_joint_syn": 18.0,
+            "type_hits_both": 0.0,
+            "type_co_idx": 0.0,
+            "type_weighted_co_idx": 0.0
+          }
+        ],
+        "p_per_type_dn_gaba_vs_dn_ach": 0.830537327552526,
+        "p_per_type_dn_gaba_vs_vnc_gaba": 0.7345516086903741,
+        "p_ge60_type_dn_gaba_vs_dn_ach": 0.4223709476982387,
+        "p_ge60_type_dn_gaba_vs_vnc_gaba": 0.2629185728489467
+      },
+      "intermingling_3d": {
+        "n_joint_neuromeres": 18,
+        "median_nearest_antagonist_cleft_um": 3.831795150299216,
+        "mean_frac_within_3um": 0.38643413247997777,
+        "mean_frac_within_5um": 0.6549089833853031
+      },
+      "spatial_null_ge60": [
+        {
+          "group": "DN|acetylcholine",
+          "n_hw_instances": 70,
+          "mean_co_index": 0.16965200128009172,
+          "median_80pct_arbor_vol_um3": 65251.69881805673,
+          "median_p10_dist_to_minor_antagonist_um": 1.2298020324535393,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.4943641049173306
+        },
+        {
+          "group": "DN|gaba",
+          "n_hw_instances": 83,
+          "mean_co_index": 0.5028591904316162,
+          "median_80pct_arbor_vol_um3": 82609.32206591999,
+          "median_p10_dist_to_minor_antagonist_um": 0.0,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.6306310272818595
+        },
+        {
+          "group": "DN|glutamate",
+          "n_hw_instances": 2,
+          "mean_co_index": 0.0,
+          "median_80pct_arbor_vol_um3": 38603.65031891202,
+          "median_p10_dist_to_minor_antagonist_um": 2.857581780048269,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.1323529411764706
+        },
+        {
+          "group": "VNC_intrinsic|acetylcholine",
+          "n_hw_instances": 1028,
+          "mean_co_index": 0.1017155324782405,
+          "median_80pct_arbor_vol_um3": 57709.31541057532,
+          "median_p10_dist_to_minor_antagonist_um": 1.3422027911587673,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.48571668175207633
+        },
+        {
+          "group": "VNC_intrinsic|gaba",
+          "n_hw_instances": 500,
+          "mean_co_index": 0.08143846740390183,
+          "median_80pct_arbor_vol_um3": 45285.66381666298,
+          "median_p10_dist_to_minor_antagonist_um": 1.4294556382325616,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.46475683194728595
+        },
+        {
+          "group": "VNC_intrinsic|glutamate",
+          "n_hw_instances": 399,
+          "mean_co_index": 0.0751552632717229,
+          "median_80pct_arbor_vol_um3": 53321.019310079995,
+          "median_p10_dist_to_minor_antagonist_um": 1.488004801760204,
+          "mean_frac_boutons_within_3um_of_minor_pool": 0.45209465910288826
+        }
+      ]
+    },
+    "clamp_9joint_matrix_manc": [
+      {
+        "manc_type": "DNxl055",
+        "label": "DNg105",
+        "joints": {
+          "T1_Coxa": 0.407,
+          "T1_Trochanter": 0.772,
+          "T1_Tibia": 0.613,
+          "T2_Coxa": 0.264,
+          "T2_Trochanter": 0.331,
+          "T2_Tibia": 0.867,
+          "T3_Coxa": 0.694,
+          "T3_Trochanter": 0.381,
+          "T3_Tibia": 0.756
+        }
+      },
+      {
+        "manc_type": "DNxl080",
+        "label": "DNge079",
+        "joints": {
+          "T1_Coxa": 0.338,
+          "T1_Trochanter": 0.57,
+          "T1_Tibia": 0.84,
+          "T2_Coxa": 0.265,
+          "T2_Trochanter": 0.191,
+          "T2_Tibia": 0.818,
+          "T3_Coxa": 0.577,
+          "T3_Trochanter": 0.482,
+          "T3_Tibia": 0.786
+        }
+      },
+      {
+        "manc_type": "DNxl048",
+        "label": "DNg108 (halt)",
+        "joints": {
+          "T1_Coxa": 0.57,
+          "T1_Trochanter": 0.775,
+          "T1_Tibia": 0.595,
+          "T2_Coxa": 0.348,
+          "T2_Trochanter": 0.365,
+          "T2_Tibia": 0.234,
+          "T3_Coxa": 0.748,
+          "T3_Trochanter": 0.446,
+          "T3_Tibia": 0.714
+        }
+      },
+      {
+        "manc_type": "DNxl046",
+        "label": "DNg93 / oval (Gad1+, halt)",
+        "joints": {
+          "T1_Coxa": 0.479,
+          "T1_Trochanter": 0.517,
+          "T1_Tibia": 0.492,
+          "T2_Coxa": 0.489,
+          "T2_Trochanter": 0.135,
+          "T2_Tibia": 0.417,
+          "T3_Coxa": 0.242,
+          "T3_Trochanter": 0.381,
+          "T3_Tibia": 0.728
+        }
+      },
+      {
+        "manc_type": "DNxl040",
+        "label": "DNg74a / web (rest)",
+        "joints": {
+          "T1_Coxa": 0.616,
+          "T1_Trochanter": 0.074,
+          "T1_Tibia": 0.698,
+          "T2_Coxa": 0.213,
+          "T2_Trochanter": 0.3,
+          "T2_Tibia": 0.618,
+          "T3_Coxa": 0.448,
+          "T3_Trochanter": 0.673,
+          "T3_Tibia": 0.886
+        }
+      },
+      {
+        "manc_type": "DNxl041",
+        "label": "DNg74b / web (rest, halt)",
+        "joints": {
+          "T1_Coxa": 0.881,
+          "T1_Trochanter": 0.504,
+          "T1_Tibia": 0.931,
+          "T2_Coxa": 0.0,
+          "T2_Trochanter": 0.733,
+          "T2_Tibia": 0.454,
+          "T3_Coxa": 0.49,
+          "T3_Trochanter": 0.153,
+          "T3_Tibia": 0.607
+        }
+      }
+    ],
+    "volume_matched_bins_manc": [
+      {
+        "group": "VNC_intrinsic|gaba",
+        "vbin": "<45k",
+        "n": 248,
+        "mean_co": 0.07381200069146886
+      },
+      {
+        "group": "DN|acetylcholine",
+        "vbin": "<45k",
+        "n": 26,
+        "mean_co": 0.10670649149821913
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "vbin": "<45k",
+        "n": 391,
+        "mean_co": 0.11452440354219469
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "vbin": "85k+",
+        "n": 113,
+        "mean_co": 0.11185877149424753
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "vbin": "85k+",
+        "n": 331,
+        "mean_co": 0.10690369121583924
+      },
+      {
+        "group": "DN|gaba",
+        "vbin": "85k+",
+        "n": 41,
+        "mean_co": 0.46559959697365993
+      },
+      {
+        "group": "VNC_intrinsic|gaba",
+        "vbin": "45k-85k",
+        "n": 139,
+        "mean_co": 0.07031522555119905
+      },
+      {
+        "group": "VNC_intrinsic|acetylcholine",
+        "vbin": "45k-85k",
+        "n": 306,
+        "mean_co": 0.0797366137587919
+      },
+      {
+        "group": "DN|acetylcholine",
+        "vbin": "45k-85k",
+        "n": 21,
+        "mean_co": 0.1150305991809675
+      },
+      {
+        "group": "DN|acetylcholine",
+        "vbin": "85k+",
+        "n": 23,
+        "mean_co": 0.29067950990662633
+      },
+      {
+        "group": "DN|gaba",
+        "vbin": "<45k",
+        "n": 29,
+        "mean_co": 0.5628656978088158
+      },
+      {
+        "group": "DN|gaba",
+        "vbin": "45k-85k",
+        "n": 13,
+        "mean_co": 0.48650954564987925
+      }
+    ],
+    "em_slice_t1_tibia": {
+      "z_center_um": 465.0,
+      "slab_thickness_um": 20.0,
+      "x_bounds": [
+        90.2,
+        139.2
+      ],
+      "y_bounds": [
+        246.6,
+        297.4
+      ],
+      "dn_bodyId": 10086,
+      "dn_type": "DNg105 (DNxl055)",
+      "local_gaba_bodyId": 101684,
+      "local_gaba_type": "IN13B004",
+      "bg_flex_dendrite": [
+        [
+          126.04,
+          272.37
+        ],
+        [
+          120.35,
+          272.31
+        ],
+        [
+          100.21,
+          270.7
+        ],
+        [
+          98.77,
+          271.56
+        ],
+        [
+          121.99,
+          272.3
+        ],
+        [
+          105.87,
+          272.41
+        ],
+        [
+          90.51,
+          278.76
+        ],
+        [
+          107.31,
+          275.18
+        ],
+        [
+          104.24,
+          274.51
+        ],
+        [
+          122.26,
+          275.74
+        ],
+        [
+          97.16,
+          282.88
+        ],
+        [
+          128.18,
+          273.7
+        ],
+        [
+          106.45,
+          274.09
+        ],
+        [
+          103.68,
+          274.14
+        ],
+        [
+          119.3,
+          274.02
+        ],
+        [
+          123.61,
+          287.12
+        ],
+        [
+          108.94,
+          293.53
+        ],
+        [
+          111.72,
+          294.25
+        ],
+        [
+          105.13,
+          268.04
+        ],
+        [
+          104.71,
+          267.17
+        ],
+        [
+          112.54,
+          267.91
+        ],
+        [
+          100.94,
+          280.86
+        ],
+        [
+          105.78,
+          268.31
+        ],
+        [
+          109.46,
+          268.95
+        ],
+        [
+          92.68,
+          269.42
+        ],
+        [
+          100.49,
+          269.72
+        ],
+        [
+          109.7,
+          269.85
+        ],
+        [
+          93.14,
+          269.74
+        ],
+        [
+          97.26,
+          270.19
+        ],
+        [
+          97.74,
+          281.04
+        ],
+        [
+          101.02,
+          281.27
+        ],
+        [
+          93.37,
+          285.02
+        ],
+        [
+          107.28,
+          284.98
+        ],
+        [
+          102.67,
+          271.98
+        ],
+        [
+          118.56,
+          270.65
+        ],
+        [
+          125.05,
+          271.54
+        ],
+        [
+          122.55,
+          272.88
+        ],
+        [
+          119.97,
+          272.7
+        ],
+        [
+          122.64,
+          273.08
+        ],
+        [
+          119.83,
+          274.1
+        ],
+        [
+          94.1,
+          284.08
+        ],
+        [
+          93.83,
+          283.72
+        ],
+        [
+          105.85,
+          274.83
+        ],
+        [
+          91.65,
+          274.8
+        ],
+        [
+          119.14,
+          275.0
+        ],
+        [
+          124.42,
+          275.0
+        ],
+        [
+          99.19,
+          293.41
+        ],
+        [
+          112.83,
+          294.96
+        ],
+        [
+          112.82,
+          296.68
+        ],
+        [
+          91.86,
+          254.82
+        ],
+        [
+          112.59,
+          254.34
+        ],
+        [
+          118.7,
+          259.4
+        ],
+        [
+          90.36,
+          266.14
+        ],
+        [
+          115.61,
+          260.74
+        ],
+        [
+          113.47,
+          268.97
+        ],
+        [
+          94.74,
+          269.83
+        ],
+        [
+          109.22,
+          270.35
+        ],
+        [
+          108.55,
+          270.93
+        ],
+        [
+          118.94,
+          271.86
+        ],
+        [
+          109.42,
+          271.59
+        ],
+        [
+          114.13,
+          271.7
+        ],
+        [
+          93.2,
+          271.91
+        ],
+        [
+          125.55,
+          279.27
+        ],
+        [
+          127.11,
+          276.51
+        ],
+        [
+          123.45,
+          276.66
+        ],
+        [
+          128.05,
+          277.66
+        ],
+        [
+          126.11,
+          274.62
+        ],
+        [
+          127.94,
+          276.14
+        ],
+        [
+          124.86,
+          283.08
+        ],
+        [
+          107.54,
+          285.42
+        ],
+        [
+          108.9,
+          285.47
+        ],
+        [
+          131.08,
+          286.11
+        ],
+        [
+          131.92,
+          285.56
+        ],
+        [
+          116.98,
+          273.64
+        ],
+        [
+          121.98,
+          272.87
+        ],
+        [
+          108.23,
+          273.58
+        ],
+        [
+          117.07,
+          295.43
+        ],
+        [
+          114.36,
+          294.86
+        ],
+        [
+          115.32,
+          262.48
+        ],
+        [
+          99.66,
+          280.32
+        ],
+        [
+          125.58,
+          280.14
+        ],
+        [
+          126.86,
+          277.37
+        ],
+        [
+          123.13,
+          276.67
+        ],
+        [
+          123.22,
+          277.89
+        ],
+        [
+          126.58,
+          278.41
+        ],
+        [
+          122.62,
+          276.61
+        ],
+        [
+          120.98,
+          284.14
+        ],
+        [
+          126.83,
+          280.74
+        ],
+        [
+          100.06,
+          280.88
+        ],
+        [
+          126.02,
+          281.1
+        ],
+        [
+          117.28,
+          276.3
+        ],
+        [
+          117.04,
+          275.18
+        ],
+        [
+          127.9,
+          274.69
+        ],
+        [
+          120.56,
+          275.38
+        ],
+        [
+          121.58,
+          275.3
+        ],
+        [
+          92.58,
+          271.2
+        ],
+        [
+          119.09,
+          271.6
+        ],
+        [
+          117.33,
+          271.6
+        ],
+        [
+          107.9,
+          270.9
+        ],
+        [
+          117.2,
+          272.37
+        ],
+        [
+          117.42,
+          272.32
+        ],
+        [
+          118.46,
+          272.4
+        ],
+        [
+          115.23,
+          273.02
+        ],
+        [
+          117.6,
+          273.74
+        ],
+        [
+          112.9,
+          272.54
+        ],
+        [
+          113.41,
+          273.19
+        ],
+        [
+          113.41,
+          273.19
+        ],
+        [
+          120.3,
+          284.95
+        ],
+        [
+          95.35,
+          286.98
+        ],
+        [
+          95.52,
+          288.59
+        ],
+        [
+          98.59,
+          288.63
+        ],
+        [
+          118.09,
+          291.7
+        ],
+        [
+          125.67,
+          259.99
+        ],
+        [
+          120.02,
+          274.77
+        ],
+        [
+          120.5,
+          275.23
+        ],
+        [
+          121.87,
+          275.89
+        ],
+        [
+          128.23,
+          274.64
+        ],
+        [
+          124.26,
+          274.98
+        ],
+        [
+          117.19,
+          264.27
+        ],
+        [
+          115.88,
+          265.45
+        ],
+        [
+          121.17,
+          267.26
+        ],
+        [
+          119.92,
+          268.18
+        ],
+        [
+          119.16,
+          266.46
+        ],
+        [
+          114.18,
+          267.18
+        ],
+        [
+          115.62,
+          273.06
+        ],
+        [
+          115.94,
+          273.94
+        ],
+        [
+          118.98,
+          273.32
+        ],
+        [
+          121.02,
+          273.3
+        ],
+        [
+          121.54,
+          273.3
+        ],
+        [
+          115.52,
+          273.88
+        ],
+        [
+          115.52,
+          273.88
+        ],
+        [
+          122.72,
+          272.92
+        ],
+        [
+          135.21,
+          274.09
+        ],
+        [
+          122.74,
+          279.16
+        ],
+        [
+          115.5,
+          272.33
+        ],
+        [
+          117.31,
+          270.79
+        ],
+        [
+          125.44,
+          278.36
+        ],
+        [
+          130.37,
+          277.61
+        ],
+        [
+          130.1,
+          277.86
+        ],
+        [
+          121.69,
+          282.07
+        ],
+        [
+          120.3,
+          280.71
+        ],
+        [
+          117.97,
+          269.94
+        ],
+        [
+          116.72,
+          269.89
+        ],
+        [
+          118.7,
+          285.74
+        ],
+        [
+          121.43,
+          285.81
+        ],
+        [
+          119.12,
+          286.37
+        ],
+        [
+          97.99,
+          294.77
+        ],
+        [
+          125.22,
+          254.52
+        ],
+        [
+          91.95,
+          258.42
+        ],
+        [
+          119.81,
+          261.9
+        ],
+        [
+          115.78,
+          263.6
+        ],
+        [
+          114.39,
+          271.96
+        ],
+        [
+          118.22,
+          270.71
+        ],
+        [
+          124.62,
+          271.76
+        ],
+        [
+          134.0,
+          272.38
+        ],
+        [
+          115.09,
+          270.9
+        ],
+        [
+          107.58,
+          271.78
+        ],
+        [
+          106.5,
+          272.42
+        ],
+        [
+          120.42,
+          265.71
+        ],
+        [
+          127.26,
+          282.15
+        ],
+        [
+          97.98,
+          283.31
+        ],
+        [
+          127.04,
+          283.78
+        ],
+        [
+          127.44,
+          283.52
+        ],
+        [
+          129.78,
+          284.61
+        ],
+        [
+          118.1,
+          269.74
+        ],
+        [
+          118.1,
+          269.74
+        ],
+        [
+          124.69,
+          269.51
+        ],
+        [
+          118.32,
+          275.58
+        ],
+        [
+          135.99,
+          275.49
+        ],
+        [
+          135.47,
+          276.3
+        ],
+        [
+          118.39,
+          285.88
+        ],
+        [
+          119.59,
+          286.16
+        ],
+        [
+          115.54,
+          273.58
+        ],
+        [
+          126.63,
+          289.13
+        ],
+        [
+          128.22,
+          288.94
+        ],
+        [
+          128.22,
+          290.02
+        ],
+        [
+          130.66,
+          290.09
+        ],
+        [
+          121.5,
+          261.59
+        ],
+        [
+          109.46,
+          271.15
+        ],
+        [
+          110.12,
+          269.76
+        ],
+        [
+          106.5,
+          268.06
+        ],
+        [
+          116.86,
+          274.59
+        ],
+        [
+          125.78,
+          275.07
+        ],
+        [
+          135.92,
+          274.35
+        ],
+        [
+          129.62,
+          278.06
+        ],
+        [
+          101.08,
+          286.08
+        ],
+        [
+          117.73,
+          273.09
+        ],
+        [
+          135.03,
+          282.2
+        ],
+        [
+          137.68,
+          281.72
+        ],
+        [
+          104.5,
+          288.3
+        ],
+        [
+          132.36,
+          289.92
+        ],
+        [
+          104.18,
+          290.71
+        ],
+        [
+          130.33,
+          289.42
+        ],
+        [
+          130.71,
+          289.69
+        ],
+        [
+          113.82,
+          290.55
+        ],
+        [
+          101.4,
+          282.94
+        ],
+        [
+          108.08,
+          283.42
+        ],
+        [
+          114.7,
+          292.47
+        ],
+        [
+          123.62,
+          249.97
+        ],
+        [
+          121.34,
+          258.59
+        ],
+        [
+          123.41,
+          263.4
+        ],
+        [
+          126.05,
+          263.91
+        ],
+        [
+          129.75,
+          261.54
+        ],
+        [
+          130.66,
+          261.78
+        ],
+        [
+          117.37,
+          270.67
+        ],
+        [
+          115.76,
+          271.86
+        ],
+        [
+          133.9,
+          271.44
+        ],
+        [
+          115.68,
+          272.22
+        ],
+        [
+          129.86,
+          275.25
+        ],
+        [
+          135.8,
+          275.06
+        ],
+        [
+          139.19,
+          276.02
+        ],
+        [
+          115.71,
+          274.51
+        ],
+        [
+          126.82,
+          273.89
+        ],
+        [
+          109.97,
+          288.26
+        ],
+        [
+          116.26,
+          288.48
+        ],
+        [
+          137.16,
+          287.54
+        ],
+        [
+          104.06,
+          287.85
+        ],
+        [
+          113.48,
+          288.53
+        ],
+        [
+          115.81,
+          288.5
+        ],
+        [
+          111.68,
+          287.0
+        ],
+        [
+          109.36,
+          288.76
+        ],
+        [
+          105.23,
+          287.21
+        ],
+        [
+          130.65,
+          284.82
+        ],
+        [
+          135.67,
+          285.87
+        ],
+        [
+          114.46,
+          286.22
+        ],
+        [
+          120.46,
+          289.42
+        ],
+        [
+          114.13,
+          288.94
+        ],
+        [
+          116.91,
+          290.34
+        ],
+        [
+          103.61,
+          290.64
+        ],
+        [
+          133.82,
+          282.78
+        ],
+        [
+          91.78,
+          258.25
+        ],
+        [
+          130.43,
+          261.4
+        ],
+        [
+          114.14,
+          270.28
+        ],
+        [
+          126.94,
+          268.22
+        ],
+        [
+          116.26,
+          296.93
+        ],
+        [
+          108.85,
+          284.78
+        ],
+        [
+          123.21,
+          290.87
+        ],
+        [
+          115.98,
+          290.07
+        ],
+        [
+          115.98,
+          290.07
+        ],
+        [
+          124.86,
+          290.58
+        ],
+        [
+          106.96,
+          290.42
+        ],
+        [
+          116.28,
+          296.72
+        ],
+        [
+          123.49,
+          294.67
+        ],
+        [
+          125.34,
+          261.66
+        ],
+        [
+          129.34,
+          265.5
+        ],
+        [
+          113.58,
+          274.54
+        ],
+        [
+          111.26,
+          269.47
+        ],
+        [
+          119.86,
+          262.6
+        ],
+        [
+          123.43,
+          262.98
+        ],
+        [
+          136.64,
+          281.86
+        ],
+        [
+          101.33,
+          284.06
+        ],
+        [
+          122.1,
+          286.51
+        ],
+        [
+          122.21,
+          287.6
+        ],
+        [
+          122.58,
+          287.62
+        ],
+        [
+          102.54,
+          286.99
+        ],
+        [
+          123.08,
+          286.97
+        ],
+        [
+          124.34,
+          290.46
+        ],
+        [
+          122.27,
+          289.47
+        ],
+        [
+          124.87,
+          291.48
+        ],
+        [
+          118.44,
+          291.77
+        ]
+      ],
+      "bg_ext_dendrite": [
+        [
+          107.11,
+          253.92
+        ],
+        [
+          94.02,
+          257.3
+        ],
+        [
+          97.02,
+          257.8
+        ],
+        [
+          105.05,
+          256.62
+        ],
+        [
+          95.58,
+          256.95
+        ],
+        [
+          118.46,
+          259.32
+        ],
+        [
+          110.65,
+          263.78
+        ],
+        [
+          109.35,
+          266.73
+        ],
+        [
+          118.27,
+          264.99
+        ],
+        [
+          115.18,
+          264.38
+        ],
+        [
+          95.88,
+          271.45
+        ],
+        [
+          130.77,
+          289.59
+        ],
+        [
+          102.28,
+          248.95
+        ],
+        [
+          105.34,
+          252.92
+        ],
+        [
+          109.06,
+          255.77
+        ],
+        [
+          108.63,
+          257.11
+        ],
+        [
+          127.12,
+          257.89
+        ],
+        [
+          105.26,
+          257.03
+        ],
+        [
+          96.67,
+          256.19
+        ],
+        [
+          107.95,
+          262.23
+        ],
+        [
+          99.77,
+          262.5
+        ],
+        [
+          106.9,
+          260.02
+        ],
+        [
+          137.74,
+          277.71
+        ],
+        [
+          98.34,
+          273.37
+        ],
+        [
+          97.99,
+          273.29
+        ],
+        [
+          96.72,
+          290.95
+        ],
+        [
+          96.69,
+          290.82
+        ],
+        [
+          107.4,
+          253.53
+        ],
+        [
+          107.72,
+          253.79
+        ],
+        [
+          106.48,
+          253.79
+        ],
+        [
+          116.08,
+          254.76
+        ],
+        [
+          109.34,
+          256.46
+        ],
+        [
+          121.04,
+          257.3
+        ],
+        [
+          127.9,
+          259.49
+        ],
+        [
+          99.54,
+          262.16
+        ],
+        [
+          94.06,
+          264.1
+        ],
+        [
+          101.26,
+          263.47
+        ],
+        [
+          93.66,
+          264.22
+        ],
+        [
+          100.9,
+          265.46
+        ],
+        [
+          93.32,
+          266.02
+        ],
+        [
+          104.48,
+          261.3
+        ],
+        [
+          105.64,
+          261.85
+        ],
+        [
+          103.67,
+          268.76
+        ],
+        [
+          102.95,
+          266.7
+        ],
+        [
+          103.62,
+          267.99
+        ],
+        [
+          103.51,
+          268.2
+        ],
+        [
+          108.53,
+          278.92
+        ],
+        [
+          97.51,
+          275.17
+        ],
+        [
+          97.93,
+          275.08
+        ],
+        [
+          113.16,
+          284.26
+        ],
+        [
+          128.25,
+          284.57
+        ],
+        [
+          106.39,
+          283.26
+        ],
+        [
+          112.72,
+          283.82
+        ],
+        [
+          128.73,
+          285.31
+        ],
+        [
+          130.56,
+          287.19
+        ],
+        [
+          130.7,
+          287.4
+        ],
+        [
+          116.94,
+          254.0
+        ],
+        [
+          117.12,
+          256.68
+        ],
+        [
+          112.19,
+          257.13
+        ],
+        [
+          111.75,
+          257.62
+        ],
+        [
+          114.9,
+          257.81
+        ],
+        [
+          130.35,
+          261.9
+        ],
+        [
+          130.35,
+          261.9
+        ],
+        [
+          103.9,
+          261.99
+        ],
+        [
+          98.81,
+          263.3
+        ],
+        [
+          103.66,
+          263.9
+        ],
+        [
+          132.15,
+          263.52
+        ],
+        [
+          130.59,
+          263.93
+        ],
+        [
+          91.6,
+          266.03
+        ],
+        [
+          92.74,
+          264.98
+        ],
+        [
+          90.9,
+          266.01
+        ],
+        [
+          91.02,
+          265.16
+        ],
+        [
+          105.78,
+          259.53
+        ],
+        [
+          96.57,
+          258.47
+        ],
+        [
+          97.93,
+          280.3
+        ],
+        [
+          123.75,
+          278.57
+        ],
+        [
+          106.94,
+          279.76
+        ],
+        [
+          106.94,
+          279.76
+        ],
+        [
+          123.72,
+          278.27
+        ],
+        [
+          129.31,
+          284.39
+        ],
+        [
+          97.53,
+          280.69
+        ],
+        [
+          106.34,
+          280.68
+        ],
+        [
+          98.64,
+          282.02
+        ],
+        [
+          111.14,
+          289.16
+        ],
+        [
+          111.1,
+          291.74
+        ],
+        [
+          111.71,
+          290.91
+        ],
+        [
+          112.2,
+          250.74
+        ],
+        [
+          126.66,
+          254.84
+        ],
+        [
+          113.76,
+          261.75
+        ],
+        [
+          126.71,
+          261.02
+        ],
+        [
+          110.59,
+          261.68
+        ],
+        [
+          125.4,
+          260.87
+        ],
+        [
+          127.1,
+          262.13
+        ],
+        [
+          128.19,
+          261.84
+        ],
+        [
+          124.77,
+          259.78
+        ],
+        [
+          129.58,
+          258.88
+        ],
+        [
+          130.3,
+          258.1
+        ],
+        [
+          109.91,
+          274.7
+        ],
+        [
+          104.94,
+          276.15
+        ],
+        [
+          107.42,
+          276.3
+        ],
+        [
+          128.7,
+          262.51
+        ],
+        [
+          90.42,
+          265.65
+        ],
+        [
+          107.71,
+          267.4
+        ],
+        [
+          108.74,
+          274.14
+        ],
+        [
+          108.71,
+          274.16
+        ],
+        [
+          129.14,
+          271.36
+        ],
+        [
+          106.37,
+          278.18
+        ],
+        [
+          98.82,
+          277.45
+        ],
+        [
+          107.66,
+          277.63
+        ],
+        [
+          97.3,
+          281.87
+        ],
+        [
+          133.07,
+          290.62
+        ],
+        [
+          111.64,
+          294.53
+        ],
+        [
+          109.27,
+          292.91
+        ],
+        [
+          131.43,
+          290.97
+        ],
+        [
+          112.79,
+          250.53
+        ],
+        [
+          124.9,
+          249.05
+        ],
+        [
+          111.46,
+          247.04
+        ],
+        [
+          115.37,
+          254.8
+        ],
+        [
+          117.38,
+          260.03
+        ],
+        [
+          127.18,
+          260.65
+        ],
+        [
+          112.64,
+          262.21
+        ],
+        [
+          101.1,
+          263.26
+        ],
+        [
+          129.22,
+          262.88
+        ],
+        [
+          109.26,
+          270.64
+        ],
+        [
+          107.6,
+          267.24
+        ],
+        [
+          105.73,
+          267.39
+        ],
+        [
+          105.62,
+          267.3
+        ],
+        [
+          106.0,
+          267.46
+        ],
+        [
+          107.52,
+          267.78
+        ],
+        [
+          130.56,
+          264.72
+        ],
+        [
+          129.88,
+          281.36
+        ],
+        [
+          125.76,
+          281.7
+        ],
+        [
+          92.97,
+          283.41
+        ],
+        [
+          107.78,
+          268.77
+        ],
+        [
+          108.89,
+          270.18
+        ],
+        [
+          131.93,
+          286.66
+        ],
+        [
+          110.31,
+          273.5
+        ],
+        [
+          129.16,
+          279.18
+        ],
+        [
+          119.66,
+          297.3
+        ],
+        [
+          109.67,
+          293.09
+        ],
+        [
+          118.3,
+          262.48
+        ],
+        [
+          117.3,
+          263.13
+        ],
+        [
+          131.35,
+          263.04
+        ],
+        [
+          110.84,
+          263.61
+        ],
+        [
+          113.79,
+          260.82
+        ],
+        [
+          113.93,
+          261.7
+        ],
+        [
+          130.92,
+          264.58
+        ],
+        [
+          129.61,
+          264.9
+        ],
+        [
+          131.14,
+          264.74
+        ],
+        [
+          109.43,
+          265.86
+        ],
+        [
+          118.67,
+          264.3
+        ],
+        [
+          118.71,
+          264.82
+        ],
+        [
+          128.33,
+          266.04
+        ],
+        [
+          122.39,
+          265.89
+        ],
+        [
+          118.42,
+          264.77
+        ],
+        [
+          114.68,
+          265.34
+        ],
+        [
+          127.22,
+          266.04
+        ],
+        [
+          136.9,
+          270.83
+        ],
+        [
+          131.4,
+          268.34
+        ],
+        [
+          113.36,
+          266.66
+        ],
+        [
+          110.68,
+          267.61
+        ],
+        [
+          108.61,
+          267.21
+        ],
+        [
+          126.99,
+          266.72
+        ],
+        [
+          129.74,
+          266.88
+        ],
+        [
+          129.35,
+          277.73
+        ],
+        [
+          128.56,
+          276.71
+        ],
+        [
+          135.26,
+          287.19
+        ],
+        [
+          123.12,
+          295.21
+        ],
+        [
+          120.17,
+          296.52
+        ],
+        [
+          126.02,
+          293.86
+        ],
+        [
+          125.61,
+          294.5
+        ],
+        [
+          116.26,
+          293.18
+        ],
+        [
+          109.83,
+          294.06
+        ],
+        [
+          117.66,
+          248.14
+        ],
+        [
+          118.72,
+          249.29
+        ],
+        [
+          113.49,
+          260.04
+        ],
+        [
+          109.42,
+          265.06
+        ],
+        [
+          114.71,
+          266.18
+        ],
+        [
+          131.36,
+          265.27
+        ],
+        [
+          134.1,
+          265.35
+        ],
+        [
+          110.7,
+          262.37
+        ],
+        [
+          116.04,
+          262.26
+        ],
+        [
+          129.56,
+          262.47
+        ],
+        [
+          111.35,
+          261.98
+        ],
+        [
+          125.8,
+          266.64
+        ],
+        [
+          114.82,
+          267.11
+        ],
+        [
+          122.14,
+          267.5
+        ],
+        [
+          114.5,
+          268.48
+        ],
+        [
+          105.34,
+          268.46
+        ],
+        [
+          128.69,
+          276.54
+        ],
+        [
+          131.28,
+          275.09
+        ],
+        [
+          130.61,
+          275.31
+        ],
+        [
+          132.71,
+          275.03
+        ],
+        [
+          132.94,
+          274.94
+        ],
+        [
+          138.92,
+          273.87
+        ],
+        [
+          90.4,
+          273.64
+        ],
+        [
+          90.32,
+          273.27
+        ],
+        [
+          138.1,
+          272.63
+        ],
+        [
+          128.5,
+          296.3
+        ],
+        [
+          109.98,
+          293.14
+        ],
+        [
+          132.3,
+          287.53
+        ],
+        [
+          118.95,
+          291.58
+        ],
+        [
+          110.59,
+          291.82
+        ],
+        [
+          91.68,
+          285.88
+        ],
+        [
+          131.21,
+          281.4
+        ],
+        [
+          137.58,
+          284.07
+        ],
+        [
+          129.96,
+          282.94
+        ],
+        [
+          134.82,
+          265.38
+        ],
+        [
+          115.56,
+          260.81
+        ],
+        [
+          135.25,
+          266.71
+        ],
+        [
+          117.33,
+          268.16
+        ],
+        [
+          124.47,
+          272.34
+        ],
+        [
+          131.74,
+          278.88
+        ],
+        [
+          128.26,
+          279.92
+        ],
+        [
+          113.32,
+          271.14
+        ],
+        [
+          113.1,
+          271.99
+        ],
+        [
+          128.98,
+          275.08
+        ],
+        [
+          129.86,
+          275.2
+        ],
+        [
+          129.86,
+          275.2
+        ],
+        [
+          129.04,
+          276.33
+        ],
+        [
+          127.57,
+          277.22
+        ],
+        [
+          130.9,
+          276.92
+        ],
+        [
+          91.82,
+          276.9
+        ],
+        [
+          127.06,
+          277.27
+        ],
+        [
+          117.91,
+          291.47
+        ],
+        [
+          135.12,
+          286.9
+        ],
+        [
+          96.56,
+          282.54
+        ],
+        [
+          111.9,
+          294.54
+        ],
+        [
+          122.33,
+          252.15
+        ],
+        [
+          116.85,
+          254.7
+        ],
+        [
+          117.36,
+          255.73
+        ],
+        [
+          114.64,
+          254.38
+        ],
+        [
+          115.7,
+          257.18
+        ],
+        [
+          114.28,
+          256.69
+        ],
+        [
+          112.94,
+          258.05
+        ],
+        [
+          115.01,
+          258.14
+        ],
+        [
+          135.7,
+          266.22
+        ],
+        [
+          131.74,
+          266.66
+        ],
+        [
+          135.43,
+          268.15
+        ],
+        [
+          108.47,
+          270.62
+        ],
+        [
+          135.74,
+          273.1
+        ],
+        [
+          111.62,
+          270.29
+        ],
+        [
+          119.09,
+          268.87
+        ],
+        [
+          115.83,
+          269.02
+        ],
+        [
+          108.5,
+          269.77
+        ],
+        [
+          127.18,
+          275.57
+        ],
+        [
+          127.66,
+          275.05
+        ],
+        [
+          129.34,
+          274.48
+        ],
+        [
+          115.99,
+          275.9
+        ],
+        [
+          126.66,
+          276.96
+        ],
+        [
+          126.7,
+          277.7
+        ],
+        [
+          96.72,
+          279.38
+        ],
+        [
+          98.37,
+          281.23
+        ],
+        [
+          95.36,
+          283.64
+        ],
+        [
+          115.14,
+          286.25
+        ],
+        [
+          112.67,
+          292.86
+        ],
+        [
+          114.49,
+          293.87
+        ],
+        [
+          115.99,
+          293.14
+        ],
+        [
+          117.05,
+          294.88
+        ],
+        [
+          113.99,
+          294.28
+        ]
+      ],
+      "dn_to_flex": [
+        [
+          113.1,
+          266.24
+        ],
+        [
+          116.16,
+          267.88
+        ],
+        [
+          116.55,
+          267.82
+        ],
+        [
+          115.49,
+          268.02
+        ],
+        [
+          114.11,
+          265.16
+        ],
+        [
+          116.76,
+          268.37
+        ],
+        [
+          116.76,
+          268.37
+        ],
+        [
+          116.66,
+          272.54
+        ],
+        [
+          121.03,
+          273.8
+        ],
+        [
+          121.03,
+          273.8
+        ],
+        [
+          121.59,
+          273.11
+        ],
+        [
+          121.59,
+          273.11
+        ],
+        [
+          121.59,
+          273.11
+        ],
+        [
+          122.3,
+          273.23
+        ],
+        [
+          122.3,
+          273.23
+        ],
+        [
+          120.72,
+          274.3
+        ],
+        [
+          120.72,
+          274.3
+        ],
+        [
+          120.72,
+          274.3
+        ],
+        [
+          120.95,
+          272.55
+        ],
+        [
+          121.62,
+          272.55
+        ],
+        [
+          120.74,
+          273.1
+        ],
+        [
+          122.64,
+          273.08
+        ],
+        [
+          120.92,
+          273.65
+        ],
+        [
+          120.92,
+          273.65
+        ],
+        [
+          122.94,
+          273.62
+        ],
+        [
+          120.6,
+          273.92
+        ],
+        [
+          120.85,
+          274.41
+        ],
+        [
+          120.85,
+          274.41
+        ],
+        [
+          121.92,
+          274.07
+        ],
+        [
+          121.92,
+          274.07
+        ],
+        [
+          122.11,
+          274.25
+        ],
+        [
+          122.56,
+          273.95
+        ],
+        [
+          121.68,
+          274.53
+        ],
+        [
+          118.94,
+          271.86
+        ],
+        [
+          118.94,
+          271.86
+        ],
+        [
+          119.17,
+          272.26
+        ],
+        [
+          119.17,
+          272.26
+        ],
+        [
+          119.05,
+          271.27
+        ],
+        [
+          120.6,
+          271.77
+        ],
+        [
+          124.08,
+          276.77
+        ],
+        [
+          123.93,
+          276.92
+        ],
+        [
+          123.93,
+          276.92
+        ],
+        [
+          120.73,
+          273.3
+        ],
+        [
+          122.93,
+          273.39
+        ],
+        [
+          122.93,
+          273.39
+        ],
+        [
+          123.03,
+          274.05
+        ],
+        [
+          121.85,
+          272.66
+        ],
+        [
+          121.85,
+          272.66
+        ],
+        [
+          122.17,
+          272.65
+        ],
+        [
+          122.17,
+          272.65
+        ],
+        [
+          121.32,
+          273.9
+        ],
+        [
+          117.18,
+          273.34
+        ],
+        [
+          120.59,
+          273.3
+        ],
+        [
+          122.38,
+          272.9
+        ],
+        [
+          122.38,
+          272.9
+        ],
+        [
+          122.38,
+          272.9
+        ],
+        [
+          121.4,
+          272.7
+        ],
+        [
+          121.4,
+          272.7
+        ],
+        [
+          121.4,
+          272.7
+        ],
+        [
+          120.94,
+          273.18
+        ],
+        [
+          121.21,
+          273.16
+        ],
+        [
+          121.21,
+          273.16
+        ],
+        [
+          121.21,
+          273.16
+        ],
+        [
+          121.84,
+          273.16
+        ],
+        [
+          121.84,
+          273.16
+        ],
+        [
+          121.84,
+          273.16
+        ],
+        [
+          121.15,
+          273.5
+        ],
+        [
+          121.5,
+          273.72
+        ],
+        [
+          123.75,
+          278.57
+        ],
+        [
+          123.75,
+          278.57
+        ],
+        [
+          123.29,
+          278.37
+        ],
+        [
+          123.53,
+          276.57
+        ],
+        [
+          123.53,
+          276.57
+        ],
+        [
+          124.68,
+          277.4
+        ],
+        [
+          123.85,
+          277.67
+        ],
+        [
+          123.99,
+          277.82
+        ],
+        [
+          124.65,
+          276.91
+        ],
+        [
+          123.22,
+          277.89
+        ],
+        [
+          123.22,
+          277.89
+        ],
+        [
+          124.37,
+          278.06
+        ],
+        [
+          124.37,
+          278.06
+        ],
+        [
+          124.1,
+          278.11
+        ],
+        [
+          124.1,
+          277.99
+        ],
+        [
+          116.73,
+          274.63
+        ],
+        [
+          124.58,
+          276.39
+        ],
+        [
+          116.72,
+          274.57
+        ],
+        [
+          116.64,
+          274.63
+        ],
+        [
+          116.64,
+          274.63
+        ],
+        [
+          120.18,
+          271.16
+        ],
+        [
+          119.09,
+          271.6
+        ],
+        [
+          119.64,
+          271.51
+        ],
+        [
+          119.64,
+          271.51
+        ],
+        [
+          120.51,
+          271.76
+        ],
+        [
+          120.51,
+          271.76
+        ],
+        [
+          120.01,
+          271.85
+        ],
+        [
+          119.18,
+          272.2
+        ],
+        [
+          120.64,
+          271.87
+        ],
+        [
+          120.7,
+          271.99
+        ],
+        [
+          119.66,
+          272.85
+        ],
+        [
+          120.45,
+          272.84
+        ],
+        [
+          120.45,
+          272.84
+        ],
+        [
+          117.5,
+          273.36
+        ],
+        [
+          117.1,
+          273.86
+        ],
+        [
+          117.28,
+          273.58
+        ],
+        [
+          118.65,
+          261.1
+        ],
+        [
+          119.26,
+          260.86
+        ],
+        [
+          119.73,
+          261.19
+        ],
+        [
+          116.26,
+          274.64
+        ],
+        [
+          116.26,
+          274.64
+        ],
+        [
+          115.34,
+          274.3
+        ],
+        [
+          115.94,
+          273.94
+        ],
+        [
+          114.07,
+          272.96
+        ],
+        [
+          114.67,
+          272.9
+        ],
+        [
+          115.52,
+          273.88
+        ],
+        [
+          115.52,
+          273.88
+        ],
+        [
+          114.62,
+          274.14
+        ],
+        [
+          115.34,
+          274.3
+        ],
+        [
+          114.94,
+          273.6
+        ],
+        [
+          123.34,
+          276.9
+        ],
+        [
+          124.34,
+          277.7
+        ],
+        [
+          118.81,
+          261.65
+        ],
+        [
+          119.81,
+          261.9
+        ],
+        [
+          117.73,
+          260.93
+        ],
+        [
+          117.73,
+          260.93
+        ],
+        [
+          118.22,
+          261.1
+        ],
+        [
+          118.39,
+          260.91
+        ],
+        [
+          117.95,
+          261.7
+        ],
+        [
+          119.06,
+          262.22
+        ],
+        [
+          123.44,
+          272.29
+        ],
+        [
+          123.56,
+          271.82
+        ],
+        [
+          123.56,
+          271.82
+        ],
+        [
+          123.85,
+          272.32
+        ],
+        [
+          121.98,
+          271.78
+        ],
+        [
+          119.02,
+          279.38
+        ],
+        [
+          119.02,
+          279.38
+        ],
+        [
+          119.02,
+          279.38
+        ],
+        [
+          119.73,
+          279.45
+        ],
+        [
+          119.73,
+          279.45
+        ],
+        [
+          118.93,
+          280.12
+        ],
+        [
+          119.61,
+          279.12
+        ],
+        [
+          119.58,
+          280.53
+        ],
+        [
+          123.84,
+          272.44
+        ],
+        [
+          122.17,
+          272.54
+        ],
+        [
+          122.17,
+          272.54
+        ],
+        [
+          123.36,
+          272.96
+        ],
+        [
+          122.37,
+          273.14
+        ],
+        [
+          119.4,
+          280.64
+        ],
+        [
+          125.46,
+          266.69
+        ],
+        [
+          125.14,
+          266.43
+        ],
+        [
+          122.19,
+          270.61
+        ],
+        [
+          119.76,
+          279.8
+        ],
+        [
+          123.61,
+          273.17
+        ],
+        [
+          123.2,
+          273.42
+        ],
+        [
+          123.2,
+          273.38
+        ],
+        [
+          123.14,
+          272.91
+        ],
+        [
+          126.94,
+          268.22
+        ],
+        [
+          127.57,
+          265.38
+        ],
+        [
+          119.31,
+          268.68
+        ]
+      ],
+      "dn_to_ext": [
+        [
+          110.65,
+          263.78
+        ],
+        [
+          111.38,
+          264.37
+        ],
+        [
+          115.52,
+          265.45
+        ],
+        [
+          114.89,
+          265.37
+        ],
+        [
+          123.75,
+          278.57
+        ],
+        [
+          123.29,
+          278.37
+        ],
+        [
+          123.85,
+          277.67
+        ],
+        [
+          123.72,
+          278.27
+        ],
+        [
+          119.48,
+          260.94
+        ],
+        [
+          123.7,
+          278.43
+        ],
+        [
+          123.35,
+          277.46
+        ],
+        [
+          123.82,
+          278.22
+        ],
+        [
+          117.94,
+          260.46
+        ],
+        [
+          117.34,
+          261.23
+        ],
+        [
+          119.52,
+          261.38
+        ],
+        [
+          118.81,
+          261.65
+        ],
+        [
+          117.73,
+          260.93
+        ],
+        [
+          118.22,
+          261.1
+        ],
+        [
+          118.39,
+          260.91
+        ],
+        [
+          117.95,
+          261.7
+        ],
+        [
+          119.06,
+          262.22
+        ],
+        [
+          115.15,
+          262.94
+        ],
+        [
+          115.03,
+          262.23
+        ],
+        [
+          116.02,
+          263.37
+        ],
+        [
+          114.92,
+          262.57
+        ],
+        [
+          116.04,
+          262.26
+        ],
+        [
+          115.14,
+          261.77
+        ],
+        [
+          125.46,
+          266.69
+        ],
+        [
+          125.56,
+          266.86
+        ],
+        [
+          125.14,
+          266.43
+        ],
+        [
+          125.8,
+          266.64
+        ],
+        [
+          125.9,
+          266.79
+        ],
+        [
+          126.14,
+          266.7
+        ],
+        [
+          124.44,
+          267.1
+        ],
+        [
+          125.68,
+          267.77
+        ],
+        [
+          125.25,
+          267.86
+        ],
+        [
+          122.19,
+          270.61
+        ],
+        [
+          122.15,
+          270.9
+        ],
+        [
+          122.96,
+          271.14
+        ],
+        [
+          122.1,
+          271.62
+        ],
+        [
+          122.03,
+          272.21
+        ],
+        [
+          123.9,
+          272.39
+        ],
+        [
+          123.2,
+          273.38
+        ],
+        [
+          122.18,
+          273.14
+        ],
+        [
+          126.06,
+          268.35
+        ],
+        [
+          126.05,
+          268.4
+        ],
+        [
+          124.74,
+          267.4
+        ],
+        [
+          126.07,
+          268.14
+        ],
+        [
+          126.9,
+          268.1
+        ],
+        [
+          125.56,
+          267.7
+        ],
+        [
+          125.88,
+          267.94
+        ],
+        [
+          119.6,
+          269.98
+        ],
+        [
+          119.64,
+          268.78
+        ],
+        [
+          119.03,
+          269.03
+        ],
+        [
+          119.09,
+          268.87
+        ]
+      ],
+      "local_to_flex": [
+        [
+          104.86,
+          268.88
+        ],
+        [
+          104.42,
+          268.1
+        ],
+        [
+          104.42,
+          268.1
+        ],
+        [
+          105.13,
+          268.04
+        ],
+        [
+          105.13,
+          268.04
+        ],
+        [
+          104.29,
+          268.5
+        ],
+        [
+          104.29,
+          268.5
+        ],
+        [
+          104.86,
+          268.88
+        ],
+        [
+          105.06,
+          268.78
+        ],
+        [
+          105.02,
+          268.82
+        ],
+        [
+          105.02,
+          268.82
+        ],
+        [
+          105.74,
+          269.02
+        ],
+        [
+          106.04,
+          268.81
+        ],
+        [
+          99.66,
+          291.1
+        ],
+        [
+          99.22,
+          292.23
+        ],
+        [
+          107.22,
+          271.06
+        ],
+        [
+          107.22,
+          271.06
+        ],
+        [
+          107.52,
+          271.34
+        ],
+        [
+          106.01,
+          271.34
+        ],
+        [
+          135.43,
+          273.52
+        ],
+        [
+          135.21,
+          274.09
+        ],
+        [
+          134.42,
+          274.34
+        ],
+        [
+          110.02,
+          269.02
+        ],
+        [
+          109.78,
+          269.77
+        ],
+        [
+          91.74,
+          257.56
+        ],
+        [
+          91.95,
+          258.42
+        ],
+        [
+          129.42,
+          259.31
+        ],
+        [
+          115.03,
+          272.02
+        ],
+        [
+          115.62,
+          272.14
+        ],
+        [
+          115.62,
+          272.14
+        ],
+        [
+          114.3,
+          271.18
+        ],
+        [
+          106.78,
+          271.86
+        ],
+        [
+          114.91,
+          271.49
+        ],
+        [
+          114.91,
+          271.49
+        ],
+        [
+          115.09,
+          270.9
+        ],
+        [
+          116.66,
+          272.29
+        ],
+        [
+          134.06,
+          272.3
+        ],
+        [
+          134.06,
+          272.3
+        ],
+        [
+          115.51,
+          271.34
+        ],
+        [
+          115.51,
+          271.34
+        ],
+        [
+          115.3,
+          271.08
+        ],
+        [
+          115.3,
+          271.08
+        ],
+        [
+          107.41,
+          271.58
+        ],
+        [
+          127.66,
+          281.98
+        ],
+        [
+          128.49,
+          282.42
+        ],
+        [
+          127.97,
+          282.97
+        ],
+        [
+          127.97,
+          282.97
+        ],
+        [
+          128.43,
+          283.09
+        ],
+        [
+          128.43,
+          283.09
+        ],
+        [
+          116.11,
+          272.67
+        ],
+        [
+          134.76,
+          272.98
+        ],
+        [
+          133.36,
+          273.41
+        ],
+        [
+          133.36,
+          273.41
+        ],
+        [
+          117.13,
+          273.24
+        ],
+        [
+          117.13,
+          273.24
+        ],
+        [
+          134.52,
+          273.22
+        ],
+        [
+          134.52,
+          273.22
+        ],
+        [
+          134.52,
+          273.22
+        ],
+        [
+          133.58,
+          274.3
+        ],
+        [
+          133.58,
+          274.3
+        ],
+        [
+          133.58,
+          274.3
+        ],
+        [
+          134.87,
+          274.04
+        ],
+        [
+          134.11,
+          272.47
+        ],
+        [
+          134.11,
+          272.47
+        ],
+        [
+          134.11,
+          272.47
+        ],
+        [
+          133.63,
+          273.1
+        ],
+        [
+          133.63,
+          273.1
+        ],
+        [
+          133.63,
+          273.1
+        ],
+        [
+          133.76,
+          274.19
+        ],
+        [
+          133.76,
+          274.19
+        ],
+        [
+          134.3,
+          273.3
+        ],
+        [
+          134.3,
+          273.3
+        ],
+        [
+          117.85,
+          273.44
+        ],
+        [
+          133.72,
+          273.53
+        ],
+        [
+          134.42,
+          274.09
+        ],
+        [
+          134.42,
+          274.09
+        ],
+        [
+          128.66,
+          290.15
+        ],
+        [
+          128.66,
+          290.15
+        ],
+        [
+          128.53,
+          290.54
+        ],
+        [
+          128.53,
+          290.54
+        ],
+        [
+          128.71,
+          291.05
+        ],
+        [
+          92.17,
+          257.5
+        ],
+        [
+          92.22,
+          257.3
+        ],
+        [
+          135.31,
+          268.9
+        ],
+        [
+          134.99,
+          268.85
+        ],
+        [
+          134.92,
+          266.44
+        ],
+        [
+          135.52,
+          266.39
+        ],
+        [
+          136.04,
+          267.5
+        ],
+        [
+          136.3,
+          267.18
+        ],
+        [
+          119.2,
+          275.16
+        ],
+        [
+          119.2,
+          275.16
+        ],
+        [
+          119.9,
+          275.51
+        ],
+        [
+          119.9,
+          275.51
+        ],
+        [
+          119.17,
+          274.86
+        ],
+        [
+          119.17,
+          274.86
+        ],
+        [
+          118.26,
+          273.7
+        ],
+        [
+          127.26,
+          281.64
+        ],
+        [
+          127.26,
+          281.64
+        ],
+        [
+          126.78,
+          281.56
+        ],
+        [
+          127.74,
+          282.35
+        ],
+        [
+          127.74,
+          282.35
+        ],
+        [
+          127.74,
+          282.35
+        ],
+        [
+          128.5,
+          282.86
+        ],
+        [
+          93.37,
+          256.31
+        ],
+        [
+          93.77,
+          256.81
+        ],
+        [
+          104.03,
+          286.94
+        ]
+      ],
+      "local_to_ext": [],
+      "full_arbor_dn_flex_syn": 278,
+      "full_arbor_dn_ext_syn": 116,
+      "full_arbor_loc_flex_syn": 262,
+      "full_arbor_loc_ext_syn": 0
+    }
+  }
+}

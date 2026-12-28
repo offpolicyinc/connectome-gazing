@@ -1,0 +1,18 @@
+# Finding 02 · Sub-Micron Release-Site Tiling Between Twin Olfactory Interneurons
+
+Under a light microscope, local inhibitory interneurons in the *Drosophila* antennal lobe divide into patchy cells that tile separate odor glomeruli (`Chou et al. 2010`) and pan-glomerular cells whose sibling copies overlap across every glomerulus and contact the exact same incoming sensory axons. Across four adult *Drosophila* connectomes (`MaleCNS v1.0`, `FAFB-FlyWire v783`, `BANC v888`, and `Hemibrain v1.2`), mapping polyadic sensory release sites — single presynaptic active zones (`T-bars`) where one olfactory receptor neuron (`ORN`) broadcasts neurotransmitter vesicles to several postsynaptic dendrites at once — reveals that identical twin copies of pan-glomerular interneurons (`lLN2F_a`, `lLN2F_b`, `lLN2T_b/c/d`) actively tile space below `0.5 um` by excluding only their identical twin from shared release sites.
+
+## Summary of Evidence
+
+1. **Five- to ten-fold active-zone exclusion between identical twins across four brains and two detector pipelines:** Across glomeruli and individual `ORN` axons, twin copies of `lLN2F_a`, `lLN2F_b`, and `lLN2T_b/c/d` receive matching glomerular odor weights (`r = 0.96`), yet co-occupy the exact same presynaptic sensory `T-bar` at `0.20x` to `0.51x` of the all-`ORN`-`T-bar` per-axon independence expectation in `MaleCNS` (`obs < exp` in `88%` to `100%` of individual odor glomeruli) versus `1.65x` to `2.25x` for non-twin `lLN2F_a` versus `lLN2F_b` pairs on those exact same `ORN` axons (`5x` to `6x` relative exclusion). Clustering Buhmann/CAVE cleft centroids within `<= 140 nm` replicates this exact exclusion in `FAFB-FlyWire v783` (`0.14x` to `0.26x` twins vs `1.23x` to `1.38x` non-twins) and `BANC v888` (`0.11x` to `0.29x` twins vs `0.94x` to `1.84x` non-twins). By contrast, `250` sister excitatory uniglomerular projection neuron (`uPN`) pairs on those exact same `ORN` `T-bars` freely co-occupy active zones (`median 1.31x`, `DM6_adPN = 1.83x`, matching synchronous shared `EPSCs` in `Kazama & Wilson 2009` and `Tobin et al. 2017`).
+2. **Sub-micron (`< 0.5 um`) micro-patch partitioning along single `ORN` axons:** Even where two twin dendrites pass within `0.15 um` of each other's membrane inside glomerulus `DC4`, adjacent sensory release sites within `0.05` to `0.5 um` along a single `ORN` axon contact the same twin `96.5%` to `98.1%` of the time before decaying smoothly (`0.5–1.5 um`: `77%–83%`; `1.5–3.5 um`: `56%–58%`) to the `50%–52%` baseline beyond `3.5 um`.
+3. **Ultrastructural noise decorrelation and heteroneuronal molecular recognition:** By partitioning single polyadic release sites while sharing every sensory axon, two twin inhibitory copies sample largely independent stochastic vesicle-release events rather than duplicating quantal release noise, extending Rachel Wilson's olfactory spatial-tiling and noise-decorrelation framework down to `< 0.5 um` active-zone resolution. Unlike isoneuronal `Dscam1/Dscam2` self-exclusion of a single `L1` neuron's twigs at lamina photoreceptor tetrads (`Millard et al. 2010`), heteroneuronal exclusion between two distinct sibling `lLN2` neurons cannot rely on stochastic `Dscam1` self-barcodes alone and implies a cell-type-locked homotypic repulsion cue.
+
+## Adversarial Review & Reproduction
+
+Full 155-query priority audit, per-glomerulus cluster bootstraps, and `<= 140 nm` cross-detector replications live in [`review/review.md`](review/review.md) and [`review/audit_controls.py`](review/audit_controls.py). Run from `neuro/conjectures/02-fly-whole-cns/`:
+
+```bash
+.venv/bin/python findings/07-fly-twin-interneuron-tbar-tiling/verify.py
+.venv/bin/python findings/07-fly-twin-interneuron-tbar-tiling/review/audit_controls.py
+```

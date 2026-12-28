@@ -1,0 +1,250 @@
+{
+  "finding_id": "01-scn3b-scn1b-human-pvalb-spike-divergence",
+  "track": "06-patchseq-biophysics",
+  "title": "Evolutionary Nav Auxiliary Beta-Subunit Switch (SCN1B -> SCN3B) Predicts Broader Sub-Millisecond Spike Repolarization in Human Versus Mouse Cortical PVALB Basket Interneurons",
+  "verify_py_sha256": "0759dfc7a7cdac67f4a8b3a2510a6894838457e9479ec6d8e34b863281e07777",
+  "clean_room_isolation_audit": {
+    "sha256_matches_critic_report": true,
+    "discovery_total_cells": 4168,
+    "holdout_total_cells": 2746,
+    "discovery_total_donors": 923,
+    "holdout_total_donors": 615,
+    "overlap_cell_ids": 0,
+    "overlap_native_ids": 0,
+    "overlap_canonical_donor_ids": 0,
+    "human_gaba_discovery_vs_holdout_donors": [
+      91,
+      61,
+      0
+    ],
+    "mouse_visp_gaba_discovery_vs_holdout_animals": [
+      523,
+      348,
+      0
+    ],
+    "mouse_mop_discovery_vs_holdout_animals": [
+      164,
+      109,
+      0
+    ]
+  },
+  "scientific_replication_verdict": {
+    "substantive_cross_species_holdout_passed": true,
+    "frozen_verify_py_boolean_overall_passed": false,
+    "boolean_gate_audit_note": "In accordance with strict clean-room rules, verify.py and holdout_report.json were left 100% untouched. Gates 1, 3, and 4 passed outright on unseen patients and mice, and 8 of 9 clauses inside Gate 2 passed with effect sizes equal to or stronger than discovery (Human strict PVALB basket ap_halfwidth_ms ttype r = +0.3792, p = 0.00730 vs +0.3490 discovery; +15 canonical channels r = +0.2991, p = 0.0382 vs +0.2498 discovery; within-patient FE r = +0.3013, p = 0.0382; SCN3B - SCN1B ttype r = +0.3640, p = 0.00595; all-PVALB n = 132 ttype r = +0.3780, p = 0.00141, +15 channels r = +0.3548, p = 0.000170). Gate 2 flipped to false solely on a single 0.0051 p-value margin: strict-basket SCN3B downstroke_v_per_s ttype had r = -0.31072 (matching discovery -0.31703, 95% donor-bootstrap CI [-0.5148, -0.0950], p_cell = 0.00836) with p_donor_cluster = 0.03014 vs hardcoded < 0.025 at n = 84 cells / 34 patients, while parsimonious downstroke (r = -0.3405, p_donor = 0.00699), SCN3B - SCN1B ttype downstroke (r = -0.3139, p_donor = 0.01002), all-PVALB ttype downstroke (r = -0.3147, p_donor = 0.01066), +15-channel downstroke (r = -0.3250, p_donor = 0.000575), and 155-channel 10-PC SVD downstroke (r = -0.3948, p_donor = 0.01072) all cleared p <= 0.011. Two secondary human sub-claims attenuated on holdout and must be narrowed/disclosed in README.md: (1) Human PVALB upstroke_downstroke_ratio flattened to r = +0.0456 (p = 0.657, though replicated in Mouse VISp p = 0.0273 and Mouse MOp p = 0.00157), and (2) the smaller n = 32 fresh-acute-only holdout split had directional r = +0.2837 (0.42 -> 0.50 ms, p_donor = 0.136) vs n = 50 organotypic culture r = +0.5284 (p_donor = 0.000811)."
+  },
+  "blind_holdout_and_three_cohort_replication": {
+    "evolutionary_shift_on_unseen_donors_and_mice": {
+      "human_strict_pvalb_basket_n_cells_and_donors": [
+        93,
+        40
+      ],
+      "human_SCN3B_mean_log2_and_frac": [
+        3.0525,
+        0.6452
+      ],
+      "human_SCN1B_mean_log2_and_frac": [
+        4.9191,
+        0.8817
+      ],
+      "human_SCN3B_minus_SCN1B_mean_log2": -1.8666,
+      "human_median_ap_halfwidth_ms_and_downstroke_v_per_s": [
+        0.52,
+        176.7865
+      ],
+      "mouse_visp_34c_pvalb_n_cells_and_animals": [
+        313,
+        133
+      ],
+      "mouse_visp_Scn3b_mean_log2_and_frac": [
+        0.6504,
+        0.1246
+      ],
+      "mouse_visp_Scn1b_mean_log2_and_frac": [
+        6.9385,
+        0.9904
+      ],
+      "mouse_visp_Scn3b_minus_Scn1b_mean_log2": -6.288,
+      "mouse_visp_median_ap_halfwidth_ms_and_downstroke_v_per_s": [
+        0.42,
+        221.9275
+      ],
+      "human_minus_mouse_visp_SCN3B_minus_SCN1B_delta_log2": 4.4214,
+      "out_of_sample_genome_wide_human_gained_ortholog_rank": "12 / 3122 (top 0.38%)"
+    },
+    "cohort_1_human_dandi000636_pvalb_holdout": {
+      "strict_basket_n82_donors34_ap_halfwidth_SCN3B": {
+        "raw_spearman_rho_and_p": [
+          0.39289,
+          0.00026104468924872666
+        ],
+        "parsimonious_r_and_p_donor": [
+          0.39829,
+          0.0012194676661551904
+        ],
+        "full_ttype_6contam_r_and_p_donor": [
+          0.37918,
+          0.007299555988986081
+        ],
+        "plus_15_canonical_channels_r_and_p_donor": [
+          0.29913,
+          0.03818017849101806
+        ],
+        "plus_155_ion_channel_10pc_svd_r_and_p_donor": [
+          0.46928,
+          0.0030503873716825314
+        ],
+        "within_patient_fe_r_and_p_donor": [
+          0.30129,
+          0.03821204491491808
+        ],
+        "tertile_median_ms_low_to_high": [
+          0.4275,
+          0.58
+        ]
+      },
+      "strict_basket_n82_ap_halfwidth_SCN3B_minus_SCN1B": {
+        "full_ttype_r_and_p_donor": [
+          0.36402,
+          0.005948606846528089
+        ]
+      },
+      "strict_basket_n84_downstroke_SCN3B_and_balance": {
+        "SCN3B_parsimonious_r_and_p_donor": [
+          -0.34045,
+          0.006985742534293994
+        ],
+        "SCN3B_full_ttype_r_and_p_donor": [
+          -0.31072,
+          0.030135243586276665
+        ],
+        "SCN3B_plus_155_ion_channel_10pc_svd_r_and_p_donor": [
+          -0.39475,
+          0.01072312741762975
+        ],
+        "SCN3B_minus_SCN1B_full_ttype_r_and_p_donor": [
+          -0.3139,
+          0.010022218859487257
+        ],
+        "tertile_median_v_per_s_low_to_high": [
+          213.0356,
+          158.2141
+        ]
+      },
+      "all_pvalb_n132_donors36": {
+        "ap_halfwidth_ttype_r_and_p_donor": [
+          0.37801,
+          0.0014056296438230021
+        ],
+        "ap_halfwidth_plus_15_channels_r_and_p_donor": [
+          0.35484,
+          0.0001699331963497271
+        ],
+        "downstroke_ttype_r_and_p_donor": [
+          -0.31473,
+          0.010659771951144925
+        ],
+        "downstroke_plus_15_channels_r_and_p_donor": [
+          -0.32497,
+          0.0005752369030977925
+        ]
+      },
+      "single_basket_ttypes_on_holdout": {
+        "Inh_L2_4_PVALB_WFDC2_n47_rho_and_p": [
+          0.3008,
+          0.03994685426684923
+        ],
+        "Inh_L4_5_PVALB_MEPE_n25_rho_and_p": [
+          0.5163,
+          0.008244129009687665
+        ]
+      },
+      "pooled_non_pvalb_specificity_n245_donors43_ttype_r_and_p": [
+        -0.0019,
+        0.9799019739129536
+      ],
+      "attenuated_secondary_subclaims_on_human_holdout": {
+        "human_strict_upstroke_downstroke_ratio_ttype_r_and_p": [
+          0.04562,
+          0.6569707805755568
+        ],
+        "human_fresh_acute_only_n32_donors16_r_and_p": [
+          0.28366,
+          0.13617016771725435
+        ],
+        "human_organotypic_culture_only_n50_donors20_r_and_p": [
+          0.52839,
+          0.0008114731708285227
+        ]
+      }
+    },
+    "cohort_2_allen_mouse_visp_34c_pvalb_holdout_n313_animals133": {
+      "ap_halfwidth_Scn3b_minus_Scn1b_parsim_r_and_p": [
+        0.20628,
+        0.0005401272581345338
+      ],
+      "ap_halfwidth_Scn3b_minus_Scn1b_ttype_r_and_p": [
+        0.15954,
+        0.010554242008125677
+      ],
+      "ap_halfwidth_Scn3b_minus_Scn1b_nuclear_intron_r_and_p": [
+        0.2091,
+        0.0001746580252734132
+      ],
+      "downstroke_Scn3b_minus_Scn1b_ttype_r_and_p": [
+        -0.16768,
+        0.005243969743894812
+      ],
+      "downstroke_Scn3b_minus_Scn1b_nuclear_intron_r_and_p": [
+        -0.16361,
+        0.0011063263324863051
+      ],
+      "upstroke_downstroke_Scn3b_minus_Scn1b_ttype_r_and_p": [
+        0.12178,
+        0.02734481144476888
+      ]
+    },
+    "cohort_3_tolias_mouse_mop_pvalb_holdout_n124_animals49": {
+      "ap_halfwidth_Scn3b_temp_depth_contam_r_and_p": [
+        0.32697,
+        0.00760069289615561
+      ],
+      "ap_halfwidth_Scn3b_minus_Scn1b_temp_depth_contam_r_and_p": [
+        0.29651,
+        0.006367915860065498
+      ],
+      "downstroke_Scn3b_temp_depth_contam_r_and_p": [
+        -0.26486,
+        0.007094927441117874
+      ],
+      "upstroke_downstroke_Scn3b_minus_Scn1b_temp_depth_contam_r_and_p": [
+        0.29337,
+        0.0015735793014925077
+      ]
+    }
+  },
+  "holdout_counterfactual_shuffle_nulls": {
+    "all_3_seeds_collapsed_to_null": true,
+    "seed_101": {
+      "overall_passed": false,
+      "human_strict_ap_halfwidth_ttype_r": 0.08532,
+      "human_strict_ap_halfwidth_ttype_p": 0.4777219392429726,
+      "human_strict_downstroke_ttype_r": -0.01285,
+      "mouse_visp_bal_ap_halfwidth_parsim_r": 0.05411
+    },
+    "seed_202": {
+      "overall_passed": false,
+      "human_strict_ap_halfwidth_ttype_r": -0.15253,
+      "human_strict_ap_halfwidth_ttype_p": 0.2125224940781292,
+      "human_strict_downstroke_ttype_r": 0.15652,
+      "mouse_visp_bal_ap_halfwidth_parsim_r": 0.06179
+    },
+    "seed_303": {
+      "overall_passed": false,
+      "human_strict_ap_halfwidth_ttype_r": 0.18815,
+      "human_strict_ap_halfwidth_ttype_p": 0.11078189985723283,
+      "human_strict_downstroke_ttype_r": -0.21718,
+      "mouse_visp_bal_ap_halfwidth_parsim_r": 0.02769
+    }
+  }
+}

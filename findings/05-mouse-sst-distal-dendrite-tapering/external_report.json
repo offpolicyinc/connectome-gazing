@@ -1,0 +1,397 @@
+{
+  "conjecture_id": "conjecture_01_distal_impedance_antidemocracy_shunt",
+  "title": "Electrotonic Distal Input-Impedance Anti-Democracy and Martinotti Shunt Amplification Along Cortical Pyramidal Dendrites",
+  "v1dd_independent_mouse_em": {
+    "presynaptic_class_distal_over_proximal_cleft_scaling": {
+      "Exc_onto_Exc": {
+        "n": 2129,
+        "mean": -0.082869,
+        "sem": 0.009968,
+        "median": -0.094725,
+        "geometric_fold_10pow": 0.8263,
+        "t_stat": -8.3135,
+        "p_two_sided": 1.635409203561978e-16,
+        "wilcoxon_p_two_sided": 3.364991447620126e-18
+      },
+      "Sst_MC_onto_Exc": {
+        "n": 4224,
+        "mean": 0.023388,
+        "sem": 0.003436,
+        "median": 0.025347,
+        "geometric_fold_10pow": 1.0553,
+        "t_stat": 6.8072,
+        "p_two_sided": 1.1350292548141559e-11,
+        "wilcoxon_p_two_sided": 5.221635345477831e-16
+      },
+      "Pvalb_BC_ChC_onto_Exc": {
+        "n": 3550,
+        "mean": -0.042013,
+        "sem": 0.004536,
+        "median": -0.04334,
+        "geometric_fold_10pow": 0.9078,
+        "t_stat": -9.2628,
+        "p_two_sided": 3.3566958230262703e-20,
+        "wilcoxon_p_two_sided": 2.3374272749857037e-22
+      },
+      "Vip_BPC_onto_Exc": {
+        "n": 374,
+        "mean": 0.023018,
+        "sem": 0.022983,
+        "median": 0.039678,
+        "geometric_fold_10pow": 1.0544,
+        "t_stat": 1.0015,
+        "p_two_sided": 0.3172322262021252,
+        "wilcoxon_p_two_sided": 0.18861251408530721
+      },
+      "Lamp5_NGC_onto_Exc": {
+        "n": 486,
+        "mean": -0.058508,
+        "sem": 0.018679,
+        "median": -0.046798,
+        "geometric_fold_10pow": 0.874,
+        "t_stat": -3.1323,
+        "p_two_sided": 0.0018392683463631422,
+        "wilcoxon_p_two_sided": 0.004447159086024303
+      }
+    },
+    "within_neuron_Sst_MC_over_Exc_distal_shunt_gain": {
+      "n": 1475,
+      "mean": 0.117708,
+      "sem": 0.01346,
+      "median": 0.129325,
+      "geometric_fold_10pow": 1.3113,
+      "t_stat": 8.7452,
+      "p_two_sided": 5.9547496226032004e-18,
+      "wilcoxon_p_two_sided": 8.788559623909313e-19,
+      "sign_consistent_count": 880,
+      "sign_consistent_fraction": 0.5966
+    },
+    "within_neuron_Sst_MC_over_Pvalb_BC_inhibitory_double_dissociation": {
+      "n": 2374,
+      "mean": 0.05993,
+      "sem": 0.007265,
+      "median": 0.06731,
+      "geometric_fold_10pow": 1.148,
+      "t_stat": 8.2496,
+      "p_two_sided": 2.6024898653598005e-16,
+      "wilcoxon_p_two_sided": 3.366154654273508e-18,
+      "sign_consistent_count": 1367,
+      "sign_consistent_fraction": 0.5758
+    },
+    "non_tuft_basal_zone_control_delta_depth_ge_minus15um": {
+      "exc_spine_distal_over_proximal_min2": {
+        "n": 178,
+        "mean": -0.083667,
+        "sem": 0.025926,
+        "median": -0.095765,
+        "geometric_fold_10pow": 0.8248,
+        "t_stat": -3.2271,
+        "p_two_sided": 0.0014898548689755333,
+        "wilcoxon_p_two_sided": 0.00048341335027087516,
+        "sign_consistent_count": 113,
+        "sign_consistent_fraction": 0.6348
+      },
+      "sst_mc_distal_over_proximal_min2": {
+        "n": 1714,
+        "mean": -0.018134,
+        "sem": 0.004479,
+        "median": -0.017381,
+        "geometric_fold_10pow": 0.9591,
+        "t_stat": -4.0487,
+        "p_two_sided": 5.38045687811446e-05,
+        "wilcoxon_p_two_sided": 6.450703570420183e-05
+      },
+      "paired_sst_mc_over_exc_shunt_gain_min2": {
+        "n": 140,
+        "mean": 0.057007,
+        "sem": 0.032923,
+        "median": 0.113906,
+        "geometric_fold_10pow": 1.1403,
+        "t_stat": 1.7315,
+        "p_two_sided": 0.08557428919000695,
+        "wilcoxon_p_two_sided": 0.031165186269742847,
+        "sign_consistent_count": 82,
+        "sign_consistent_fraction": 0.5857
+      }
+    },
+    "by_postsynaptic_pyramidal_subclass": {
+      "L2/3 IT": {
+        "exc_taper": {
+          "n": 475,
+          "mean": -0.132266,
+          "sem": 0.024412,
+          "median": -0.164076,
+          "geometric_fold_10pow": 0.7375,
+          "t_stat": -5.4181,
+          "p_two_sided": 9.601100421766329e-08,
+          "wilcoxon_p_two_sided": 1.5411764570243864e-07,
+          "sign_consistent_count": 286,
+          "sign_consistent_fraction": 0.6021
+        },
+        "mc_shift": {
+          "n": 475,
+          "mean": 0.037386,
+          "sem": 0.005741,
+          "median": 0.034936,
+          "geometric_fold_10pow": 1.0899,
+          "t_stat": 6.5124,
+          "p_two_sided": 1.8900122156929772e-10,
+          "wilcoxon_p_two_sided": 5.580669389199243e-12
+        },
+        "mc_over_exc_shunt_gain": {
+          "n": 475,
+          "mean": 0.169652,
+          "sem": 0.025054,
+          "median": 0.21577,
+          "geometric_fold_10pow": 1.4779,
+          "t_stat": 6.7714,
+          "p_two_sided": 3.7862600899426736e-11,
+          "wilcoxon_p_two_sided": 1.3282101688530518e-10,
+          "sign_consistent_count": 294,
+          "sign_consistent_fraction": 0.6189
+        }
+      },
+      "L4 IT": {
+        "exc_taper": {
+          "n": 79,
+          "mean": -0.108233,
+          "sem": 0.054664,
+          "median": -0.135632,
+          "geometric_fold_10pow": 0.7794,
+          "t_stat": -1.98,
+          "p_two_sided": 0.05123291386288137,
+          "wilcoxon_p_two_sided": 0.06192106175438633,
+          "sign_consistent_count": 48,
+          "sign_consistent_fraction": 0.6076
+        },
+        "mc_shift": {
+          "n": 79,
+          "mean": 0.022866,
+          "sem": 0.020335,
+          "median": 0.033907,
+          "geometric_fold_10pow": 1.0541,
+          "t_stat": 1.1245,
+          "p_two_sided": 0.26424713407985273,
+          "wilcoxon_p_two_sided": 0.1466519085282266
+        },
+        "mc_over_exc_shunt_gain": {
+          "n": 79,
+          "mean": 0.131099,
+          "sem": 0.058817,
+          "median": 0.218618,
+          "geometric_fold_10pow": 1.3524,
+          "t_stat": 2.2289,
+          "p_two_sided": 0.02869669076521376,
+          "wilcoxon_p_two_sided": 0.021623180489478748,
+          "sign_consistent_count": 47,
+          "sign_consistent_fraction": 0.5949
+        }
+      },
+      "L5 ET": {
+        "exc_taper": {
+          "n": 201,
+          "mean": -0.106439,
+          "sem": 0.018063,
+          "median": -0.086919,
+          "geometric_fold_10pow": 0.7826,
+          "t_stat": -5.8928,
+          "p_two_sided": 1.589591733189914e-08,
+          "wilcoxon_p_two_sided": 2.9597293357598045e-08,
+          "sign_consistent_count": 131,
+          "sign_consistent_fraction": 0.6517
+        },
+        "mc_shift": {
+          "n": 201,
+          "mean": -0.029831,
+          "sem": 0.011577,
+          "median": -0.035767,
+          "geometric_fold_10pow": 0.9336,
+          "t_stat": -2.5767,
+          "p_two_sided": 0.010693762096088208,
+          "wilcoxon_p_two_sided": 0.0019050403424042401
+        },
+        "mc_over_exc_shunt_gain": {
+          "n": 201,
+          "mean": 0.076607,
+          "sem": 0.020664,
+          "median": 0.039128,
+          "geometric_fold_10pow": 1.1929,
+          "t_stat": 3.7072,
+          "p_two_sided": 0.00027130524124231926,
+          "wilcoxon_p_two_sided": 0.0009934658530111353,
+          "sign_consistent_count": 111,
+          "sign_consistent_fraction": 0.5522
+        }
+      },
+      "L5 IT": {
+        "exc_taper": {
+          "n": 170,
+          "mean": -0.099989,
+          "sem": 0.031876,
+          "median": -0.10171,
+          "geometric_fold_10pow": 0.7943,
+          "t_stat": -3.1368,
+          "p_two_sided": 0.0020153527525385764,
+          "wilcoxon_p_two_sided": 0.002405737296266086,
+          "sign_consistent_count": 101,
+          "sign_consistent_fraction": 0.5941
+        },
+        "mc_shift": {
+          "n": 170,
+          "mean": -0.009071,
+          "sem": 0.018705,
+          "median": 0.017424,
+          "geometric_fold_10pow": 0.9793,
+          "t_stat": -0.485,
+          "p_two_sided": 0.6283370527881337,
+          "wilcoxon_p_two_sided": 0.738561292900765
+        },
+        "mc_over_exc_shunt_gain": {
+          "n": 170,
+          "mean": 0.090918,
+          "sem": 0.0376,
+          "median": 0.154798,
+          "geometric_fold_10pow": 1.2329,
+          "t_stat": 2.418,
+          "p_two_sided": 0.01666690811574423,
+          "wilcoxon_p_two_sided": 0.022406189561161267,
+          "sign_consistent_count": 101,
+          "sign_consistent_fraction": 0.5941
+        }
+      },
+      "L6 CT/IT": {
+        "exc_taper": {
+          "n": 542,
+          "mean": -0.063805,
+          "sem": 0.019581,
+          "median": -0.072258,
+          "geometric_fold_10pow": 0.8634,
+          "t_stat": -3.2586,
+          "p_two_sided": 0.0011900292523178133,
+          "wilcoxon_p_two_sided": 0.00020328828787020734,
+          "sign_consistent_count": 314,
+          "sign_consistent_fraction": 0.5793
+        },
+        "mc_shift": {
+          "n": 542,
+          "mean": 0.032223,
+          "sem": 0.013759,
+          "median": 0.007752,
+          "geometric_fold_10pow": 1.077,
+          "t_stat": 2.3419,
+          "p_two_sided": 0.01954629717858946,
+          "wilcoxon_p_two_sided": 0.07535688999751007
+        },
+        "mc_over_exc_shunt_gain": {
+          "n": 542,
+          "mean": 0.096028,
+          "sem": 0.023977,
+          "median": 0.120412,
+          "geometric_fold_10pow": 1.2475,
+          "t_stat": 4.0049,
+          "p_two_sided": 7.070953327030491e-05,
+          "wilcoxon_p_two_sided": 1.7599312990126437e-05,
+          "sign_consistent_count": 323,
+          "sign_consistent_fraction": 0.5959
+        }
+      }
+    },
+    "spatial_8_subcolumn_replication_ie_gain": {
+      "n": 8,
+      "mean": 0.116634,
+      "sem": 0.012873,
+      "median": 0.112782,
+      "geometric_fold_10pow": 1.3081,
+      "t_stat": 9.0602,
+      "p_two_sided": 4.084654660311216e-05,
+      "wilcoxon_p_two_sided": 0.0078125,
+      "sign_consistent_count": 8,
+      "sign_consistent_fraction": 1.0
+    },
+    "spatial_8_subcolumn_replication_exc_taper": {
+      "n": 8,
+      "mean": -0.083252,
+      "sem": 0.009231,
+      "median": -0.082189,
+      "geometric_fold_10pow": 0.8256,
+      "t_stat": -9.0183,
+      "p_two_sided": 4.209569047126679e-05,
+      "wilcoxon_p_two_sided": 0.0078125,
+      "sign_consistent_count": 8,
+      "sign_consistent_fraction": 1.0
+    }
+  },
+  "h01_human_temporal_cortex_em": {
+    "modality_boundary_note": "Public Human H01 CREST releases (Shapson-Coe et al., Science 2024) segment 3D synapse coordinates, asymmetric/symmetric polarity, and spine-vs-shaft placement without 3D PSD cleft voxel volumes (cleft_size), so unitary PSD-area tapering cannot be measured directly in H01. Instead, we test 1D dendritic linear cable density (synapses/um) and the distal-vs-proximal I/E synaptic density ratio across manually proofread Human H01 pyramidal SWC trees (distal >=160 um vs proximal 40..100 um).",
+    "n_proofread_human_pyramidal_trees_paired": 79,
+    "within_human_pyramid_exc_linear_density_distal_over_proximal": {
+      "n": 79,
+      "mean": -0.210641,
+      "sem": 0.057749,
+      "median": -0.067769,
+      "geometric_fold_10pow": 0.6157,
+      "t_stat": -3.6475,
+      "p_two_sided": 0.00047614832767646156,
+      "wilcoxon_p_two_sided": 0.0008898875932623577
+    },
+    "within_human_pyramid_inh_linear_density_distal_over_proximal": {
+      "n": 79,
+      "mean": -0.320145,
+      "sem": 0.048965,
+      "median": -0.225827,
+      "geometric_fold_10pow": 0.4785,
+      "t_stat": -6.5382,
+      "p_two_sided": 5.873095740805603e-09,
+      "wilcoxon_p_two_sided": 2.016971127311591e-09
+    },
+    "within_human_pyramid_inh_over_exc_density_ratio_distal_over_proximal": {
+      "n": 79,
+      "mean": -0.109505,
+      "sem": 0.026846,
+      "median": -0.083807,
+      "geometric_fold_10pow": 0.7771,
+      "t_stat": -4.079,
+      "p_two_sided": 0.00010828400018977289,
+      "wilcoxon_p_two_sided": 4.585326602302095e-05
+    }
+  },
+  "neuropixels_30khz_monosynaptic_ccg": {
+    "available": true,
+    "n_sessions": 9,
+    "visp_RS_to_RS_monosynaptic_efficacy_distal_ge120um_vs_proximal_25_80um": {
+      "n_distal_ge120um": 128,
+      "n_proximal_25_80um": 73,
+      "mean_distal_ge120um": 0.02498,
+      "sem_distal_ge120um": 0.002201,
+      "median_distal_ge120um": 0.017642,
+      "mean_proximal_25_80um": 0.012306,
+      "sem_proximal_25_80um": 0.001285,
+      "median_proximal_25_80um": 0.010184,
+      "ratio_mean_a_over_b": 2.03,
+      "welch_t": 4.9729,
+      "welch_p_two_sided": 1.4724018591826562e-06,
+      "mannwhitney_p_two_sided": 2.2879861620911126e-05
+    },
+    "visp_RS_to_RS_efficacy_vs_probe_distance_partial_spearman": {
+      "n": 218,
+      "r": 0.00373,
+      "t_stat": 0.0536,
+      "p_two_sided": 0.9573261485472775,
+      "df": 206
+    },
+    "visp_RS_to_RS_peak_latency_ms_vs_probe_distance_partial_spearman": {
+      "n": 218,
+      "r": 0.2167,
+      "t_stat": 3.1859,
+      "p_two_sided": 0.0016674835409445426,
+      "df": 206
+    },
+    "visp_Inh_to_RS_trough_efficacy_vs_probe_distance_partial_spearman": {
+      "n": 192,
+      "r": -0.22288,
+      "t_stat": -3.1348,
+      "p_two_sided": 0.0019954896260530627,
+      "df": 188
+    }
+  }
+}

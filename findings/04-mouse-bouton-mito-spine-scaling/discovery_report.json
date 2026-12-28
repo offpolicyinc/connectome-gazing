@@ -1,0 +1,295 @@
+{
+  "finding_id": "01-bouton-mitochondria-target-bifurcation",
+  "title": "Presynaptic Bouton Mitochondria Amplify Postsynaptic Cleft Volume Nearly Threefold More Strongly Onto Spiny Pyramids Than Onto Aspiny Interneurons Along Divergent Axons",
+  "data_dir": "datasets/mouse_organelles/cache/discovery",
+  "shuffle_seed": null,
+  "pinky_voxel_calibration_nm": "3.58 x 3.58 x 40.0 nm^3",
+  "cumulative_hypotheses_tested_track07": 12,
+  "primary_within_axon_target_fixed_effects_2x2": {
+    "sufficient_data": true,
+    "n_multi_contact_cell_synapses": 132940,
+    "n_axon_x_target_groups": 37460,
+    "n_presynaptic_axons": 36629,
+    "n_postsynaptic_neurons": 124,
+    "within_axon_fe_geom_fold_on_excitatory": 1.6126,
+    "within_axon_fe_geom_fold_on_inhibitory": 1.2014,
+    "within_axon_fe_relative_ratio_e_over_i": 1.3444,
+    "beta_within_axon_fe_interaction_log10": 0.128525,
+    "se_two_way_clustered": 0.014602,
+    "t_two_way_clustered": 8.8021,
+    "df_min_cluster": 123,
+    "p_two_way_clustered": 1.0218917566292283e-14
+  },
+  "pooled_two_way_clustered_2x2": {
+    "label": "pooled_putative_excitatory_axons_ge20um",
+    "sufficient_data": true,
+    "n_synapses": 176276,
+    "n_presynaptic_axons": 74006,
+    "n_postsynaptic_neurons": 124,
+    "counts_e_mito0_mito1": [
+      65629,
+      99242
+    ],
+    "counts_i_mito0_mito1": [
+      4161,
+      7244
+    ],
+    "bouton_mito_occupancy_on_e": 0.60194,
+    "bouton_mito_occupancy_on_i": 0.63516,
+    "geom_fold_on_excitatory": 1.5604,
+    "geom_fold_on_inhibitory": 1.1806,
+    "relative_geom_ratio_e_over_i": 1.3217,
+    "unlogged_arith_fold_on_excitatory": 1.7487,
+    "unlogged_arith_fold_on_inhibitory": 1.2193,
+    "unlogged_relative_ratio_e_over_i": 1.4341,
+    "jump_e_log10": 0.19323,
+    "jump_i_log10": 0.0721,
+    "raw_diff_of_jumps_log10": 0.12113,
+    "beta_interaction_log10": 0.120824,
+    "se_two_way_clustered": 0.010727,
+    "t_two_way_clustered": 11.2632,
+    "df_min_cluster": 123,
+    "p_two_way_clustered": 1.177158433658998e-20
+  },
+  "experiment_wide_bh_fdr_q_primary": 1.226270107955074e-13,
+  "crossed_sender_x_receiver_pigeonhole_bootstrap": {
+    "n_valid_draws": 2000,
+    "boot_mean_diff_log10": 0.12175,
+    "boot_sd_diff_log10": 0.01488,
+    "ci95_log10": [
+      0.09248,
+      0.15075
+    ],
+    "ci95_geom_ratio": [
+      1.2373,
+      1.415
+    ],
+    "ci95_excludes_zero": true,
+    "p_one_sided_nonpositive": 0.0004997501249375312
+  },
+  "within_axon_mito_permutation_null": {
+    "n_multi_bouton_synapses": 140675,
+    "n_multi_bouton_axons": 38405,
+    "obs_diff_of_jumps_log10": 0.122473,
+    "null_mean": 0.041959,
+    "null_sd": 0.005656,
+    "z_null": 14.2341,
+    "p_empirical_two_sided": 0.0004997501249375312,
+    "n_perm": 2000
+  },
+  "within_single_4quadrant_divergent_axons_excitatory": {
+    "n_4quadrant_axons": 329,
+    "within_axon_geom_fold_on_e": 1.7863,
+    "within_axon_geom_fold_on_i": 1.2941,
+    "within_axon_mean_delta_delta_log10": 0.13997,
+    "within_axon_sem_log10": 0.03061,
+    "fraction_positive_axons": 0.5897,
+    "paired_t_stat": 4.5725,
+    "paired_p_two_sided": 6.838870070410811e-06,
+    "wilcoxon_p_two_sided": 5.996198542337046e-06
+  },
+  "within_single_4quadrant_divergent_axons_all": {
+    "n_4quadrant_axons": 340,
+    "within_axon_geom_fold_on_e": 1.7507,
+    "within_axon_geom_fold_on_i": 1.3102,
+    "within_axon_mean_delta_delta_log10": 0.12586,
+    "within_axon_sem_log10": 0.03032,
+    "fraction_positive_axons": 0.5765,
+    "paired_t_stat": 4.1517,
+    "paired_p_two_sided": 4.1803117348952176e-05,
+    "wilcoxon_p_two_sided": 4.337993454138807e-05
+  },
+  "equal_weighted_postsynaptic_receiver_cells": {
+    "n_exc_receivers": 113,
+    "n_inh_receivers": 11,
+    "exc_receiver_mean_geom_fold": 1.5606,
+    "exc_receiver_median_fold": 1.5574,
+    "exc_receiver_iqr_fold": [
+      1.4641,
+      1.66
+    ],
+    "inh_receiver_mean_geom_fold": 1.1655,
+    "inh_receiver_median_fold": 1.1581,
+    "inh_receiver_iqr_fold": [
+      1.1169,
+      1.2343
+    ],
+    "inh_receiver_max_fold": 1.3647,
+    "welch_t_stat": 11.4547,
+    "welch_p_two_sided": 7.123890153594876e-08,
+    "mann_whitney_p_two_sided": 6.81595380413068e-08
+  },
+  "confounder_and_truncation_controls": {
+    "all_axons_ge20um": {
+      "label": "all_axons_ge20um_pre_mitos_ge2",
+      "sufficient_data": true,
+      "n_synapses": 187556,
+      "n_presynaptic_axons": 75966,
+      "n_postsynaptic_neurons": 124,
+      "counts_e_mito0_mito1": [
+        66797,
+        108874
+      ],
+      "counts_i_mito0_mito1": [
+        4229,
+        7656
+      ],
+      "bouton_mito_occupancy_on_e": 0.61976,
+      "bouton_mito_occupancy_on_i": 0.64417,
+      "geom_fold_on_excitatory": 1.5239,
+      "geom_fold_on_inhibitory": 1.1833,
+      "relative_geom_ratio_e_over_i": 1.2878,
+      "unlogged_arith_fold_on_excitatory": 1.6947,
+      "unlogged_arith_fold_on_inhibitory": 1.2232,
+      "unlogged_relative_ratio_e_over_i": 1.3855,
+      "jump_e_log10": 0.18296,
+      "jump_i_log10": 0.07311,
+      "raw_diff_of_jumps_log10": 0.10985,
+      "beta_interaction_log10": 0.108789,
+      "se_two_way_clustered": 0.011021,
+      "t_two_way_clustered": 9.8713,
+      "df_min_cluster": 123,
+      "p_two_way_clustered": 2.7900681079180326e-17
+    },
+    "volume_interior_ge8um_from_borders": {
+      "label": "volume_interior_ge8um_from_borders",
+      "sufficient_data": true,
+      "n_synapses": 156463,
+      "n_presynaptic_axons": 66787,
+      "n_postsynaptic_neurons": 124,
+      "counts_e_mito0_mito1": [
+        58530,
+        88063
+      ],
+      "counts_i_mito0_mito1": [
+        3635,
+        6235
+      ],
+      "bouton_mito_occupancy_on_e": 0.60073,
+      "bouton_mito_occupancy_on_i": 0.63171,
+      "geom_fold_on_excitatory": 1.5591,
+      "geom_fold_on_inhibitory": 1.1713,
+      "relative_geom_ratio_e_over_i": 1.3311,
+      "unlogged_arith_fold_on_excitatory": 1.7489,
+      "unlogged_arith_fold_on_inhibitory": 1.2097,
+      "unlogged_relative_ratio_e_over_i": 1.4457,
+      "jump_e_log10": 0.19288,
+      "jump_i_log10": 0.06866,
+      "raw_diff_of_jumps_log10": 0.12422,
+      "beta_interaction_log10": 0.12385,
+      "se_two_way_clustered": 0.009964,
+      "t_two_way_clustered": 12.4303,
+      "df_min_cluster": 123,
+      "p_two_way_clustered": 1.7697021032512468e-23
+    },
+    "single_contact_N1_pairs_only": {
+      "label": "single_contact_N1_pairs_only",
+      "sufficient_data": true,
+      "n_synapses": 152021,
+      "n_presynaptic_axons": 72042,
+      "n_postsynaptic_neurons": 124,
+      "counts_e_mito0_mito1": [
+        58359,
+        84290
+      ],
+      "counts_i_mito0_mito1": [
+        3510,
+        5862
+      ],
+      "bouton_mito_occupancy_on_e": 0.59089,
+      "bouton_mito_occupancy_on_i": 0.62548,
+      "geom_fold_on_excitatory": 1.569,
+      "geom_fold_on_inhibitory": 1.1874,
+      "relative_geom_ratio_e_over_i": 1.3213,
+      "unlogged_arith_fold_on_excitatory": 1.767,
+      "unlogged_arith_fold_on_inhibitory": 1.2247,
+      "unlogged_relative_ratio_e_over_i": 1.4428,
+      "jump_e_log10": 0.19562,
+      "jump_i_log10": 0.07461,
+      "raw_diff_of_jumps_log10": 0.12101,
+      "beta_interaction_log10": 0.121383,
+      "se_two_way_clustered": 0.010176,
+      "t_two_way_clustered": 11.9286,
+      "df_min_cluster": 123,
+      "p_two_way_clustered": 2.87419217422759e-22
+    },
+    "mitochondria_rich_axons_ge5_mitos": {
+      "label": "mitochondria_rich_axons_ge5_mitos",
+      "sufficient_data": true,
+      "n_synapses": 140682,
+      "n_presynaptic_axons": 48905,
+      "n_postsynaptic_neurons": 124,
+      "counts_e_mito0_mito1": [
+        50727,
+        80623
+      ],
+      "counts_i_mito0_mito1": [
+        3304,
+        6028
+      ],
+      "bouton_mito_occupancy_on_e": 0.6138,
+      "bouton_mito_occupancy_on_i": 0.64595,
+      "geom_fold_on_excitatory": 1.5593,
+      "geom_fold_on_inhibitory": 1.1848,
+      "relative_geom_ratio_e_over_i": 1.3161,
+      "unlogged_arith_fold_on_excitatory": 1.7501,
+      "unlogged_arith_fold_on_inhibitory": 1.2212,
+      "unlogged_relative_ratio_e_over_i": 1.4331,
+      "jump_e_log10": 0.19292,
+      "jump_i_log10": 0.07363,
+      "raw_diff_of_jumps_log10": 0.11929,
+      "beta_interaction_log10": 0.119073,
+      "se_two_way_clustered": 0.010488,
+      "t_two_way_clustered": 11.3537,
+      "df_min_cluster": 123,
+      "p_two_way_clustered": 7.099861183062367e-21
+    },
+    "orthogonal_yz_subcolumn_quadrants": {
+      "n_populated_quadrants": 4,
+      "n_positive_quadrants": 4,
+      "quadrant_diff_of_jumps_log10": {
+        "Y0_Z0": 0.14452,
+        "Y0_Z1": 0.1007,
+        "Y1_Z0": 0.17296,
+        "Y1_Z1": 0.11185
+      }
+    }
+  },
+  "postsynaptic_3d_spine_volume_mediation": {
+    "n_segmented_pyc_spines": 431,
+    "counts_mito0_mito1": [
+      202,
+      229
+    ],
+    "cleft_geom_fold_mito_over_nomito": 1.8455,
+    "spine_volume_geom_fold_mito_over_nomito": 1.7375,
+    "beta_mito_unadjusted_log10": 0.266106,
+    "p_mito_unadjusted_two_way": 2.2214790383645512e-07,
+    "beta_mito_controlling_spine_volume_log10": 0.040302,
+    "p_mito_controlling_spine_volume_two_way": 0.09169831005657939,
+    "spine_volume_mediated_fraction": 0.8485
+  },
+  "three_mouse_cross_connectome_singleton_dispersion_bridge": {
+    "microns_minnie65_v1412_singleton_dispersion": {
+      "n_doubly_proofread_divergent_axons": 25,
+      "mean_within_axon_log10_sd_on_e": 0.49327,
+      "mean_within_axon_log10_sd_on_i": 0.33814,
+      "mean_delta_sd_e_minus_i": 0.15513,
+      "fraction_axons_e_wider_than_i": 0.76,
+      "paired_t_stat": 3.9173,
+      "paired_p_two_sided": 0.0006492699294975467
+    },
+    "allen_v1dd_v742_singleton_dispersion": {
+      "n_doubly_proofread_divergent_axons": 416,
+      "mean_within_axon_log10_sd_on_e": 0.41445,
+      "mean_within_axon_log10_sd_on_i": 0.27931,
+      "mean_delta_sd_e_minus_i": 0.13514,
+      "fraction_axons_e_wider_than_i": 0.9543,
+      "paired_t_stat": 35.6788,
+      "paired_p_two_sided": 1.660128586525086e-128
+    }
+  },
+  "runtime_seconds": 52.542,
+  "peak_rss_mb": 961.47,
+  "overall_passed": true
+}

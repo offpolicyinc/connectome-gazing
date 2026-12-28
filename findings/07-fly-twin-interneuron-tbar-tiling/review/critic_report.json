@@ -1,0 +1,602 @@
+{
+  "malecns_per_glomerulus_ci": [
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "L",
+      "pair": "lLN2F_a(10096) vs lLN2F_b(10133)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.083,
+      "obs_over_exp_glom_ci95": [
+        2.2482,
+        2.0115,
+        2.4793
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "L",
+      "pair": "lLN2F_a(10096) vs lLN2F_b(10376)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.042,
+      "obs_over_exp_glom_ci95": [
+        2.0928,
+        1.9369,
+        2.2561
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "L",
+      "pair": "lLN2F_a(10096) vs lLN2F_a(10459)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.875,
+      "obs_over_exp_glom_ci95": [
+        0.5108,
+        0.3753,
+        0.6514
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "L",
+      "pair": "lLN2F_b(10133) vs lLN2F_b(10376)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.938,
+      "obs_over_exp_glom_ci95": [
+        0.3729,
+        0.2942,
+        0.4567
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "L",
+      "pair": "lLN2F_b(10133) vs lLN2F_a(10459)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.042,
+      "obs_over_exp_glom_ci95": [
+        2.1627,
+        1.9672,
+        2.3509
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "R",
+      "pair": "lLN2F_b(10169) vs lLN2F_a(10254)",
+      "n_gloms_active": 47,
+      "frac_gloms_obs_lt_exp": 0.085,
+      "obs_over_exp_glom_ci95": [
+        1.6507,
+        1.4614,
+        1.8778
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "R",
+      "pair": "lLN2F_b(10169) vs lLN2F_a(10456)",
+      "n_gloms_active": 47,
+      "frac_gloms_obs_lt_exp": 0.085,
+      "obs_over_exp_glom_ci95": [
+        1.7099,
+        1.5212,
+        1.9203
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "R",
+      "pair": "lLN2F_b(10169) vs lLN2F_b(10515)",
+      "n_gloms_active": 47,
+      "frac_gloms_obs_lt_exp": 0.979,
+      "obs_over_exp_glom_ci95": [
+        0.3357,
+        0.2643,
+        0.4237
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "R",
+      "pair": "lLN2T_c(10201) vs lLN2T_c(10650)",
+      "n_gloms_active": 19,
+      "frac_gloms_obs_lt_exp": 0.947,
+      "obs_over_exp_glom_ci95": [
+        0.3129,
+        0.1408,
+        0.5279
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "R",
+      "pair": "lLN2F_a(10254) vs lLN2F_a(10456)",
+      "n_gloms_active": 50,
+      "frac_gloms_obs_lt_exp": 0.94,
+      "obs_over_exp_glom_ci95": [
+        0.3351,
+        0.2511,
+        0.4329
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "R",
+      "pair": "lLN2F_a(10254) vs lLN2F_b(10515)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.062,
+      "obs_over_exp_glom_ci95": [
+        1.6691,
+        1.5056,
+        1.8728
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "L",
+      "pair": "lLN2F_b(10376) vs lLN2F_a(10459)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.125,
+      "obs_over_exp_glom_ci95": [
+        2.03,
+        1.8842,
+        2.1714
+      ]
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "R",
+      "pair": "lLN2F_a(10456) vs lLN2F_b(10515)",
+      "n_gloms_active": 48,
+      "frac_gloms_obs_lt_exp": 0.083,
+      "obs_over_exp_glom_ci95": [
+        1.6506,
+        1.4743,
+        1.8737
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "L",
+      "pair": "lLN2T_d(11399) vs lLN2T_d(11556)",
+      "n_gloms_active": 19,
+      "frac_gloms_obs_lt_exp": 0.895,
+      "obs_over_exp_glom_ci95": [
+        0.3756,
+        0.1614,
+        0.6191
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "L",
+      "pair": "lLN2T_c(11517) vs lLN2T_c(527470)",
+      "n_gloms_active": 21,
+      "frac_gloms_obs_lt_exp": 0.952,
+      "obs_over_exp_glom_ci95": [
+        0.3578,
+        0.0855,
+        0.7922
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "R",
+      "pair": "lLN2T_d(11788) vs lLN2T_d(519242)",
+      "n_gloms_active": 15,
+      "frac_gloms_obs_lt_exp": 0.933,
+      "obs_over_exp_glom_ci95": [
+        0.4365,
+        0.2334,
+        0.5968
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "L",
+      "pair": "lLN2T_b(13431) vs lLN2T_b(14243)",
+      "n_gloms_active": 38,
+      "frac_gloms_obs_lt_exp": 1.0,
+      "obs_over_exp_glom_ci95": [
+        0.2401,
+        0.1891,
+        0.2942
+      ]
+    },
+    {
+      "kind": "TWIN",
+      "side": "R",
+      "pair": "lLN2T_b(16460) vs lLN2T_b(67052)",
+      "n_gloms_active": 36,
+      "frac_gloms_obs_lt_exp": 1.0,
+      "obs_over_exp_glom_ci95": [
+        0.203,
+        0.1096,
+        0.2878
+      ]
+    }
+  ],
+  "malecns_same_axon_spatial_decay": {
+    "lLN2F_a_L": {
+      "0.05_0.5_um": 0.9813,
+      "0.5_1.5_um": 0.8338,
+      "1.5_3.5_um": 0.5767,
+      "3.5_8.0_um": 0.5014
+    },
+    "lLN2F_b_L": {
+      "0.05_0.5_um": 0.9679,
+      "0.5_1.5_um": 0.77,
+      "1.5_3.5_um": 0.5825,
+      "3.5_8.0_um": 0.5228
+    },
+    "lLN2F_a_R": {
+      "0.05_0.5_um": 0.9776,
+      "0.5_1.5_um": 0.8262,
+      "1.5_3.5_um": 0.5807,
+      "3.5_8.0_um": 0.5036
+    },
+    "lLN2F_b_R": {
+      "0.05_0.5_um": 0.9654,
+      "0.5_1.5_um": 0.7733,
+      "1.5_3.5_um": 0.564,
+      "3.5_8.0_um": 0.5153
+    }
+  },
+  "flywire_140nm_clustered_tbars": [
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575940605758142) vs lLN2F_b(720575940609282825)",
+      "obs_shared_140nm_tbars": 142,
+      "exp_shared_140nm_tbars": 107.5,
+      "obs_over_exp": 1.3206
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575940605758142) vs lLN2F_b(720575940634545890)",
+      "obs_shared_140nm_tbars": 127,
+      "exp_shared_140nm_tbars": 100.7,
+      "obs_over_exp": 1.2612
+    },
+    {
+      "kind": "TWIN",
+      "side": "right",
+      "pair": "lLN2F_a(720575940605758142) vs lLN2F_a(720575940640803200)",
+      "obs_shared_140nm_tbars": 10,
+      "exp_shared_140nm_tbars": 56.9,
+      "obs_over_exp": 0.1756
+    },
+    {
+      "kind": "TWIN",
+      "side": "right",
+      "pair": "lLN2F_b(720575940609282825) vs lLN2F_b(720575940634545890)",
+      "obs_shared_140nm_tbars": 47,
+      "exp_shared_140nm_tbars": 181.1,
+      "obs_over_exp": 0.2596
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_b(720575940609282825) vs lLN2F_a(720575940640803200)",
+      "obs_shared_140nm_tbars": 131,
+      "exp_shared_140nm_tbars": 94.7,
+      "obs_over_exp": 1.3828
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575940623000858) vs lLN2F_a(720575940623788040)",
+      "obs_shared_140nm_tbars": 147,
+      "exp_shared_140nm_tbars": 117.7,
+      "obs_over_exp": 1.2492
+    },
+    {
+      "kind": "TWIN",
+      "side": "left",
+      "pair": "lLN2F_b(720575940623000858) vs lLN2F_b(720575940632795532)",
+      "obs_shared_140nm_tbars": 38,
+      "exp_shared_140nm_tbars": 222.0,
+      "obs_over_exp": 0.1712
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575940623000858) vs lLN2F_a(720575940638128474)",
+      "obs_shared_140nm_tbars": 172,
+      "exp_shared_140nm_tbars": 130.1,
+      "obs_over_exp": 1.3225
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575940623788040) vs lLN2F_b(720575940632795532)",
+      "obs_shared_140nm_tbars": 138,
+      "exp_shared_140nm_tbars": 112.4,
+      "obs_over_exp": 1.2273
+    },
+    {
+      "kind": "TWIN",
+      "side": "left",
+      "pair": "lLN2F_a(720575940623788040) vs lLN2F_a(720575940638128474)",
+      "obs_shared_140nm_tbars": 9,
+      "exp_shared_140nm_tbars": 66.6,
+      "obs_over_exp": 0.1352
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575940632795532) vs lLN2F_a(720575940638128474)",
+      "obs_shared_140nm_tbars": 169,
+      "exp_shared_140nm_tbars": 122.8,
+      "obs_over_exp": 1.3759
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_b(720575940634545890) vs lLN2F_a(720575940640803200)",
+      "obs_shared_140nm_tbars": 128,
+      "exp_shared_140nm_tbars": 94.3,
+      "obs_over_exp": 1.3579
+    }
+  ],
+  "banc_140nm_clustered_tbars": [
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941439824402) vs lLN2F_a(720575941519202732)",
+      "obs_shared_140nm_tbars": 87,
+      "exp_shared_140nm_tbars": 64.0,
+      "obs_over_exp": 1.3593
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941439824402) vs lLN2F_b(720575941596694823)",
+      "obs_shared_140nm_tbars": 164,
+      "exp_shared_140nm_tbars": 103.7,
+      "obs_over_exp": 1.5817
+    },
+    {
+      "kind": "TWIN",
+      "side": "right",
+      "pair": "lLN2T_b(720575941439824402) vs lLN2T_b(720575941416243860)",
+      "obs_shared_140nm_tbars": 7,
+      "exp_shared_140nm_tbars": 58.7,
+      "obs_over_exp": 0.1192
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941439824402) vs lLN2F_a(720575941508123708)",
+      "obs_shared_140nm_tbars": 68,
+      "exp_shared_140nm_tbars": 60.3,
+      "obs_over_exp": 1.1274
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941439824402) vs lLN2F_b(720575941653756145)",
+      "obs_shared_140nm_tbars": 195,
+      "exp_shared_140nm_tbars": 118.1,
+      "obs_over_exp": 1.6515
+    },
+    {
+      "kind": "TWIN",
+      "side": "left",
+      "pair": "lLN2F_a(720575941472725771) vs lLN2F_a(720575941474918442)",
+      "obs_shared_140nm_tbars": 20,
+      "exp_shared_140nm_tbars": 74.1,
+      "obs_over_exp": 0.2699
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941472725771) vs lLN2F_b(720575941585819999)",
+      "obs_shared_140nm_tbars": 156,
+      "exp_shared_140nm_tbars": 119.7,
+      "obs_over_exp": 1.3038
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941472725771) vs lLN2T_b(720575941599261340)",
+      "obs_shared_140nm_tbars": 75,
+      "exp_shared_140nm_tbars": 57.3,
+      "obs_over_exp": 1.31
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941472725771) vs lLN2F_b(720575941613506989)",
+      "obs_shared_140nm_tbars": 172,
+      "exp_shared_140nm_tbars": 106.9,
+      "obs_over_exp": 1.6094
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941472725771) vs lLN2T_b(720575941628446521)",
+      "obs_shared_140nm_tbars": 53,
+      "exp_shared_140nm_tbars": 38.7,
+      "obs_over_exp": 1.3711
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941474918442) vs lLN2F_b(720575941585819999)",
+      "obs_shared_140nm_tbars": 167,
+      "exp_shared_140nm_tbars": 118.3,
+      "obs_over_exp": 1.4118
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941474918442) vs lLN2T_b(720575941599261340)",
+      "obs_shared_140nm_tbars": 52,
+      "exp_shared_140nm_tbars": 55.6,
+      "obs_over_exp": 0.9345
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941474918442) vs lLN2F_b(720575941613506989)",
+      "obs_shared_140nm_tbars": 184,
+      "exp_shared_140nm_tbars": 108.7,
+      "obs_over_exp": 1.6921
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_a(720575941474918442) vs lLN2T_b(720575941628446521)",
+      "obs_shared_140nm_tbars": 52,
+      "exp_shared_140nm_tbars": 36.8,
+      "obs_over_exp": 1.4137
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575941519202732) vs lLN2F_b(720575941596694823)",
+      "obs_shared_140nm_tbars": 151,
+      "exp_shared_140nm_tbars": 109.6,
+      "obs_over_exp": 1.3771
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575941519202732) vs lLN2T_b(720575941416243860)",
+      "obs_shared_140nm_tbars": 94,
+      "exp_shared_140nm_tbars": 72.6,
+      "obs_over_exp": 1.2954
+    },
+    {
+      "kind": "TWIN",
+      "side": "right",
+      "pair": "lLN2F_a(720575941519202732) vs lLN2F_a(720575941508123708)",
+      "obs_shared_140nm_tbars": 23,
+      "exp_shared_140nm_tbars": 80.7,
+      "obs_over_exp": 0.2849
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575941519202732) vs lLN2F_b(720575941653756145)",
+      "obs_shared_140nm_tbars": 192,
+      "exp_shared_140nm_tbars": 131.2,
+      "obs_over_exp": 1.4632
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2T_b(720575941568333102) vs lLN2F_b(720575941585819999)",
+      "obs_shared_140nm_tbars": 73,
+      "exp_shared_140nm_tbars": 43.3,
+      "obs_over_exp": 1.6867
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2T_b(720575941568333102) vs lLN2F_b(720575941613506989)",
+      "obs_shared_140nm_tbars": 46,
+      "exp_shared_140nm_tbars": 31.9,
+      "obs_over_exp": 1.4415
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575941585819999) vs lLN2T_b(720575941599261340)",
+      "obs_shared_140nm_tbars": 181,
+      "exp_shared_140nm_tbars": 112.6,
+      "obs_over_exp": 1.6079
+    },
+    {
+      "kind": "TWIN",
+      "side": "left",
+      "pair": "lLN2F_b(720575941585819999) vs lLN2F_b(720575941613506989)",
+      "obs_shared_140nm_tbars": 54,
+      "exp_shared_140nm_tbars": 191.9,
+      "obs_over_exp": 0.2814
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575941585819999) vs lLN2T_b(720575941628446521)",
+      "obs_shared_140nm_tbars": 117,
+      "exp_shared_140nm_tbars": 79.8,
+      "obs_over_exp": 1.4664
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_b(720575941596694823) vs lLN2T_b(720575941416243860)",
+      "obs_shared_140nm_tbars": 180,
+      "exp_shared_140nm_tbars": 110.2,
+      "obs_over_exp": 1.633
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_b(720575941596694823) vs lLN2F_a(720575941508123708)",
+      "obs_shared_140nm_tbars": 172,
+      "exp_shared_140nm_tbars": 109.3,
+      "obs_over_exp": 1.573
+    },
+    {
+      "kind": "TWIN",
+      "side": "right",
+      "pair": "lLN2F_b(720575941596694823) vs lLN2F_b(720575941653756145)",
+      "obs_shared_140nm_tbars": 47,
+      "exp_shared_140nm_tbars": 226.2,
+      "obs_over_exp": 0.2078
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941416243860) vs lLN2F_a(720575941508123708)",
+      "obs_shared_140nm_tbars": 90,
+      "exp_shared_140nm_tbars": 72.8,
+      "obs_over_exp": 1.2355
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2T_b(720575941416243860) vs lLN2F_b(720575941653756145)",
+      "obs_shared_140nm_tbars": 226,
+      "exp_shared_140nm_tbars": 139.5,
+      "obs_over_exp": 1.6196
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2T_b(720575941599261340) vs lLN2F_b(720575941613506989)",
+      "obs_shared_140nm_tbars": 174,
+      "exp_shared_140nm_tbars": 94.4,
+      "obs_over_exp": 1.8432
+    },
+    {
+      "kind": "TWIN",
+      "side": "left",
+      "pair": "lLN2T_b(720575941599261340) vs lLN2T_b(720575941628446521)",
+      "obs_shared_140nm_tbars": 4,
+      "exp_shared_140nm_tbars": 35.3,
+      "obs_over_exp": 0.1135
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "right",
+      "pair": "lLN2F_a(720575941508123708) vs lLN2F_b(720575941653756145)",
+      "obs_shared_140nm_tbars": 208,
+      "exp_shared_140nm_tbars": 132.8,
+      "obs_over_exp": 1.5658
+    },
+    {
+      "kind": "NONTWIN_CTRL",
+      "side": "left",
+      "pair": "lLN2F_b(720575941613506989) vs lLN2T_b(720575941628446521)",
+      "obs_shared_140nm_tbars": 110,
+      "exp_shared_140nm_tbars": 68.2,
+      "obs_over_exp": 1.6132
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+source,query,hit_count,top_results
+EuropePMC,"TITLE:""The connectome of the adult Drosophila mushroom body provides insights into function""",1,"Li F, Lindsey JW, Marin EC, Ot (2020) [PMC7909955]"
+EuropePMC,"TITLE:""Structured sampling of olfactory input by the fly mushroom body""",2,"Zheng Z, Li F, Fisher C, Ali I (2022) [PMC9413950]; Zheng Z, Li F, Fisher C, Ali I (2020) [10.1101/2020.04.17.047167]"
+EuropePMC,"TITLE:""Comprehensive maps of Drosophila higher olfactory centers""",1,"Jefferis GS, Potter CJ, Chan A (2007) [PMC1885945]"
+EuropePMC,"TITLE:""Organization of the adult mushroom body of Drosophila melanogaster""",0,
+EuropePMC,"TITLE:""A connectome of a learning and memory center in the adult Drosophila brain""",1,"Takemura SY, Aso Y, Hige T, Wo (2017) [PMC5550281]"
+EuropePMC,"TITLE:""Input connectivity reveals additional heterogeneity of dopaminergic reinforcement in Drosophila""",1,"Otto N, Pleijzier MW, Morgan I (2020) [PMC7443709]"
+EuropePMC,"TITLE:""Reciprocal synapses between mushroom body and dopamine neurons""",1,"Cervantes-Sandoval I, Phan A,  (2017) [PMC5425253]"
+EuropePMC,"TITLE:""Information flow, cell types and stereotypy in a full olfactory connectome""",2,"Schlegel P, Bates AS, Stürner  (2021) [PMC8298098]; Schlegel P, Bates AS, Stürner  (2020) [10.1101/2020.12.15.401257]"
+EuropePMC,"TITLE:""Localized inhibition in the Drosophila mushroom body""",1,"Amin H, Apostolopoulou AA, Suá (2020) [PMC7541083]"
+EuropePMC,"TITLE:""Visualization of a distributed synaptic memory code in the Drosophila brain""",1,"Bilz F, Geurten BRH, Hancock C (2020) [32268119]"
+EuropePMC,"TITLE:""The neuronal architecture of the mushroom body provides a logic for associative learning""",1,"Aso Y, Hattori D, Yu Y, Johnst (2014) [PMC4273437]"
+EuropePMC,"""KCab-s"" AND ""KCab-c""",1,"Thornton-Kolbe EM, Ahmed M, Go (2025) [PMC12716490]"
+EuropePMC,"""KCab-s"" AND (""PAM04"" OR ""MBON02"" OR ""MBON14"")",0,
+EuropePMC,"""PAM04"" AND (""mushroom body"" OR ""Drosophila"")",2,"Li F, Lindsey JW, Marin EC, Ot (2020) [PMC7909955]; Meschi E, Duquenoy L, Otto N,  (2024) [PMC7618526]"
+EuropePMC,"""PAM04_a"" OR ""PAM04_b""",0,
+EuropePMC,"""MBON02"" AND ""MBON14""",2,"Wang W, Yang Y, Liu Q, Gao Y,  (2026) [PMC13190573]; Li F, Lindsey JW, Marin EC, Ot (2020) [PMC7909955]"
+EuropePMC,"""concentric"" AND ""Kenyon"" AND (""food"" OR ""pheromone"" OR ""DA1"" OR ""VA1v"")",88,"Aliyam Veetil Zynudheen AA, Ni (2026) [PMC13531775]; Kannan K, Galizia CG, Nouvian  (2022) [PMC9145661]; Feng M, Fei S, Papakyriakou A, (2025) [PMC12688159]; Paoli M, Galizia GC. (2021) [PMC7873095]; Erban T, Sopko B, Klimov PB, H (2024) [PMC10927894]"
+EuropePMC,"""surface"" AND ""core"" AND ""Kenyon"" AND (""DA1"" OR ""VA1v"" OR ""VA1lm"" OR ""pheromone"")",116,"Gruber L, Cantera R, Pleijzier (2025) [PMC12537010]; Berg S, Beckett IR, Costa M, S (2025) [10.1101/2025.10.09.680999]; Gryboś A, Staniszewska P, Bryś (2025) [PMC12156914]; Thornton-Kolbe EM, Ahmed M, Go (2025) [PMC12716490]; Köhnen S, Ulbricht P, Sturm A, (2025) [PMC12722765]"
+EuropePMC,"""axo-axonic"" AND ""mushroom body"" AND (""PAM"" OR ""dopamine"" OR ""dopaminergic"")",33,"Kyllmann S, Keesey IW. (2026) [PMC13659455]; Bates AS, Phelps JS, Kim M, Ya (2026) [PMC13518251]; Eckstein N, Bates AS, Champion (2024) [PMC11106717]; Eschbach C, Vogt K, Afonso B,  (2025) [10.1101/2025.09.26.678749]; Davis RL. (2023) [PMC10411608]"
+EuropePMC,"(""KCab"" OR ""alpha/beta surface"") AND (""DA1"" OR ""VA1v"" OR ""DM1"" OR ""DM4"")",4,"Thornton-Kolbe EM, Ahmed M, Go (2025) [PMC12716490]; Schlegel P, Yin Y, Bates AS, D (2024) [PMC11446831]; Schlegel P, Yin Y, Bates AS, D (2023) [10.1101/2023.06.27.546055]; Scheffer LK, Xu CS, Januszewsk (2020) [PMC7546738]"
+EuropePMC,"AUTH:""Elkahlah"" AND ""mushroom body""",3,"Elkahlah NA, Lin Y, Pan Y, Car (2026) [PMC13421315]; Elkahlah NA, Rogow JA, Ahmed M (2019) [10.1101/782961]; Elkahlah NA, Rogow JA, Ahmed M (2020) [PMC7028369]"
+EuropePMC,"AUTH:""Clowney"" AND ""mushroom body"" AND (""calyx"" OR ""glomeruli"" OR ""Kenyon"")",14,"Puñal VM, Caicedo-Garzón V, Th (2026) [42853640]; Thornton-Kolbe EM, Ahmed M, Go (2025) [PMC12716490]; Punal VM, Thornton-Kolbe EM, D (2026) [10.64898/2026.01.07.698224]; Ganguly I, Heckman EL, Litwin- (2024) [PMC11228034]; Ahmed M, Rajagopalan AE, Pan Y (2023) [PMC10529417]"
+EuropePMC,"""sub-compartment"" OR ""subcompartment"" AND ""mushroom body"" AND (""PAM"" OR ""MBON"")",9,"Wu H, Maekawa Y, Eno S, Kondo  (2026) [PMC12999173]; Otto N, Pleijzier MW, Morgan I (2020) [PMC7443709]; Galili DS, Jefferis GS, Costa  (2022) [PMC7614087]; Jacob PF, Waddell S. (2020) [PMC7302427]; Li F, Lindsey JW, Marin EC, Ot (2020) [PMC7909955]"
+EuropePMC,"""MaleCNS"" OR ""male CNS connectome"" AND ""mushroom body""",2,"Berg S, Beckett IR, Costa M, S (2025) [10.1101/2025.10.09.680999]; Fisher JD, Crown AM, Sorkaç A, (2026) [PMC13600601]"
+EuropePMC,"""BANC"" AND ""mushroom body"" AND ""Drosophila""",8,"Jiang W, Xu L. (2026) [PMC13801036]; McKim TH, Gera J, Gayban AJ, C (2026) [PMC13657632]; Bates AS, Phelps JS, Kim M, Ya (2026) [PMC13518251]; Kyllmann S, Keesey IW. (2026) [PMC13659455]; Palacios Castillo LM, Fajner V (2026) [PMC13523668]"
+EuropePMC,"TITLE:""Structured Connectivity Across Multiple Drosophila Mushroom Bodies""",1,"Pleijzier M, Schlegel P, Ser (2026) [PPR1315020]"
+EuropePMC,"TITLE:""Comparative Connectomics Highlights Conserved Architectural Synaptic Motifs""",1,"Rivlin PK, Robinette M, Mate (2025) [PPR1088529]"
+EuropePMC,"TITLE:""Learning-rule-dependent inductive bias of the Drosophila mushroom body connectome""",0,
+EuropePMC,"TITLE:""Sexual dimorphism in the complete connectome of the Drosophila male central""",1,"Berg S, Beckett IR, Costa M, (2025) [PPR1098763]"
+EuropePMC,"TITLE:""Neuronal assemblies of the Drosophila mushroom body""",1,"Tanaka NK, Tanimoto H, Ito K (2008) [18395827]"
+EuropePMC,"TITLE:""A map of olfactory representation in the Drosophila mushroom body""",1,"Lin HH, Lai JS, Chin AL, Che (2007) [17382887]"
+EuropePMC,"TITLE:""Random convergence of olfactory inputs in the Drosophila mushroom body""",1,"Caron SJ, Ruta V, Abbott LF, (2013) [PMC4148081]"
+EuropePMC,"TITLE:""The complete connectome of a learning and memory centre in an insect brain""",1,"Eichler K, Li F, Litwin-Kuma (2017) [PMC5806122]"
+EuropePMC,"TITLE:""Coordinated and compartmentalized neuromodulation shapes sensory processing in Drosophila""",1,"Cohn R, Morantte I, Ruta V. (2015) [PMC4732734]"
+EuropePMC,"TITLE:""Distinct dopamine neurons mediate reward signals for short- and long-term memories""",1,"Yamagata N, Ichinose T, Aso  (2015) [PMC4299218]"
+EuropePMC,"TITLE:""Sweet sensory neurons establish regionalization of sweet vs. nutritious Valuation"" OR (AUTH:""Huetteroth"" AND ""PAM"" AND 2015)",4,"Perisse E, Owald D, Barnsted (2016) [PMC4893166]; Lin S, Owald D, Chandra V, T (2014) [PMC4213141]; Huetteroth W, Perisse E, Lin (2015) [PMC4372253]; Owald D, Felsenberg J, Talbo (2015) [PMC4416108]"
+EuropePMC,"TITLE:""Neuronal wiring diagram of an adult brain"" AND AUTH:""Dorkenwald""",2,"Dorkenwald S, Matsliah A, St (2024) [PMC11446842]; Dorkenwald S, Matsliah A, St (2023) [PPR684467]"
+EuropePMC,"""PAM-beta2"" OR ""PAM-β2"" AND ""mushroom body""",12,"Lee PS, Chiang MH, Wu T, Wu  (2026) [PMC13226800]; Ye D, Kamhi JF, Gordon DM. (2025) [PMC12043631]; Qi C, Qian C, Steijvers E, C (2025) [PMC12349901]; Hiramatsu S, Saito K, Kondo  (2025) [PMC11781798]; Mohammad F, Mai Y, Ho J, Zha (2024) [PMC11611264]"
+EuropePMC,"""MBON-beta2beta'2a"" OR ""MBON-alpha3"" OR ""MBON-α3""",43,"Shah P, Dev A, Lew B, Biucki (2026) [PPR1211827]; Hafez OA, Escribano B, Ziegl (2023) [PMC10069864]; Kapoor I, Waddell S. (2024) [PPR958533]; Huang C, Luo J, Woo SJ, Roit (2024) [PMC11525173]; Wang CM, Wu CY, Lin CE, Hsu  (2023) [PMC10630420]"
+EuropePMC,"(""KCab-m"" AND ""KCab-s"")",1,"Thornton-Kolbe EM, Ahmed M,  (2025) [PMC12716490]"
+EuropePMC,"""concentric"" AND (""alpha/beta"" OR ""α/β"" OR ""αβ"") AND ""mushroom body"" AND ""Drosophila""",36,"Rossi AM, Jafari S, Desplan  (2021) [PMC8273087]; Corgiat EB, List SM, Rounds  (2022) [PMC9157165]; Puñal VM, Ahmed M, Thornton- (2021) [PMC9835099]; Siegenthaler D, Enneking EM, (2015) [PMC4384726]; Al-Anzi B, Zinn K. (2018) [PMC6090720]"
+EuropePMC,EXT_ID:PPR1315020,1,"Pleijzier M, Schlegel P, Serratosa Capdevila L, ..., Jefferis G (2026) [10.64898/2026.09.06.749654] fullTextXML fetched"
+EuropePMC,EXT_ID:PPR1088529,1,"Rivlin PK, Robinette M, Matelsky JK, Wester B (2025) [10.1101/2025.09.22.677863]"
+EuropePMC,EXT_ID:PPR1098763,1,"Berg S, ..., Jefferis GSXE (2025) [10.1101/2025.10.09.680999] MaleCNS connectome"
+EuropePMC,"TITLE:""Different Kenyon cell populations drive learned approach and avoidance in Drosophila""",1,"Perisse E, Yin Y, Lin AC, Lin S, Huetteroth W, Waddell S (2013) [PMC3765960]"
+EuropePMC,"AUTH:""Hige"" AND ""mushroom body"" AND (2020..2026)",13,Davidson & Hige (2024) [PMC11199952]; Yamada et al. (2023) [PMC9937650]; Davidson et al. (2023) [PMC10616905]; Manoim et al. (2022) [PMC9613607]
+EuropePMC,"AUTH:""Ruta"" AND ""mushroom body"" AND (2020..2026)",6,Siliciano et al. (2026) [PMC13558081]; Zolin et al. (2021) [PMC8556349]; Handler et al. (2019) [PMC9012144]
+eLife_CDN,elife-62576-supp1-v2.xlsx,1,"Li et al. (2020) Supplementary file 1: PAM04-can (n=9), PAM04-dd (n=3), PAM04-nc (n=4; PAM04_a/PAM04_b)"
+WebSearch,"""Structured sampling of olfactory input by the fly mushroom body"" Zheng ""KCab"" OR ""surface"" OR ""core"" OR ""food"" OR ""pheromone""",9,Zheng et al. (2022) Curr Biol [PMC9413950]; Zheng et al. (2020) bioRxiv
+WebSearch,"""The connectome of the adult Drosophila mushroom body provides insights into function"" ""PAM04"" OR ""KCab-s"" OR ""MBON02"" OR ""MBON14""",8,Li et al. (2020) eLife [PMC7909955]
+WebSearch,"""KCab-s"" ""KCab-c"" OR ""PAM04"" mushroom body concentric OR radial OR food OR pheromone Drosophila",7,Li et al. (2020); Thornton-Kolbe et al. (2025); VirtualFlyBrain
+WebSearch,"""axo-axonic"" OR ""KC-to-DAN"" OR ""KC->DAN"" ""PAM"" mushroom body local synapse compartment Drosophila",8,Cervantes-Sandoval et al. (2017) [PMC5425253]; Takemura et al. (2017) [PMC5550281]
+WebSearch,"""Tanaka"" ""Tanimoto"" ""Ito"" 2008 ""Neuronal assemblies of the Drosophila mushroom body"" ""α/βs"" OR ""α/βc"" ""outer core"" ""inner core"" calyx zones",7,"Tanaka, Tanimoto & Ito (2008) J Comp Neurol [PMID:18395827]"
+WebSearch,"""Tanaka"" ""Awasaki"" ""Shimada"" ""Ito"" 2004 ""Integration of chemosensory pathways"" mushroom body calyx concentric zones lobes",1,Tanaka et al. (2004) Curr Biol [PMID:15043809]
+WebSearch,"""Jefferis"" 2007 ""spatially segregated fruit and pheromone"" mushroom body calyx ""DA1"" ""VA1lm"" OR ""VA1v"" Kenyon cells",9,Jefferis et al. (2007) Cell [PMC1885945]
+WebSearch,"""A map of olfactory representation in the Drosophila mushroom body"" Lin Chiang 2007 concentric OR core OR surface OR calyx zones OR DA1",2,"Lin, Lai, Chin, Chen & Chiang (2007) Cell [PMID:17382887]"
+WebSearch,"""Strausfeld"" ""Sinakevitch"" ""Vilinsky"" 2003 mushroom body Kenyon cell concentric OR strata OR core OR surface lobes",4,"Strausfeld, Sinakevitch & Vilinsky (2003) Microsc Res Tech [PMID:12966498]"
+WebSearch,"site:biorxiv.org ""KCab-s"" OR ""PAM04"" OR ""MBON02"" OR ""MBON14"" mushroom body 2023 OR 2024 OR 2025 OR 2026",5,Pleijzier et al. (2026); Rivlin et al. (2025); Rubin et al. (2023)
+WebSearch,"""Structured Connectivity Across Multiple Drosophila Mushroom Bodies"" ""KCab"" OR ""surface"" OR ""core"" OR ""MBON02"" OR ""MBON14"" OR ""PAM04"" OR ""concentric""",7,Pleijzier et al. (2026) bioRxiv [10.64898/2026.09.06.749654]
+WebSearch,"""Comparative Connectomics Highlights Conserved Architectural Synaptic Motifs"" ""KCab"" OR ""PAM04"" OR ""MBON02"" OR ""MBON14""",3,Rivlin et al. (2025) bioRxiv [10.1101/2025.09.22.677863]
+WebSearch,"""Bilz"" 2020 ""Visualization of a Distributed Synaptic Memory Code in the Drosophila Brain"" bouton OR compartment OR radial OR surface OR core",6,Bilz et al. (2020) Neuron [PMID:32268119]
+WebSearch,"""Ellis"" ""Caron"" 2024 ""Nature Communications"" mushroom body Drosophila ""food"" OR ""pheromone"" OR ""calyx""",2,Ellis et al. (2024) Nat Commun [10.1038/s41467-024-48895-8]
+WebSearch,"""PAM04_a"" ""PAM04_b"" neuprint OR hemibrain OR VirtualFlyBrain OR ""PAM04"" subtypes",7,Li et al. (2020) [PMC7909955]; VirtualFlyBrain PAM04_a/PAM04_b
+WebSearch,"""KC-to-DAN"" OR ""KC>DAN"" OR ""KC→DAN"" ""subcellular"" OR ""branch"" OR ""local"" OR ""distance"" ""PAM"" mushroom body Drosophila",6,Takemura et al. (2017); Otto et al. (2020); Cervantes-Sandoval et al. (2017)
